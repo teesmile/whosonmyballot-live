@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:25:18.864Z",
+ "updated": "2026-12-26T18:37:00.076Z",
  "list": [
   {
    "slug": "rivers-court-stops-council-chairman-and-police-from-blocking-ndc",
@@ -237,13 +237,19 @@
   {
    "slug": "police-look-into-shots-fired-at-amaechis-convoy-in-rivers",
    "at": "2026-12-26T16:07:00.000Z",
+   "changed": "2026-12-26T18:37:00.076Z",
    "topic": "Security",
    "title": "Police investigate shooting at Amaechi’s convoy in Rivers",
    "text": [
-    "The convoy of Rotimi Amaechi, the ADC candidate for Vice President, was hit by bullets on Wednesday 23 December on its way to a campaign event in Isiokpo, Rivers State. He wasn’t hurt, and the police said the next day that they’d opened an investigation into political violence in Ikwerre local government area.",
-    "Amaechi blames politicians in the state and says the police were used against him. The police say they don’t take sides, and have asked every party to keep the peace."
+    "Rotimi Amaechi, the ADC candidate for Vice President, says gunmen shot at his convoy on Wednesday 23 December on its way to a campaign event in Isiokpo, Rivers State. He wasn’t hurt, but the party says one of his police guards was shot.",
+    "On Thursday 24 December, the Inspector-General of Police, Olatunji Disu, told the Force Criminal Investigation Department to investigate. It’ll also look into Saturday 12 December, when the ADC says Atiku Abubakar’s campaign convoy was shot at and blocked in Port Harcourt. Police officers found to have taken part will be disciplined or charged.",
+    "The ADC and the chairman of Ikwerre local government have accused each other over what happened in Isiokpo. The state police say they’ve had no report that Atiku was attacked."
    ],
    "sources": [
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/24/igp-directs-force-cid-to-probe-rivers-political-violence-warns-politicians-ahead-of-2027/"
+    },
     {
      "name": "TheCable",
      "url": "https://www.thecable.ng/police-launch-probe-into-shooting-involving-amaechis-convoy/"
@@ -259,7 +265,12 @@
      "href": "/race/jan-2027-president/"
     }
    ],
-   "place": "32"
+   "place": "32",
+   "video": {
+    "id": "s_UVdQzrHsI",
+    "title": "IGP Orders Force CID To Investigate Attack On Amaechi, Obstruction Of Campaign Convoy",
+    "by": "TVC News"
+   }
   },
   {
    "slug": "court-says-the-ndc-cant-have-a-candidate-for-governor-of-kano",
