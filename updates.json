@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-26T18:10:06.884Z",
+ "updated": "2026-12-26T18:25:18.864Z",
  "list": [
+  {
+   "slug": "rivers-court-stops-council-chairman-and-police-from-blocking-ndc",
+   "at": "2026-12-26T18:25:18.864Z",
+   "topic": "Courts",
+   "title": "Rivers court stops council chairman and police from blocking NDC gatherings",
+   "text": [
+    "The Rivers State High Court in Port Harcourt has ordered the chairman of Ikwerre local government area, Charles Wobodo, and the police not to interfere with lawful gatherings of the Nigeria Democratic Congress (NDC). The ruling on Tuesday 22 December also covers local vigilante groups.",
+    "Four NDC members went to court over a broadcast on 25 July in which Wobodo said nobody could hold a gathering in the area without his written permission. The court said the order was unconstitutional, and that neither he nor the Commissioner of Police can ban lawful gatherings. Lawyers for the chairman and the police declined to comment."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/rivers-court-restrains-police-ikwerre-chairman-over-ndc-gatherings/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/court-restrains-rivers-council-chair-police-from-stopping-ndc-rally"
+    }
+   ]
+  },
+  {
+   "slug": "bauchi-governorship-candidates-sign-peace-accord",
+   "at": "2026-12-26T18:25:18.864Z",
+   "topic": "Security",
+   "title": "Bauchi governorship candidates sign peace accord",
+   "text": [
+    "Candidates for Governor of Bauchi State signed a peace accord on Thursday 24 December, promising to keep violence out of the election on 6 February. Leadership reports that 13 of them signed, and that the PRP candidate, Shehu Buba Umar, was represented by his campaign director.",
+    "INEC’s Resident Electoral Commissioner in the state, Umar Ibrahim, told them the accord is binding and that anyone with a complaint should go to court. The Commissioner of Police, Sani-Omolori Aliyu, said anyone who sponsors political violence will be arrested and prosecuted, whatever their position."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/news/inec-police-move-to-stop-electoral-violence-as-bauchi-candidates-sign-peace-accord/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/bauchi-governorship-candidates-pledge-violence-free-2027-elections/"
+    },
+    {
+     "name": "Leadership (second report)",
+     "url": "https://leadership.ng/inec-police-caution-bauchi-govship-candidates-against-violence/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Bauchi",
+     "href": "/race/feb-2027-governor-bauchi/"
+    }
+   ]
+  },
   {
    "slug": "inec-stops-giving-out-voters-cards-on-thursday-31-december",
    "at": "2026-12-26T16:12:00.000Z",
