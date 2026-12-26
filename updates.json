@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-26T18:37:05.801Z",
+ "updated": "2026-12-26T19:24:48.537Z",
  "list": [
+  {
+   "slug": "police-question-cross-river-senator-over-christmas-day-stampede-in",
+   "at": "2026-12-26T19:24:48.537Z",
+   "topic": "Security",
+   "title": "Police question Cross River senator over Christmas Day stampede in Calabar",
+   "text": [
+    "Police in Cross River State have questioned and released Senator Asuquo Ekpenyong, the APC candidate for Senate in Cross River South, over a stampede in Calabar on Friday 25 December. Police said 19 people died as a crowd gathered for rice and other items on Marian Road.",
+    "The police spokesman, Sunday Eitokpah, said the senator was invited and wasn’t arrested. Others will be questioned too, and no charge has been reported.",
+    "The state’s Commissioner of Police said Ekpenyong told him the crowd came uninvited and forced its way in at daybreak. The City Boy Movement, whose office is there, says it didn’t organise any event."
+   ],
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/just-incalabar-stampede-police-quiz-release-senator-ekpenyong/"
+    },
+    {
+     "name": "TheCable",
+     "url": "https://www.thecable.ng/police-invite-cross-river-senator-for-questioning-over-fatal-christmas-day-stampede/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for the Senate in Cross River South",
+     "href": "/race/jan-2027-senate-cross-river-cross-river-south/"
+    }
+   ],
+   "place": "09",
+   "video": {
+    "id": "1L4wxtYU8KY",
+    "title": "Calabar Stampede: Police Question, Release Senator Asuquo Ekpenyong",
+    "by": "News Central"
+   }
+  },
+  {
+   "slug": "court-backs-inec-on-removal-of-apm-governorship-candidate-in-adamawa",
+   "at": "2026-12-26T19:24:48.537Z",
+   "topic": "Courts",
+   "title": "Court backs INEC on removal of APM governorship candidate in Adamawa",
+   "text": [
+    "The Federal High Court in Abuja has dismissed the case of Abdulrahman Haske, who wanted INEC to put him back on its list as the Allied Peoples Movement (APM) candidate for Governor of Adamawa. Justice Salim Ibrahim ruled on Thursday 24 December.",
+    "INEC took his name off because it wasn’t in the membership register it had from the party. The judge said Haske and the APM hadn’t proved that it was, and that INEC didn’t have to hear from them before removing him. The reports don’t say whether they’ll appeal."
+   ],
+   "means": "INEC’s list has no APM candidate in this race.",
+   "sources": [
+    {
+     "name": "Daily Nigerian",
+     "url": "https://dailynigerian.com/court-upholds-inec-removal/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1748547-just-court-finally-verdict-inecs-removal-opposition-guber-candidate/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Adamawa",
+     "href": "/race/feb-2027-governor-adamawa/"
+    }
+   ],
+   "place": "02",
+   "video": {
+    "id": "SxXnvuIVEtY",
+    "title": "Adamawa Court Upholds Removal Of Haske’s Name As Aim Candidate",
+    "by": "Channels TV"
+   }
+  },
+  {
+   "slug": "court-orders-new-pdp-governorship-primary-in-gombe-without-pantami",
+   "at": "2026-12-26T19:24:48.537Z",
+   "topic": "Courts",
+   "title": "Court orders new PDP governorship primary in Gombe without Pantami",
+   "text": [
+    "The PDP has been ordered to choose its candidate for Governor of Gombe again, without Isa Ali Pantami. The Court of Appeal ruled on Wednesday 2 December that Pantami’s name wasn’t in the membership register the party gave INEC, and that only Usman Garry and Khamisu Mailantarki can stand in the new primary.",
+    "Pantami had asked the court to put the ruling on hold, but he withdrew that request and it was dismissed, Premium Times reported on Wednesday 23 December. He’s taking the case to the Supreme Court.",
+    "Reports give either 22 or 23 December as the deadline for the new primary. The party’s spokesman in the state said in a report on 16 December that it hadn’t held one, and the party says it has expelled both Garry and Mailantarki."
+   ],
+   "means": "INEC’s list still has Pantami for the PDP, as Ibrahim Isa Ali.",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/top-news/934295-court-of-appeal-fails-pantamis-bid-to-halt-gombe-pdp-fresh-primary.html"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/pdp-faces-fresh-crisis-in-gombe-as-december-22-primary-deadline-nears/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/gombe-pdp-says-pantami-membership-dispute-now-before-supreme-court/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Gombe",
+     "href": "/race/feb-2027-governor-gombe/"
+    }
+   ],
+   "place": "15",
+   "people": [
+    {
+     "name": "IBRAHIM ISA ALI",
+     "party": "PDP",
+     "href": "/c/feb-2027-governor-gombe-pdp/",
+     "photo": "photos/feb-2027-governor-gombe-pdp.webp"
+    }
+   ]
+  },
   {
    "slug": "rivers-court-stops-council-chairman-and-police-from-blocking-ndc",
    "at": "2026-12-26T18:25:18.864Z",
