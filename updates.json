@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:26:16.514Z",
+ "updated": "2026-12-26T18:10:06.884Z",
  "list": [
   {
    "slug": "inec-stops-giving-out-voters-cards-on-thursday-31-december",
@@ -34,7 +34,8 @@
      "text": "How to find your polling unit",
      "href": "/about/find-your-polling-unit/"
     }
-   ]
+   ],
+   "picture": "inec-officials"
   },
   {
    "slug": "police-arrest-adcs-candidate-for-kebbi-north-and-his-party-wants-him",
@@ -65,7 +66,8 @@
      "text": "Every candidate for the Senate in Kebbi North",
      "href": "/race/jan-2027-senate-kebbi-kebbi-north/"
     }
-   ]
+   ],
+   "place": "21"
   },
   {
    "slug": "how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one",
@@ -96,7 +98,8 @@
      "text": "Voting: dates, times and what to bring",
      "href": "/election-day/"
     }
-   ]
+   ],
+   "picture": "voter-at-the-ballot-boxes"
   },
   {
    "slug": "inecs-official-notice-of-the-elections-is-due-on-29-december",
@@ -130,7 +133,8 @@
      "text": "Voting: dates, times and what to bring",
      "href": "/election-day/"
     }
-   ]
+   ],
+   "picture": "ballot-boxes"
   },
   {
    "slug": "court-removes-adcs-leaders-and-makes-no-order-on-atikus-candidacy",
@@ -170,6 +174,14 @@
      "text": "Every candidate for President",
      "href": "/race/jan-2027-president/"
     }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
    ]
   },
   {
@@ -196,7 +208,8 @@
      "text": "Every candidate for President",
      "href": "/race/jan-2027-president/"
     }
-   ]
+   ],
+   "place": "32"
   },
   {
    "slug": "court-says-the-ndc-cant-have-a-candidate-for-governor-of-kano",
@@ -227,7 +240,8 @@
      "text": "Every candidate for Governor of Kano",
      "href": "/race/feb-2027-governor-kano/"
     }
-   ]
+   ],
+   "place": "19"
   },
   {
    "slug": "court-orders-inec-to-take-pdp-and-sdp-candidates-in-niger-off-its-list",
@@ -254,6 +268,21 @@
      "text": "Every candidate for Governor of Niger",
      "href": "/race/feb-2027-governor-niger/"
     }
+   ],
+   "place": "26",
+   "people": [
+    {
+     "name": "MUHAMMAD MAMMAN NAMI",
+     "party": "PDP",
+     "href": "/c/feb-2027-governor-niger-pdp/",
+     "photo": "photos/feb-2027-governor-niger-pdp.webp"
+    },
+    {
+     "name": "MOHAMMED NDARANI MOHAMMED",
+     "party": "SDP",
+     "href": "/c/feb-2027-governor-niger-sdp/",
+     "photo": "photos/feb-2027-governor-niger-sdp.webp"
+    }
    ]
   },
   {
@@ -274,7 +303,8 @@
      "name": "Vanguard",
      "url": "https://www.vanguardngr.com/2026/12/2027-inec-deploys-sensitive-materials-in-over-20-states/"
     }
-   ]
+   ],
+   "picture": "central-bank-abuja"
   },
   {
    "slug": "inec-asks-phone-networks-to-stay-up-on-both-election-days",
@@ -300,7 +330,8 @@
      "text": "Where the results will be",
      "href": "/results/"
     }
-   ]
+   ],
+   "picture": "phone-mast"
   },
   {
    "slug": "police-chief-warns-against-vote-buying-and-violence-at-the-polls",
@@ -330,7 +361,8 @@
      "text": "Voting: dates, times and what to bring",
      "href": "/election-day/"
     }
-   ]
+   ],
+   "picture": "police-vehicle-abuja"
   },
   {
    "slug": "court-orders-the-apc-to-choose-its-candidate-for-a-benue-seat-again",
@@ -357,7 +389,9 @@
      "text": "Every candidate for Buruku, House of Representatives",
      "href": "/race/jan-2027-house-benue-buruku/"
     }
-   ]
+   ],
+   "place": "07",
+   "picture": "federal-high-court-abuja"
   },
   {
    "slug": "100-7-million-people-are-on-the-final-register-of-voters",
@@ -384,7 +418,8 @@
      "text": "How to find your polling unit",
      "href": "/about/find-your-polling-unit/"
     }
-   ]
+   ],
+   "picture": "voters-check-the-register"
   },
   {
    "slug": "send-a-candidate-photo",
