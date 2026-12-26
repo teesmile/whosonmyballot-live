@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:37:00.076Z",
+ "updated": "2026-12-26T18:37:05.801Z",
  "list": [
   {
    "slug": "rivers-court-stops-council-chairman-and-police-from-blocking-ndc",
@@ -19,7 +19,8 @@
      "name": "Daily Trust",
      "url": "https://dailytrust.com/court-restrains-rivers-council-chair-police-from-stopping-ndc-rally"
     }
-   ]
+   ],
+   "place": "32"
   },
   {
    "slug": "bauchi-governorship-candidates-sign-peace-accord",
@@ -49,7 +50,13 @@
      "text": "Every candidate for Governor of Bauchi",
      "href": "/race/feb-2027-governor-bauchi/"
     }
-   ]
+   ],
+   "place": "05",
+   "video": {
+    "id": "4RUEJRvNUTE",
+    "title": "2027 Elections: Political parties, Candidates Sign Peace Accord In Bauchi",
+    "by": "Channels TV"
+   }
   },
   {
    "slug": "inec-stops-giving-out-voters-cards-on-thursday-31-december",
@@ -149,7 +156,12 @@
      "href": "/election-day/"
     }
    ],
-   "picture": "voter-at-the-ballot-boxes"
+   "picture": "voter-at-the-ballot-boxes",
+   "video": {
+    "id": "JEPQIo0bjGg",
+    "title": "INEC says voters can now download their PVC online",
+    "by": "Arise News"
+   }
   },
   {
    "slug": "inecs-official-notice-of-the-elections-is-due-on-29-december",
@@ -232,7 +244,12 @@
      "href": "/c/jan-2027-president-adc/",
      "photo": "photos/jan-2027-president-adc.webp"
     }
-   ]
+   ],
+   "video": {
+    "id": "FEuYa2E_YBU",
+    "title": "Appeal Court Sacks David Mark Exco and Nafiu Bala, Silent on Atiku",
+    "by": "Arise News"
+   }
   },
   {
    "slug": "police-look-into-shots-fired-at-amaechis-convoy-in-rivers",
@@ -302,7 +319,12 @@
      "href": "/race/feb-2027-governor-kano/"
     }
    ],
-   "place": "19"
+   "place": "19",
+   "video": {
+    "id": "0FkCfxMvqiI",
+    "title": "Federal High Court Disqualifies NDC From Fielding Governorship Candidate In Kano State",
+    "by": "TVC News"
+   }
   },
   {
    "slug": "court-orders-inec-to-take-pdp-and-sdp-candidates-in-niger-off-its-list",
@@ -365,7 +387,12 @@
      "url": "https://www.vanguardngr.com/2026/12/2027-inec-deploys-sensitive-materials-in-over-20-states/"
     }
    ],
-   "picture": "central-bank-abuja"
+   "picture": "central-bank-abuja",
+   "video": {
+    "id": "xjyyMgzvF4Y",
+    "title": "NAF Airlifts More Than 273 Tonnes Of Sensitive Materials To 15 Destinations",
+    "by": "TVC News"
+   }
   },
   {
    "slug": "inec-asks-phone-networks-to-stay-up-on-both-election-days",
@@ -480,7 +507,12 @@
      "href": "/about/find-your-polling-unit/"
     }
    ],
-   "picture": "voters-check-the-register"
+   "picture": "voters-check-the-register",
+   "video": {
+    "id": "oF4tvAwEEig",
+    "title": "2027: INEC Presents Final Voter Register To Political Parties",
+    "by": "Channels TV"
+   }
   },
   {
    "slug": "send-a-candidate-photo",
