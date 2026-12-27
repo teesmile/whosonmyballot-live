@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:25:02.023Z",
+ "updated": "2026-12-27T17:28:38.973Z",
  "list": [
   {
    "slug": "kebbi-government-asks-for-impartial-investigation-into-gulma-killing",
@@ -848,15 +848,20 @@
   {
    "slug": "court-orders-new-pdp-governorship-primary-in-gombe-without-pantami",
    "at": "2026-12-26T19:24:48.537Z",
+   "changed": "2026-12-27T17:28:38.973Z",
    "topic": "Courts",
    "title": "Court orders new PDP governorship primary in Gombe without Pantami",
    "text": [
     "The PDP has been ordered to choose its candidate for Governor of Gombe again, without Isa Ali Pantami. The Court of Appeal ruled on Wednesday 2 December that Pantami’s name wasn’t in the membership register the party gave INEC, and that only Usman Garry and Khamisu Mailantarki can stand in the new primary.",
-    "Pantami had asked the court to put the ruling on hold, but he withdrew that request and it was dismissed, Premium Times reported on Wednesday 23 December. He’s taking the case to the Supreme Court.",
-    "Reports give either 22 or 23 December as the deadline for the new primary. The party’s spokesman in the state said in a report on 16 December that it hadn’t held one, and the party says it has expelled both Garry and Mailantarki."
+    "Pantami’s request to put the ruling on hold was withdrawn and dismissed on Tuesday 22 December. The party’s spokesman in the state, Abdulkadir Ahmad Dukku, said in a statement that day that it was withdrawn because the appeal is now before the Supreme Court. He said the dismissal wasn’t a new order for a primary and didn’t decide whether Pantami can run.",
+    "Reports give either 22 or 23 December as the deadline for the new primary. Dukku said in a report on 16 December that the party hadn’t held one, and the party says it has expelled both Garry and Mailantarki."
    ],
    "means": "INEC’s list still has Pantami for the PDP, as Ibrahim Isa Ali.",
    "sources": [
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/23/gombe-pdp-pantamis-governorship-bid-not-over-appeal-still-pending/"
+    },
     {
      "name": "Premium Times",
      "url": "https://www.premiumtimesng.com/news/top-news/934295-court-of-appeal-fails-pantamis-bid-to-halt-gombe-pdp-fresh-primary.html"
