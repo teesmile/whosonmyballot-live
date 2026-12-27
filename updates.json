@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-27T15:44:18.510Z",
+ "updated": "2026-12-27T15:50:11.134Z",
  "list": [
+  {
+   "slug": "court-names-mohammed-kabir-bello-as-apc-candidate-for-taraba-north",
+   "at": "2026-12-27T15:50:11.134Z",
+   "topic": "Courts",
+   "title": "Court names Mohammed Kabir Bello as APC candidate for Taraba North Senate seat",
+   "text": [
+    "The Federal High Court in Abuja has ruled that Mohammed Kabir Bello, not Senator Shuaibu Isa Lau, is the All Progressives Congress (APC) candidate for the Taraba North Senate seat. Justice Inyang Ekwo gave the judgment on Saturday 26 December, Leadership and Peoples Gazette reported.",
+    "The judge said Bello won the party’s primary on 18 May and that the APC was wrong to send Lau’s name to the Independent National Electoral Commission (INEC). He relied on INEC’s own report on the primary and on evidence from the chairman of the committee the APC’s national leadership sent to conduct it. He ordered INEC to put Bello’s name on its list of candidates and barred Lau from presenting himself as the candidate.",
+    "Lau, who holds the seat now, had disputed a document Bello brought to court, but the judge said the claim wasn’t proved. The reports carry no reaction to the judgment from Lau or the APC."
+   ],
+   "means": "INEC’s list still has Lau as the APC candidate for the election on 16 January.",
+   "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/court-strips-lau-of-apc-ticket-orders-inec-to-recognise-bello/"
+    },
+    {
+     "name": "Peoples Gazette",
+     "url": "https://gazettengr.com/court-strips-shuaibu-lau-of-taraba-north-senatorial-apc-ticket/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1748842-2027-election-court-strips-apc-candidate-ticket-order/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Senate in Taraba North",
+     "href": "/race/jan-2027-senate-taraba-taraba-north/"
+    }
+   ],
+   "place": "34",
+   "picture": "federal-high-court-abuja"
+  },
   {
    "slug": "noa-voter-education-campaign-to-run-in-all-774-local-governments-until",
    "at": "2026-12-27T15:44:18.510Z",
