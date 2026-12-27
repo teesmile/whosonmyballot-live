@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T06:00:17.267Z",
+ "updated": "2026-12-27T06:00:20.270Z",
  "list": [
+  {
+   "slug": "voters-cards-for-people-who-transferred-have-reached-ondo-inec-says",
+   "at": "2026-12-27T06:00:20.270Z",
+   "topic": "Voting",
+   "title": "Voter’s cards for people who transferred have reached Ondo, INEC says",
+   "text": [
+    "Voters in Ondo State who asked to move to another polling unit between January and August 2026 can now pick up their Permanent Voter Cards (PVCs). The state office of the Independent National Electoral Commission (INEC) announced it in a statement in Akure on Saturday 26 December.",
+    "The cards are at INEC’s offices in the 18 local government areas, which attend to voters from 9am to 3pm. Collection ends on Thursday 31 December, and INEC’s national notice says the offices don’t give out cards on public holidays.",
+    "Olayinka Ogunseye, who heads voter education at the Ondo office, said owners must come in person. Relatives, community leaders and party agents won’t be given anybody else’s card."
+   ],
+   "means": "INEC’s website also has a downloadable card for voters who transferred and haven’t collected theirs.",
+   "sources": [
+    {
+     "name": "INEC on X",
+     "url": "https://x.com/inecnigeria/status/2128904703673335944"
+    },
+    {
+     "name": "Real Broadcasting Network",
+     "url": "https://therealmediang.com/politics/ondo-inec-receives-transferred-pvcs-urges-prompt-collection"
+    },
+    {
+     "name": "Platform Times",
+     "url": "https://platformtimes.com.ng/ondo-inec-receives-pvcs-for-2026-transfer-applicants-urges-immediate-collection/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Find your polling unit in Ondo",
+     "href": "/state/28/"
+    }
+   ],
+   "place": "28"
+  },
   {
    "slug": "court-dismisses-adc-suit-against-seven-apc-governors-seeking-re",
    "at": "2026-12-27T06:00:17.267Z",
