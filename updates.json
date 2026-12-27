@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-27T20:39:17.737Z",
+ "updated": "2026-12-27T20:40:22.788Z",
  "list": [
+  {
+   "slug": "makurdi-pdp-asks-inec-to-keep-polling-units-in-camps-for-displaced",
+   "at": "2026-12-27T20:40:22.788Z",
+   "topic": "Voting",
+   "title": "Makurdi PDP asks INEC to keep polling units in camps for displaced voters",
+   "text": [
+    "Polling units for displaced voters in Makurdi, Benue State, should stay in camps and other safe places, the Peoples Democratic Party (PDP) there has told the Independent National Electoral Commission (INEC). It objects to moving them back to Modern Market, Mbalagh and Agan council wards, which it says are still unsafe. Vanguard reported the statement by the party’s local government chairman, Paul Tion, on Wednesday 23 December.",
+    "Tion said INEC’s electoral officer in Makurdi, Silas Rimdans, told a meeting on security that headquarters had ordered the return of the polling units after receiving letters that said residents had gone home. The PDP disputes that. It says some polling units in Modern Market haven’t been safe to reach since 2022, and that everybody from Mbalagh is still in camps or host communities. It wants a security assessment before any move.",
+    "The reports carry no answer from INEC. Its Resident Electoral Commissioner in Benue, Aminu Idris, said in late November that arrangements were being completed for displaced people to vote in their camps, AIT reported."
+   ],
+   "means": "INEC’s guidelines include rules for displaced people to vote in camps and host communities.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-benue-pdp-raises-concern-over-inecs-proposed-relocation-of-idp-polling-units/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/benue-pdp-raises-security-concerns-over-proposed-polling-unit-relocation/"
+    },
+    {
+     "name": "AIT",
+     "url": "https://ait.live/2027-polls-inec-confirms-special-polling-units-for-idps-in-benue-state/"
+    },
+    {
+     "name": "INEC, list of its guidelines",
+     "url": "https://inecnigeria.org/elections/guidelines"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for the House of Representatives in Guma/Makurdi",
+     "href": "/race/jan-2027-house-benue-guma-makurdi/"
+    },
+    {
+     "text": "Every candidate for Governor of Benue",
+     "href": "/race/feb-2027-governor-benue/"
+    }
+   ],
+   "place": "07"
+  },
   {
    "slug": "ten-candidates-for-yobe-east-senate-seat-withdraw-and-back-governor",
    "at": "2026-12-27T20:39:17.737Z",
