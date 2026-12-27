@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-27T01:11:37.642Z",
+ "updated": "2026-12-27T01:11:40.876Z",
  "list": [
   {
    "slug": "police-question-cross-river-senator-over-christmas-day-stampede-in",
    "at": "2026-12-26T19:24:48.537Z",
+   "changed": "2026-12-27T01:11:40.876Z",
    "topic": "Security",
    "title": "Police question Cross River senator over Christmas Day stampede in Calabar",
    "text": [
-    "Police in Cross River State have questioned and released Senator Asuquo Ekpenyong, the APC candidate for Senate in Cross River South, over a stampede in Calabar on Friday 25 December. Police said 19 people died as a crowd gathered for rice and other items on Marian Road.",
-    "The police spokesman, Sunday Eitokpah, said the senator was invited and wasn’t arrested. Others will be questioned too, and no charge has been reported.",
-    "The state’s Commissioner of Police said Ekpenyong told him the crowd came uninvited and forced its way in at daybreak. The City Boy Movement, whose office is there, says it didn’t organise any event."
+    "Police in Cross River State have questioned and released Senator Asuquo Ekpenyong, the APC candidate for Senate in Cross River South, over a stampede in Calabar on Friday 25 December. Police say 19 people died and 16 were injured as a crowd gathered for rice and other items on Marian Road. CrossRiverWatch, a local news site, puts the deaths at 20, which the police haven’t confirmed.",
+    "The police spokesman, Sunday Eitokpah, said the senator was invited and wasn’t arrested. Others will be questioned too, and no charge has been reported. The police are also looking into what people were told about food being shared there.",
+    "The state’s Commissioner of Police said Ekpenyong told him the crowd came uninvited and forced its way in at daybreak. The City Boy Movement, whose office is there and which has Ekpenyong as its South-South coordinator, says it didn’t organise any event."
    ],
    "sources": [
     {
@@ -19,6 +20,10 @@
     {
      "name": "TheCable",
      "url": "https://www.thecable.ng/police-invite-cross-river-senator-for-questioning-over-fatal-christmas-day-stampede/"
+    },
+    {
+     "name": "CrossRiverWatch",
+     "url": "https://crossriverwatch.com/2026/12/calabar-stampede-police-deploy-3-teams-secure-senator-ekpenyongs-residence-city-boys-movement-office/"
     }
    ],
    "links": [
