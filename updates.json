@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:43:37.638Z",
+ "updated": "2026-12-27T01:11:37.642Z",
  "list": [
   {
    "slug": "police-question-cross-river-senator-over-christmas-day-stampede-in",
@@ -168,11 +168,13 @@
   {
    "slug": "inec-stops-giving-out-voters-cards-on-thursday-31-december",
    "at": "2026-12-26T16:12:00.000Z",
+   "changed": "2026-12-27T01:11:37.642Z",
    "topic": "Voting",
    "title": "PVC collection ends on Thursday 31 December",
    "text": [
     "Thursday 31 December is the last day to collect a Permanent Voter Card (PVC), INEC says. The cards are at its local government offices in every state, and at the Area Council offices in the FCT.",
-    "The offices won’t give out cards on public holidays, and Monday 28 December is one, so the days left are Tuesday 29, Wednesday 30 and Thursday 31 December. You can go for a new card, a transfer or a replacement, or an older card you never picked up."
+    "The offices won’t give out cards on public holidays, and Monday 28 December is one, so the days left are Tuesday 29, Wednesday 30 and Thursday 31 December. You can go for a new card, a transfer or a replacement, or an older card you never picked up.",
+    "You have to go yourself, because INEC doesn’t let anybody collect a card for another person."
    ],
    "means": "INEC hasn’t announced any collection after that date.",
    "sources": [
