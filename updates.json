@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-27T04:58:12.994Z",
+ "updated": "2026-12-27T06:00:17.267Z",
  "list": [
+  {
+   "slug": "court-dismisses-adc-suit-against-seven-apc-governors-seeking-re",
+   "at": "2026-12-27T06:00:17.267Z",
+   "topic": "Courts",
+   "title": "Court dismisses ADC suit against seven APC governors seeking re-election",
+   "text": [
+    "Seven governors who moved to the All Progressives Congress (APC) stay on the ballot for 6 February after the Federal High Court in Abuja threw out a case against them on Thursday 24 December. The African Democratic Congress (ADC) wanted their names and those of their deputies taken off the candidates’ list of the Independent National Electoral Commission (INEC).",
+    "They are Sheriff Oborevwori of Delta, Umo Eno of Akwa Ibom, Peter Mbah of Enugu, Caleb Mutfwang of Plateau, Agbu Kefas of Taraba, Abba Yusuf of Kano and Dauda Lawal of Zamfara. The ADC’s case was that they couldn’t change parties, keep their offices and run again without resigning first. INEC told the court that the candidates had met the legal requirements, and lawyers for the governors said the Constitution doesn’t bar anybody for changing parties.",
+    "Justice Salim Ibrahim ruled that the ADC had no right to bring the case and had filed it too late. He added that it would have failed even if he’d had the power to decide it. The reports don’t say whether the ADC will appeal."
+   ],
+   "means": "INEC’s list has all seven governors as APC candidates, and the ADC has its own candidate in each of the seven states.",
+   "sources": [
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/court-dismisses-adc-suit-to-disqualify-7-apc-governors/"
+    },
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/24/2027-court-dismisses-adcs-suit-seeking-to-disqualify-seven-apc-governors/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/court-dismisses-adc-suit-seeking-disqualification-of-7-apc-govs/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Governor of Delta",
+     "href": "/race/feb-2027-governor-delta/"
+    },
+    {
+     "text": "Governor of Akwa Ibom",
+     "href": "/race/feb-2027-governor-akwa-ibom/"
+    },
+    {
+     "text": "Governor of Enugu",
+     "href": "/race/feb-2027-governor-enugu/"
+    },
+    {
+     "text": "Governor of Plateau",
+     "href": "/race/feb-2027-governor-plateau/"
+    },
+    {
+     "text": "Governor of Taraba",
+     "href": "/race/feb-2027-governor-taraba/"
+    },
+    {
+     "text": "Governor of Kano",
+     "href": "/race/feb-2027-governor-kano/"
+    },
+    {
+     "text": "Governor of Zamfara",
+     "href": "/race/feb-2027-governor-zamfara/"
+    }
+   ]
+  },
   {
    "slug": "kaduna-police-open-investigations-into-destroyed-campaign-posters",
    "at": "2026-12-27T04:58:12.994Z",
