@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-27T15:34:53.848Z",
+ "updated": "2026-12-27T15:43:01.075Z",
  "list": [
+  {
+   "slug": "inec-yet-to-decide-on-atikus-candidacy-as-it-waits-for-certified",
+   "at": "2026-12-27T15:43:01.075Z",
+   "topic": "Courts",
+   "title": "INEC yet to decide on Atiku’s candidacy as it waits for certified judgment",
+   "text": [
+    "The Independent National Electoral Commission (INEC) hasn’t taken a decision on Atiku Abubakar’s candidacy for President because it is still waiting for the certified copy of a Court of Appeal judgment on his party, the African Democratic Congress (ADC). Mohammed Haruna, the INEC commissioner in charge of voter education, said this to The Punch in a report published on Sunday 27 December.",
+    "Haruna had also told Daily Trust after the judgment on Wednesday 23 December that INEC would wait for the certified copy before acting. The commission has said it will consult its legal department too.",
+    "The Court of Appeal in Abuja upheld a ruling that removed the ADC leadership headed by David Mark. Justice Polycarp Kwarhar said the party’s candidates weren’t part of the case, and that it could be unfair to extend the ruling to them when no court had heard their side. The ADC says Atiku is still its candidate and that it’ll go to the Supreme Court over its leadership."
+   ],
+   "means": "INEC’s list still has Atiku as the ADC candidate for the election on 16 January, with Rotimi Amaechi as his running mate.",
+   "sources": [
+    {
+     "name": "Naija News",
+     "url": "https://www.naijanews.com/2026/12/27/no-decision-atikus-candidacy-inec/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/atikus-ticket-in-limbo/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1748813-btreaking-inec-takes-decision-retaining-atikus-2027-election/"
+    },
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/news-2/article/2027-atiku-hangs-on-as-inec-awaits-court-judgment/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Atiku Abubakar, ADC candidate for President",
+     "href": "/c/jan-2027-president-adc/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "court-names-livinus-tsar-as-apc-candidate-for-vandeikya-konshisha-in",
    "at": "2026-12-27T15:34:53.848Z",
