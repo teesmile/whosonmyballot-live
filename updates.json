@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:14:51.233Z",
+ "updated": "2026-12-27T20:39:15.502Z",
  "list": [
   {
    "slug": "makinde-sets-out-plan-for-n200-petrol-credit-and-50-free-power-units",
@@ -712,15 +712,27 @@
   {
    "slug": "bauchi-suspends-political-activities-for-three-days-after-deadly",
    "at": "2026-12-27T08:27:55.273Z",
-   "changed": "2026-12-27T16:13:10.602Z",
+   "changed": "2026-12-27T20:39:15.502Z",
    "topic": "Security",
    "title": "Bauchi suspends political activities for three days after deadly stampede",
    "text": [
     "Political activities in Bauchi State are on hold for three days of mourning after a stampede at the Government House killed 21 people. Governor Bala Mohammed gave the order in a statement on Saturday 26 December, and the police confirmed the number of deaths later that day, up from 20.",
-    "The police say people who had come for the yearly Christmas visit to the governor broke through the gate, and some fell and were trampled. Most reports put the stampede on Saturday, while THEWILL says it happened on Friday. The Commissioner of Police, Sani-Omolori Aliyu, says the investigation is still going on, and he wants organisers of large gatherings to tell the police beforehand and ask for crowd control.",
-    "Mohammed said the state would pay for the burials and for the treatment of the injured. He also plans a panel to look into how the event was organised and how the crowd was handled."
+    "The police say people who had come for the yearly Christmas visit to the governor broke through the gate, and some fell and were trampled. Most reports put the stampede on Saturday, while THEWILL says it happened on Friday. The Commissioner of Police, Sani-Omolori Aliyu, wants organisers of large gatherings to tell the police beforehand and ask for crowd control.",
+    "Mohammed said on Sunday 27 December that a panel had been ordered to find out what went wrong, alongside the police investigation. The state will pay for the treatment of the injured and give N5 million to the family of each person who died. Leadership and New Telegraph put the number of injured at 83, while The Guardian says 81."
    ],
    "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/gov-bala-vows-to-prevent-recurrence-as-bauchi-stampede-claims-21-lives-83-injured/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/news/bauchi-stampede-mohammed-gives-n159m-to-victims-bereaved-families/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/bauchi-stampede-bala-rolls-out-n159-5m-compensation-for-victims/"
+    },
     {
      "name": "P.M. News",
      "url": "https://pmnewsnigeria.com/2026/12/26/stampede-deaths-bauchi-governor-halts-political-activities-orders-investigation/"
@@ -736,10 +748,6 @@
     {
      "name": "The Punch, on KioskNews",
      "url": "https://kiosknews.app/article/4ba80d85d5bcf701"
-    },
-    {
-     "name": "The Journal Nigeria",
-     "url": "https://thejournalnigeria.com/bauchi-stampede-can-reports-21-deaths-80-hospitalised/"
     }
    ],
    "links": [
