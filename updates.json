@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:12:43.990Z",
+ "updated": "2026-12-27T19:14:51.233Z",
  "list": [
   {
    "slug": "makinde-sets-out-plan-for-n200-petrol-credit-and-50-free-power-units",
@@ -168,22 +168,27 @@
   {
    "slug": "atiku-takes-adc-presidential-campaign-to-niger-and-kwara",
    "at": "2026-12-27T17:03:31.137Z",
+   "changed": "2026-12-27T19:14:51.233Z",
    "topic": "Campaign",
    "title": "Atiku takes ADC presidential campaign to Niger and Kwara",
    "text": [
-    "The presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, campaigned in Niger State on Sunday 27 December before travelling to Kwara for a rally in Ilorin. Leadership reported that he got to the Metropolitan Square in Ilorin shortly after 5pm, where party supporters were waiting.",
-    "At the rally in Niger, Atiku said he would bring back the fuel subsidy if he’s elected, Naija News and Primetimes reported. He argued that other countries subsidise their people and that Nigeria has the money to do the same for its poor.",
-    "He also visited the Emir of Minna, Umar Faruq Bahago, and former military president Ibrahim Babangida. In a post on X after seeing the emir, Atiku promised to protect communities in the state and to extend derivation, the extra share of revenue paid to states that produce oil and gas, to hydropower and solid minerals."
+    "The presidential candidate of the African Democratic Congress (ADC), Atiku Abubakar, held rallies in Minna and Ilorin on Sunday 27 December, promising to bring back the petrol subsidy if he’s elected. In Ilorin he said he would subsidise electricity as well, Vanguard reported.",
+    "The newspaper said he also promised jobs for young people and better security in Kwara, and asked supporters to stay at their polling units until votes are counted and transmitted. Leadership reported that he got to the Metropolitan Square in Ilorin shortly after 5pm, while Vanguard put it at about 6pm. He was received by the Emir of Ilorin, Ibrahim Sulu-Gambari, before the rally.",
+    "In Minna, Atiku said Nigeria has the money to pay for a subsidy, and he promised to complete Baro Port, New Telegraph reported. He also visited the Emir of Minna, Umar Faruq Bahago, and former military president Ibrahim Babangida. In a post on X after seeing the emir, he promised to extend derivation, the extra share of revenue paid to states that produce oil and gas, to hydropower and solid minerals."
    ],
    "means": "INEC’s list still has Atiku as the ADC’s candidate, and the commission says it’s waiting for the certified Appeal Court judgment on the party’s leadership.",
    "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-election-atiku-storms-ilorin-insists-hell-return-subsidy-on-power-petrol/"
+    },
     {
      "name": "Leadership",
      "url": "https://leadership.ng/atiku-arrives-ilorin-for-adc-presidential-campaign/"
     },
     {
-     "name": "Vanguard",
-     "url": "https://www.vanguardngr.com/2026/12/insecurity-ill-protect-our-communities-atiku-tells-niger-residents/"
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/2027-ill-restore-subsidy-fix-security-atiku/"
     },
     {
      "name": "TVC News",
@@ -192,10 +197,6 @@
     {
      "name": "Naija News",
      "url": "https://www.naijanews.com/2026/12/27/2027-nobody-can-stop-return-of-fuel-subsidy-atiku/"
-    },
-    {
-     "name": "Primetimes",
-     "url": "https://primetimes.com.ng/2026/12/nobody-will-stop-us-from-bringing-back-subsidies-i-swear-we-will-give-them-atiku/"
     },
     {
      "name": "First Daily",
