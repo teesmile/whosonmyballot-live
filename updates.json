@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-27T16:40:40.900Z",
+ "updated": "2026-12-27T17:01:42.439Z",
  "list": [
+  {
+   "slug": "serap-asks-presidential-candidates-to-reject-election-violence-publicly",
+   "at": "2026-12-27T17:01:42.439Z",
+   "topic": "Security",
+   "title": "SERAP asks presidential candidates to reject election violence publicly",
+   "text": [
+    "The Socio-Economic Rights and Accountability Project (SERAP) has given all the presidential candidates and their parties seven days to promise in public that they’ll keep violence out of the 2027 elections. The request is in an open letter dated Saturday 26 December and signed by the group’s deputy director, Kolawole Oluwadare.",
+    "SERAP wants candidates to condemn threats and hate speech, and to tell their campaign teams and supporters not to pay for or use thugs. It also asks them to cooperate with investigations when their own members are accused. The seven days run from when a candidate gets the letter or from its publication, which newspapers reported on Sunday 27 December.",
+    "The letter mentions reported attacks in Lagos and Rivers, but says who was responsible has to be established by impartial investigations. SERAP said it could go to court against candidates and parties over violence, and against the Independent National Electoral Commission (INEC) and the police if they fail in their duties. The reports carried no reply from the candidates, INEC or the police."
+   ],
+   "means": "Presidential candidates and party leaders signed a National Peace Accord in Abuja on 18 August, with some candidates sending representatives.",
+   "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/2027-elections-serap-gives-tinubu-atiku-obi-16-others-seven-days-to-reject-violence/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/serap-to-tinubu-atiku-obi-sowore-makinde-14-others-publicly-reject-political-violence-protect-voters/"
+    },
+    {
+     "name": "Chronicle",
+     "url": "https://chronicle.ng/serap-tinubu-atiku-obi-violence-protect-voters/"
+    },
+    {
+     "name": "Vanguard (peace accord)",
+     "url": "https://www.vanguardngr.com/2026/08/2027-tinubu-obi-atiku-others-sign-peace-accord-vow-issue-based-campaigns/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "video": {
+    "id": "Z79dqiaKk0k",
+    "title": "SERAP Urges 2027 Presidential Candidates To Reject Violence",
+    "by": "Channels TV"
+   }
+  },
   {
    "slug": "inec-opens-online-training-for-2027-election-ad-hoc-staff",
    "at": "2026-12-27T16:40:40.900Z",
