@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:09:23.462Z",
+ "updated": "2026-12-27T16:13:10.602Z",
  "list": [
   {
    "slug": "inec-chairman-says-fear-of-bias-claims-is-holding-back-sanctions-on",
@@ -276,11 +276,12 @@
   {
    "slug": "bauchi-suspends-political-activities-for-three-days-after-deadly",
    "at": "2026-12-27T08:27:55.273Z",
+   "changed": "2026-12-27T16:13:10.602Z",
    "topic": "Security",
    "title": "Bauchi suspends political activities for three days after deadly stampede",
    "text": [
-    "Political activities in Bauchi State are on hold for three days of mourning after a stampede at the Government House killed about 20 people. Governor Bala Mohammed gave the order in a statement on Saturday 26 December.",
-    "The police say people who had come for the yearly Christmas visit to the governor broke through the gate, and some fell and were trampled. P.M. News and Blueprint put the stampede on Saturday, while THEWILL says it happened on Friday. The Commissioner of Police, Sani-Omolori Aliyu, has ordered an investigation, which will also establish how many died.",
+    "Political activities in Bauchi State are on hold for three days of mourning after a stampede at the Government House killed 21 people. Governor Bala Mohammed gave the order in a statement on Saturday 26 December, and the police confirmed the number of deaths later that day, up from 20.",
+    "The police say people who had come for the yearly Christmas visit to the governor broke through the gate, and some fell and were trampled. Most reports put the stampede on Saturday, while THEWILL says it happened on Friday. The Commissioner of Police, Sani-Omolori Aliyu, says the investigation is still going on, and he wants organisers of large gatherings to tell the police beforehand and ask for crowd control.",
     "Mohammed said the state would pay for the burials and for the treatment of the injured. He also plans a panel to look into how the event was organised and how the crowd was handled."
    ],
    "sources": [
@@ -295,6 +296,14 @@
     {
      "name": "THEWILL",
      "url": "https://thewillnews.com/bauchi-declares-three-day-mourning-after-government-house-christmas-stampede/"
+    },
+    {
+     "name": "The Punch, on KioskNews",
+     "url": "https://kiosknews.app/article/4ba80d85d5bcf701"
+    },
+    {
+     "name": "The Journal Nigeria",
+     "url": "https://thejournalnigeria.com/bauchi-stampede-can-reports-21-deaths-80-hospitalised/"
     }
    ],
    "links": [
