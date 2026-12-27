@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-27T16:16:29.939Z",
+ "updated": "2026-12-27T16:39:06.215Z",
  "list": [
+  {
+   "slug": "inec-chairman-says-electronic-form-will-keep-wrong-results-off-its",
+   "at": "2026-12-27T16:39:06.215Z",
+   "topic": "Results",
+   "title": "INEC chairman says electronic form will keep wrong results off its results portal",
+   "text": [
+    "An electronic copy of the polling unit result sheet will stop wrong results from going onto IReV, the portal where the public can view results, according to Prof. Joash Amupitan, who chairs the Independent National Electoral Commission (INEC). Vanguard and The Nigeria Lawyer reported his remarks on Sunday 27 December. He was speaking at a recent town hall on the elections, for which they gave no date.",
+    "The form, called e-EC8A, was used in the Federal Capital Territory and Osun elections. Presiding officers copy the figures from the signed paper sheet into the accreditation machine (BVAS), which checks them against the number of accredited voters before the result can be uploaded. Amupitan said the paper sheet signed at the polling unit can’t be changed afterwards. He also said the form would prevent a repeat of 2023, when some House of Representatives results were uploaded as presidential ones.",
+    "Critics say the Electoral Act doesn’t provide for the form. Dr Sam Amadi said in a recent interview that two voters and some civil society groups had sued INEC over it, but he didn’t name the court. INEC says the Act allows it, and no ruling has been reported."
+   ],
+   "means": "INEC says officials will rely on the paper result sheet where a result can’t be sent electronically.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/electoral-act-violations-why-were-holding-back-on-sanctioning-political-parties-inec/"
+    },
+    {
+     "name": "The Nigeria Lawyer",
+     "url": "https://thenigerialawyer.com/you-wont-be-able-to-change-it-amupitan-says-form-e-ec8a-used-in-osun-fct-elections-will-prevent-upload-of-wrong-results-on-irev/"
+    },
+    {
+     "name": "Prime Times",
+     "url": "https://primetimes.com.ng/2026/12/it-wont-go-inec-ict-director-clashes-with-election-observer-over-discrepancies-between-physical-electronic-result-sheets/"
+    },
+    {
+     "name": "Legal Nigeria",
+     "url": "https://www.legalnigeria.com/2027-elections-two-voters-civil-society-groups-sue-inec-over-e-ec8a-result-form"
+    },
+    {
+     "name": "OduNews",
+     "url": "https://odunews.com/2026/12/inec-chairman-tells-civil-society-groups-e-ec8a-is-not-a-new-result-form-rejects-nationwide-starlink-call/"
+    }
+   ],
+   "picture": "polling-unit"
+  },
   {
    "slug": "adc-candidate-for-obubra-ii-seat-in-cross-river-dies",
    "at": "2026-12-27T16:16:29.939Z",
