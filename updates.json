@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-27T17:03:31.137Z",
+ "updated": "2026-12-27T17:25:02.023Z",
  "list": [
+  {
+   "slug": "kebbi-government-asks-for-impartial-investigation-into-gulma-killing",
+   "at": "2026-12-27T17:25:02.023Z",
+   "topic": "Security",
+   "title": "Kebbi government asks for impartial investigation into Gulma killing",
+   "text": [
+    "The Kebbi State Government has condemned the killing of an All Progressives Congress (APC) supporter in Gulma, Argungu Local Government Area, and asked security agencies for an impartial investigation. The Commissioner for Information and Culture, Yakubu Ahmed-BK, spoke at a press briefing in Birnin Kebbi on Friday 25 December, a day after the man was killed.",
+    "Ahmed-BK said the man was attacked by suspected supporters of the African Democratic Congress (ADC) because he backed the APC. The ADC’s candidate for governor, Abubakar Malami, has rejected claims that party members were involved. He also wants an independent investigation, and says the police have ignored the ADC’s petitions about attacks on its own members.",
+    "In later comments reported by The Sun on Sunday 27 December, the commissioner asked Amnesty International and other rights groups to take up the case, and urged politicians in all parties to keep to the state’s peace accord. The APC and several other parties signed it on Tuesday 8 December. The ADC, the Peoples Democratic Party (PDP) and the Nigeria Democratic Congress (NDC) weren’t at the signing, and Channels TV reported that no official reason was given or whether they’d been invited."
+   ],
+   "means": "The police have arrested the ADC’s candidate for Kebbi North, Ibrahim Mera, over the killing, and INEC’s list still has his name.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/kebbi-govt-raises-alarm-over-political-violence-seeks-probe-of-killing/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/kebbi-govt-urges-amnesty-international-others-to-seek-justice-for-slain-apc-supporter/"
+    },
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/2027-elections-kebbi-raises-alarm-as-political-violence-leaves-apc-supporter-dead/"
+    },
+    {
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202612250285.html"
+    },
+    {
+     "name": "TheNigeriaLawyer",
+     "url": "https://thenigerialawyer.com/arrest-of-kebbi-north-adc-senatorial-candidate-politically-motivated-malami-demands-immediate-release-of-detained-party-members/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/09/adc-pdp-ndc-absent-as-political-parties-sign-peace-accord-in-kebbi/"
+    },
+    {
+     "name": "Vanguard, on the peace accord",
+     "url": "https://www.vanguardngr.com/2026/12/adc-pdp-ndc-absent-as-parties-sign-peace-pact-in-kebbi/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Kebbi",
+     "href": "/race/feb-2027-governor-kebbi/"
+    },
+    {
+     "text": "Every candidate for Senate in Kebbi North",
+     "href": "/race/jan-2027-senate-kebbi-kebbi-north/"
+    }
+   ],
+   "place": "21",
+   "video": {
+    "id": "6vQcZMaQPSs",
+    "title": "Kebbi Government Condemns Killing of APC Supporter in Gulma, Argungu LGA",
+    "by": "TVC News"
+   }
+  },
   {
    "slug": "atiku-takes-adc-presidential-campaign-to-niger-and-kwara",
    "at": "2026-12-27T17:03:31.137Z",
