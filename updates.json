@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-27T06:43:52.171Z",
+ "updated": "2026-12-27T08:27:55.273Z",
  "list": [
+  {
+   "slug": "bauchi-suspends-political-activities-for-three-days-after-deadly",
+   "at": "2026-12-27T08:27:55.273Z",
+   "topic": "Security",
+   "title": "Bauchi suspends political activities for three days after deadly stampede",
+   "text": [
+    "Political activities in Bauchi State are on hold for three days of mourning after a stampede at the Government House killed about 20 people. Governor Bala Mohammed gave the order in a statement on Saturday 26 December.",
+    "The police say people who had come for the yearly Christmas visit to the governor broke through the gate, and some fell and were trampled. P.M. News and Blueprint put the stampede on Saturday, while THEWILL says it happened on Friday. The Commissioner of Police, Sani-Omolori Aliyu, has ordered an investigation, which will also establish how many died.",
+    "Mohammed said the state would pay for the burials and for the treatment of the injured. He also plans a panel to look into how the event was organised and how the crowd was handled."
+   ],
+   "sources": [
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/26/stampede-deaths-bauchi-governor-halts-political-activities-orders-investigation/"
+    },
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/bauchi-government-gives-update-on-fresh-stampede/"
+    },
+    {
+     "name": "THEWILL",
+     "url": "https://thewillnews.com/bauchi-declares-three-day-mourning-after-government-house-christmas-stampede/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Bauchi",
+     "href": "/race/feb-2027-governor-bauchi/"
+    }
+   ],
+   "place": "05",
+   "video": {
+    "id": "lDlBIaYZC5E",
+    "title": "Bauchi Stampede: At Least 20 Dead, Governor Mohammed Declares Three Days of Mourning",
+    "by": "News Central"
+   }
+  },
   {
    "slug": "voters-cards-for-people-who-transferred-have-reached-ondo-inec-says",
    "at": "2026-12-27T06:00:20.270Z",
