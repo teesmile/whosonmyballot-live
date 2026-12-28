@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-28T06:48:40.089Z",
+ "updated": "2026-12-28T08:54:58.262Z",
  "list": [
+  {
+   "slug": "adc-faction-asks-inec-to-replace-atiku-with-chris-uba-on-presidential",
+   "at": "2026-12-28T08:54:58.262Z",
+   "topic": "Parties",
+   "title": "ADC faction asks INEC to replace Atiku with Chris Uba on presidential list",
+   "text": [
+    "A faction of the African Democratic Congress (ADC) wants Chris Uba put on the presidential ballot in place of Atiku Abubakar, and is asking the Independent National Electoral Commission (INEC) to make the change. Bala-Sani Kumo, chief of staff to the faction’s leader, Nafiu Bala Gombe, said so after the Court of Appeal in Abuja ruled against the party’s leadership under David Mark on Wednesday 23 December.",
+    "Kumo said INEC should also swap the other candidates sent in by Mark’s side for those from the faction’s own primaries, which he said were held in July. Blueprint reported on Monday 28 December that the faction has now written to INEC, while BusinessDay’s earlier report said it was going to write. The court didn’t name Uba as the candidate, and it held that Gombe’s own tenure as a party officer ended on 11 October.",
+    "The ADC under Mark says Atiku is still its candidate and that the judgment didn’t cancel his nomination. It plans to go to the Supreme Court over the leadership ruling. INEC National Commissioner Mohammed Haruna said the commission hasn’t received the certified copy of the judgment and hasn’t taken a decision."
+   ],
+   "means": "INEC’s list still has Atiku as the ADC candidate for the election on 16 January.",
+   "sources": [
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/adc-faction-writes-inec-after-court-verdict-submits-atikus-replacement/"
+    },
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/news/legal-business/article/2027-adc-faction-asks-inec-to-recognise-chris-uba-as-presidential-candidate/"
+    },
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/news-2/article/2027-atiku-hangs-on-as-inec-awaits-court-judgment/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    },
+    {
+     "text": "Atiku Abubakar, ADC",
+     "href": "/c/jan-2027-president-adc/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "court-names-isaac-nwachukwu-as-ndc-candidate-for-imo-north-senate-seat",
    "at": "2026-12-28T06:48:40.089Z",
