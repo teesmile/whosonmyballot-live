@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-28T03:37:31.404Z",
+ "updated": "2026-12-28T06:24:04.751Z",
  "list": [
+  {
+   "slug": "apc-sets-tinubu-campaign-rally-in-gusau-for-monday-28-december",
+   "at": "2026-12-28T06:24:04.751Z",
+   "topic": "Campaign",
+   "title": "APC sets Tinubu campaign rally in Gusau for Monday 28 December",
+   "text": [
+    "The All Progressives Congress (APC) has fixed a campaign rally for President Bola Tinubu’s re-election for Monday 28 December in Gusau, the Zamfara State capital. The venue is the Trade Fair Field on Bypass Road, and Governor Dauda Lawal is to lead the party’s leaders and supporters there.",
+    "Nuhu Salihu Anka, the director-general of media and communication at Government House, Gusau, gave the details in a statement on Sunday 27 December, Leadership reported. He said supporters would welcome the President at the rally, which is also meant to drum up votes for Lawal and other APC candidates. People attending were asked to keep the peace and follow security arrangements.",
+    "Lawal also spoke at an APC rally in Maradun Local Government Area on Saturday 26 December, alongside the Minister of State for Defence, Bello Matawalle. Matawalle told residents there that the Federal Government would step up its efforts against banditry and kidnapping."
+   ],
+   "means": "INEC’s list has Tinubu as the APC candidate for President on 16 January and Lawal as its candidate for Governor of Zamfara on 6 February.",
+   "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/lawal-to-lead-zamfara-apc-leaders-to-tinubus-presidential-rally-today/"
+    },
+    {
+     "name": "TVC News",
+     "url": "https://www.tvcnews.tv/dauda-lawal-to-lead-zamfara-apc-leaders-to-tinubus-2027-campaign-rally/"
+    },
+    {
+     "name": "Vanguard, on the Maradun rally",
+     "url": "https://www.vanguardngr.com/2026/12/2027-matawalle-lawal-pledge-support-for-tinubus-re-election/"
+    },
+    {
+     "name": "Beloud, on the Maradun rally",
+     "url": "https://www.beloud.com/news/154398547"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    },
+    {
+     "text": "Every candidate for Governor of Zamfara",
+     "href": "/race/feb-2027-governor-zamfara/"
+    }
+   ],
+   "place": "36",
+   "people": [
+    {
+     "name": "TINUBU BOLA AHMED",
+     "party": "APC",
+     "href": "/c/jan-2027-president-apc/",
+     "photo": "photos/jan-2027-president-apc.webp"
+    },
+    {
+     "name": "LAWAL DAUDA",
+     "party": "APC",
+     "href": "/c/feb-2027-governor-zamfara-apc/",
+     "photo": "photos/feb-2027-governor-zamfara-apc.webp"
+    }
+   ]
+  },
   {
    "slug": "what-six-presidential-candidates-parties-promise-on-education",
    "at": "2026-12-27T23:50:30.704Z",
