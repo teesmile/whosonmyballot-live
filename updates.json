@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-28T12:07:37.391Z",
+ "updated": "2026-12-28T12:08:42.605Z",
  "list": [
+  {
+   "slug": "appeal-court-upholds-wali-as-apc-candidate-for-governor-of-yobe",
+   "at": "2026-12-28T12:08:42.605Z",
+   "topic": "Courts",
+   "title": "Appeal Court upholds Wali as APC candidate for Governor of Yobe",
+   "text": [
+    "The Court of Appeal has dismissed a case against Baba Malam Wali, leaving him as the All Progressives Congress (APC) candidate for Governor of Yobe State. The judges were unanimous in the ruling on Wednesday 23 December, The Guardian and Legit.ng reported.",
+    "Mustapha Maihaja, who also ran in the party’s primary on 21 May, had claimed there was over-voting and that the APC broke its own guidelines. Justice Fatima Murtala Amin of the Federal High Court in Damaturu ruled against him on 9 November. She said he had filed the case too late and hadn’t proved the over-voting.",
+    "Maihaja has 14 days from the judgment to go to the Supreme Court. The reports carry no reaction from him. Wali’s lawyer, Baba Dala Fika, asked party members to accept the outcome with humility."
+   ],
+   "means": "INEC’s list has Wali as the APC candidate for the election on 6 February.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/news/appeal-court-affirms-wali-as-yobe-apc-guber-candidate-dismisses-maihajas-suit/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1748380-2027-election-appeal-court-announces-judgment-suit-seeking-sack-apc-governorship-candidate/"
+    },
+    {
+     "name": "Daily Trust, on the November ruling",
+     "url": "https://dailytrust.com/court-dismisses-maihajas-suit-against-walis-yobe-apc-candidacy/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Yobe",
+     "href": "/race/feb-2027-governor-yobe/"
+    }
+   ],
+   "place": "35",
+   "people": [
+    {
+     "name": "WALI BABA MALLAM",
+     "party": "APC",
+     "href": "/c/feb-2027-governor-yobe-apc/",
+     "photo": "photos/feb-2027-governor-yobe-apc.webp"
+    }
+   ]
+  },
   {
    "slug": "apc-picks-abimbola-salu-hundeyin-to-replace-late-adebule-in-lagos-west",
    "at": "2026-12-28T12:07:37.391Z",
