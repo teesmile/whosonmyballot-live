@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-28T12:32:19.710Z",
+ "updated": "2026-12-28T12:32:52.699Z",
  "list": [
+  {
+   "slug": "adc-asks-jigawa-government-for-dutse-stadium-for-atiku-rally-on-30",
+   "at": "2026-12-28T12:32:52.699Z",
+   "topic": "Campaign",
+   "title": "ADC asks Jigawa government for Dutse stadium for Atiku rally on 30 December",
+   "text": [
+    "The African Democratic Congress (ADC) has asked the Jigawa State Government to let it use Dutse Township Stadium for Atiku Abubakar’s presidential campaign rally on Wednesday 30 December. Tribune and The Sun reported the request on Monday 28 December, and neither says whether the government has answered.",
+    "Mati Ali, who heads the media and publicity committee of the party’s governorship campaign in the state, said in a statement that the letters were dated 22 December and signed by Sani Mohammed Gumel as state chairman. The party also wrote to the police and the Nigeria Security and Civil Defence Corps (NSCDC) for security and traffic control. It promised to follow the stadium’s rules, pay what is due and put the place back in order afterwards.",
+    "The Sun reports that a caretaker committee led by Muhammad Ali Tukur Gantsa also claims to run the party in Jigawa, and is announcing the same visit on local radio. The rally was first set for 27 November, but the party postponed it to allow more time for preparations."
+   ],
+   "means": "INEC’s list has Atiku as the ADC candidate for President in the election on 16 January.",
+   "sources": [
+    {
+     "name": "Tribune",
+     "url": "https://tribuneonlineng.com/adc-writes-jigawa-govt-seeks-stadium-for-atikus-campaign-rally/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/2027-confusion-in-jigawa-adc-ahead-of-atikus-dec-30-visit/"
+    },
+    {
+     "name": "Tribune, on the November postponement",
+     "url": "https://tribuneonlineng.com/2027-adc-postpones-atikus-jigawa-presidential-campaign-rally/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Atiku Abubakar, ADC candidate for President",
+     "href": "/c/jan-2027-president-adc/"
+    },
+    {
+     "text": "Every candidate for Governor of Jigawa",
+     "href": "/race/feb-2027-governor-jigawa/"
+    }
+   ],
+   "place": "17",
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "zamfara-government-warns-youths-against-taking-weapons-to-rallies",
    "at": "2026-12-28T12:32:19.710Z",
