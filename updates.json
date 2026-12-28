@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-28T06:46:44.688Z",
+ "updated": "2026-12-28T06:48:40.089Z",
  "list": [
+  {
+   "slug": "court-names-isaac-nwachukwu-as-ndc-candidate-for-imo-north-senate-seat",
+   "at": "2026-12-28T06:48:40.089Z",
+   "topic": "Courts",
+   "title": "Court names Isaac Nwachukwu as NDC candidate for Imo North Senate seat",
+   "text": [
+    "The Federal High Court in Owerri has ruled that Isaac Ugochukwu Nwachukwu, not Matthew Omegara, is the Nigeria Democratic Congress (NDC) candidate for the Imo North Senate seat. Justice I. N. Oweibo gave the judgment on Tuesday 8 December, and newspapers that had seen it reported it from Friday 18 December.",
+    "Nwachukwu sued the party, Omegara and the Independent National Electoral Commission (INEC) in June. The judge found that he had won the consensus primary held on 28 and 29 May, although the NDC announced Omegara as its candidate on 13 June. The party was told to withdraw the certificate it gave Omegara, and INEC was barred from accepting his name for the seat.",
+    "Omegara, who has served two terms in the House of Representatives, hadn’t said publicly what he’d do next when Leadership reported the ruling on Saturday 19 December. The reports carry no reaction from the NDC."
+   ],
+   "means": "INEC’s list still has Omegara as the NDC candidate for the election on 16 January.",
+   "sources": [
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/court-sacks-former-reps-member-as-ndc-senatorial-candidate-in-imo/"
+    },
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/imo-north-court-sacks-omegara-as-ndc-senatorial-candidate/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/imo-north-court-stops-omegara-names-nwachukwu-ndc-candidate/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/court-sacks-ex-imo-rep-member-omegara-as-ndc-senatorial-candidate/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Senate in Imo North",
+     "href": "/race/jan-2027-senate-imo-imo-north/"
+    }
+   ],
+   "place": "16"
+  },
   {
    "slug": "twenty-parties-in-yobe-sign-charter-against-drugs-and-election-violence",
    "at": "2026-12-28T06:46:44.688Z",
