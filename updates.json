@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:50:30.704Z",
+ "updated": "2026-12-28T03:37:31.404Z",
  "list": [
   {
    "slug": "what-six-presidential-candidates-parties-promise-on-education",
@@ -746,12 +746,13 @@
   {
    "slug": "inec-yet-to-decide-on-atikus-candidacy-as-it-waits-for-certified",
    "at": "2026-12-27T15:43:01.075Z",
+   "changed": "2026-12-28T03:37:31.404Z",
    "topic": "Courts",
    "title": "INEC yet to decide on Atiku’s candidacy as it waits for certified judgment",
    "text": [
-    "The Independent National Electoral Commission (INEC) hasn’t taken a decision on Atiku Abubakar’s candidacy for President because it is still waiting for the certified copy of a Court of Appeal judgment on his party, the African Democratic Congress (ADC). Mohammed Haruna, the INEC commissioner in charge of voter education, said this to The Punch in a report published on Sunday 27 December.",
-    "Haruna had also told Daily Trust after the judgment on Wednesday 23 December that INEC would wait for the certified copy before acting. The commission has said it will consult its legal department too.",
-    "The Court of Appeal in Abuja upheld a ruling that removed the ADC leadership headed by David Mark. Justice Polycarp Kwarhar said the party’s candidates weren’t part of the case, and that it could be unfair to extend the ruling to them when no court had heard their side. The ADC says Atiku is still its candidate and that it’ll go to the Supreme Court over its leadership."
+    "The Independent National Electoral Commission (INEC) hasn’t taken a decision on Atiku Abubakar’s candidacy for President because it is still waiting for the certified copy of a Court of Appeal judgment on his party, the African Democratic Congress (ADC). Mohammed Haruna, the INEC commissioner in charge of voter education, said this to The Punch in a report published on Sunday 27 December. The ADC said the same day that it had reviewed a certified copy.",
+    "The Court of Appeal in Abuja on Wednesday 23 December upheld a ruling that removed the ADC leadership headed by David Mark. Premium Times reports that the judgment has no specific order cancelling the nomination of Atiku or any other ADC candidate. The Gazette, which reported on the certified copy, says the judges didn’t declare the nominations valid either.",
+    "ADC spokesman Bolaji Abdullahi said the party’s lawyers had prepared applications to put the judgment on hold until the Supreme Court decides its appeal. He had said on Saturday 26 December that an election without Atiku wouldn’t be credible. The Lagos All Progressives Congress (APC) spokesman, Seye Oladejo, said the country would vote with or without him, and that he was free to contest."
    ],
    "means": "INEC’s list still has Atiku as the ADC candidate for the election on 16 January, with Rotimi Amaechi as his running mate.",
    "sources": [
@@ -760,12 +761,24 @@
      "url": "https://www.naijanews.com/2026/12/27/no-decision-atikus-candidacy-inec/"
     },
     {
-     "name": "Daily Trust",
-     "url": "https://dailytrust.com/atikus-ticket-in-limbo/"
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/top-news/935086-adc-warns-tinubu-against-excluding-atiku-other-candidates-from-elections.html"
     },
     {
-     "name": "Legit.ng",
-     "url": "https://www.legit.ng/politics/1748813-btreaking-inec-takes-decision-retaining-atikus-2027-election/"
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/27/2027-adc-warns-tinubu-against-alleged-moves-to-block-atiku-other-candidates/"
+    },
+    {
+     "name": "The Gazette",
+     "url": "https://thegazette.ng/atiku-nomination-not-cancelled-appeal-court-copy/"
+    },
+    {
+     "name": "Channels TV, on the ADC’s Saturday statement",
+     "url": "https://www.channelstv.com/2026/12/26/there-will-be-no-credible-presidential-election-in-2027-without-atiku-adc/"
+    },
+    {
+     "name": "Vanguard, on the Lagos APC",
+     "url": "https://www.vanguardngr.com/2026/12/2027-elections-ll-hold-with-or-without-atiku-lagos-apc-tells-kenneth-okonkwo/"
     },
     {
      "name": "BusinessDay",
