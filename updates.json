@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29T15:47:49.931Z",
+ "updated": "2026-12-29T16:09:32.386Z",
  "list": [
+  {
+   "slug": "inecs-irev-portal-not-set-to-show-ward-local-government-or-state",
+   "at": "2026-12-29T16:09:32.386Z",
+   "topic": "Voting",
+   "title": "INEC’s IReV portal not set to show ward, local government or state collation sheets in 2027",
+   "text": [
+    "The Independent National Electoral Commission (INEC) has said its Result Viewing Portal (IReV) won’t carry the result sheets from ward, local government and state collation centres in the 2027 elections. Its director of information and communication technology, Lawrence Bayode, said on Tuesday 17 November in Abuja that the system needed for this hadn’t been developed. “We have not built the system; we have not tested the system,” he said.",
+    "IReV shows the result sheets from polling units. Results are then added up by hand at the collation centres before a winner is declared, and INEC chairman Joash Amupitan told Channels Television that the portal isn’t the legal platform for that work.",
+    "Premium Times raised the gap again on Tuesday 29 December, reporting that voters may not be able to check the collation figures online. At the November meeting, organised by Yiaga Africa, participants asked INEC to publish those sheets too, so that people could compare them with polling unit results."
+   ],
+   "means": "On IReV you’ll be able to check your polling unit’s result sheet, but not the ward sheet that adds it to others.",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/features-and-interviews/935520-2027-the-9649-presidential-collation-tallies-voters-may-not-see-on-irev.html"
+    },
+    {
+     "name": "THEWILL",
+     "url": "https://thewillnews.com/2027-inec-says-it-lacks-technology-to-upload-election-results-beyond-polling-units-on-irev/"
+    },
+    {
+     "name": "The Real Media",
+     "url": "https://therealmediang.com/news/2027-inec-chairman-accepts-responsibility-for-possible-glitches"
+    }
+   ],
+   "picture": "polling-unit"
+  },
   {
    "slug": "adc-tells-inec-of-supreme-court-appeals-and-asks-it-not-to-alter",
    "at": "2026-12-29T15:47:49.931Z",
