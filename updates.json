@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-29T06:46:18.564Z",
+ "updated": "2026-12-29T06:47:46.154Z",
  "list": [
+  {
+   "slug": "ekwunife-wins-new-apc-primary-for-anambra-central-senate-seat",
+   "at": "2026-12-29T06:47:46.154Z",
+   "topic": "Candidates",
+   "title": "Ekwunife wins new APC primary for Anambra Central Senate seat",
+   "text": [
+    "Senator Uche Ekwunife has won a new All Progressives Congress (APC) primary for the Anambra Central Senate seat, keeping the party’s ticket. She was the only aspirant in the vote in Awka on Monday 28 December, Nigerian Tribune and New Telegraph reported. Prof. Chinedu Ochinanwata, who chaired the party’s primary committee, declared her the candidate, and Tribune said the Independent National Electoral Commission (INEC) monitored the exercise.",
+    "The Federal High Court in Abuja had cancelled her earlier nomination on 18 December and given the APC 14 days to vote again. It held that no recognised primary had taken place after the party’s first candidate, Ngozi Chiedu, withdrew.",
+    "Ekwunife said after the judgment that she would appeal, arguing that she hadn’t been served with the court papers or given a chance to defend herself. The reports of Monday’s primary don’t say whether she’s still doing so."
+   ],
+   "means": "INEC’s list has Ekwunife as the APC candidate for the election on 16 January.",
+   "sources": [
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/2027-ekwunife-emerges-apc-candidate-for-anambra-central-after-fresh-primary/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/2027-ekwunife-wins-apc-primary-election-again/"
+    },
+    {
+     "name": "Voice of Nigeria, on the judgment",
+     "url": "https://von.gov.ng/ekwunife-campaign-council-explore-appeal-after-court-ruling/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Senate in Anambra Central",
+     "href": "/race/jan-2027-senate-anambra-anambra-central/"
+    }
+   ],
+   "place": "04",
+   "people": [
+    {
+     "name": "EKWUNIFE UCHE LILIAN",
+     "party": "APC",
+     "href": "/c/jan-2027-senate-anambra-anambra-central-apc/",
+     "photo": "photos/jan-2027-senate-anambra-anambra-central-apc.webp"
+    }
+   ]
+  },
   {
    "slug": "data-group-says-inecs-voter-register-still-has-shared-voter-id-numbers",
    "at": "2026-12-29T06:37:41.621Z",
