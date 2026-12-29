@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-29T22:34:52.402Z",
+ "updated": "2026-12-29T22:56:10.069Z",
  "list": [
+  {
+   "slug": "court-voids-luhmans-ndc-nomination-for-oshodi-isolo-i-house-of",
+   "at": "2026-12-29T22:56:10.069Z",
+   "topic": "Courts",
+   "title": "Court voids Luhman’s NDC nomination for Oshodi-Isolo I House of Representatives seat",
+   "text": [
+    "The Federal High Court in Lagos has set aside Ibrahim Luhman’s nomination as the Nigeria Democratic Congress (NDC) candidate for the House of Representatives in Oshodi-Isolo Federal Constituency I, Lagos. Justice Akintayo Aluko held that Olumuyiwa Owadara won the party’s primary of 29 May.",
+    "The judgment was delivered on Wednesday 23 December, and Premium Times reported it from a certified true copy on Tuesday 29 December. Mustapha Okandeji, a party member who had qualified to run in the primary, brought the case. Aluko didn’t accept his claim that violence disrupted the vote, which the NDC had maintained was properly held.",
+    "In an earlier suit filed by Owadara himself, the same judge ruled on 20 October that the Independent National Electoral Commission (INEC) should recognise him as the candidate. Owadara’s lawyer, Festus Ogun, said the Court of Appeal has since dismissed the NDC’s appeal against that ruling, according to Premium Times."
+   ],
+   "means": "INEC’s list of 31 October, which this site shows, already has Owadara as the NDC candidate for this seat.",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/regional/ssouth-west/935595-2027-court-sacks-ndcs-reps-candidate-in-lagos.html"
+    },
+    {
+     "name": "TheNigeriaLawyer",
+     "url": "https://thenigerialawyer.com/2027-elections-court-nullifies-ndcs-nomination-of-ibrahim-luhman-for-oshodi-isolo-federal-constituency-i-affirms-owadara-as-primary-winnerr/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for the House of Representatives in Oshodi/Isolo I",
+     "href": "/race/jan-2027-house-lagos-oshodi-isolo-i/"
+    }
+   ],
+   "place": "24",
+   "picture": "court-practice-books"
+  },
   {
    "slug": "appeal-court-affirms-erondu-as-apc-candidate-for-abia-south-senate-seat",
    "at": "2026-12-29T20:26:43.743Z",
