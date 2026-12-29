@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:51:40.687Z",
+ "updated": "2026-12-29T09:51:42.884Z",
  "list": [
   {
    "slug": "apc-governors-to-meet-in-owerri-on-29-december-with-2027-elections-on",
@@ -153,15 +153,24 @@
   {
    "slug": "ekwunife-wins-new-apc-primary-for-anambra-central-senate-seat",
    "at": "2026-12-29T06:47:46.154Z",
+   "changed": "2026-12-29T09:51:42.884Z",
    "topic": "Candidates",
-   "title": "Ekwunife wins new APC primary for Anambra Central Senate seat",
+   "title": "Rival APC primaries name Ekwunife and Thankgod for Anambra Central Senate seat",
    "text": [
-    "Senator Uche Ekwunife has won a new All Progressives Congress (APC) primary for the Anambra Central Senate seat, keeping the party’s ticket. She was the only aspirant in the vote in Awka on Monday 28 December, Nigerian Tribune and New Telegraph reported. Prof. Chinedu Ochinanwata, who chaired the party’s primary committee, declared her the candidate, and Tribune said the Independent National Electoral Commission (INEC) monitored the exercise.",
-    "The Federal High Court in Abuja had cancelled her earlier nomination on 18 December and given the APC 14 days to vote again. It held that no recognised primary had taken place after the party’s first candidate, Ngozi Chiedu, withdrew.",
-    "Ekwunife said after the judgment that she would appeal, arguing that she hadn’t been served with the court papers or given a chance to defend herself. The reports of Monday’s primary don’t say whether she’s still doing so."
+    "Two separate All Progressives Congress (APC) primaries held on Monday 28 December have named different winners for the Anambra Central Senate seat. A committee chaired by Prof. Chinedu Ochinanwata declared Senator Uche Ekwunife the candidate, Nigerian Tribune and New Telegraph reported. At the party’s state secretariat in Awka, returning officer Obi Ibegbunam declared Tochukwu Thankgod, a lawyer, Punch and Naija News reported.",
+    "The Federal High Court in Abuja cancelled Ekwunife’s nomination on 18 December, in a suit filed by Thankgod, and gave the APC 14 days to vote again. Thankgod says only the secretariat vote obeyed the order. Ekwunife says the party cleared her alone to contest.",
+    "Reports of both exercises say Independent National Electoral Commission (INEC) officials monitored. Ekwunife said after the judgment that she would appeal."
    ],
-   "means": "INEC’s list has Ekwunife as the APC candidate for the election on 16 January.",
+   "means": "For this seat, the APC name on INEC’s list for 16 January is still Ekwunife’s.",
    "sources": [
+    {
+     "name": "Punch",
+     "url": "https://punchng.com/ekwunife-loses-apc-anambra-central-senatorial-ticket-in-court-ordered-fresh-primary/"
+    },
+    {
+     "name": "Naija News",
+     "url": "https://naijanews.com/2026/12/29/anambra-central-thankgod-ekwunife-as-apc-senatorial-candidate"
+    },
     {
      "name": "Nigerian Tribune",
      "url": "https://tribuneonlineng.com/2027-ekwunife-emerges-apc-candidate-for-anambra-central-after-fresh-primary/"
@@ -171,8 +180,8 @@
      "url": "https://newtelegraphng.com/2027-ekwunife-wins-apc-primary-election-again/"
     },
     {
-     "name": "Voice of Nigeria, on the judgment",
-     "url": "https://von.gov.ng/ekwunife-campaign-council-explore-appeal-after-court-ruling/"
+     "name": "New Telegraph, on the appeal",
+     "url": "https://newtelegraphng.com/ekwunife-appeals-court-judgement-against-her-candidacy/"
     }
    ],
    "links": [
