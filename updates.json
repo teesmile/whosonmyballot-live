@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-29T07:42:13.920Z",
+ "updated": "2026-12-29T07:43:19.999Z",
  "list": [
+  {
+   "slug": "inec-voter-card-collection-closes-on-thursday-31-december",
+   "at": "2026-12-29T07:43:19.999Z",
+   "topic": "Voting",
+   "title": "INEC voter card collection closes on Thursday 31 December",
+   "text": [
+    "Registered voters who haven’t collected their Permanent Voter Cards (PVCs) have until Thursday 31 December to get them, under the timetable of the Independent National Electoral Commission (INEC). Collection is at INEC’s local government area offices, and at area council offices in the Federal Capital Territory, except on public holidays.",
+    "INEC National Commissioner Mohammed Haruna announced the dates in a statement in early December, the News Agency of Nigeria reported. He said cards must be collected in person and nobody can pick one up for somebody else. New voters, people who moved their registration or asked for a replacement, and those with cards left from earlier exercises can collect.",
+    "INEC Chairman Joash Amupitan said on Tuesday 22 December that cards for some voters who moved their registration were still outstanding in a few states, according to Legit.ng. Such voters can download their cards from INEC’s website."
+   ],
+   "means": "The election for President and the National Assembly is on 16 January, and for governors and state assemblies on 6 February.",
+   "guide": {
+    "who": "For registered voters who don’t have their PVC yet. If you already have your card for your current polling unit, you don’t need to do anything.",
+    "title": "How to collect your voter card by 31 December",
+    "steps": [
+     "Find the INEC office for the local government area where you’re registered, starting with [INEC’s state offices](https://www.inecnigeria.org/about/state-offices). In the Federal Capital Territory, go to the area council office.",
+     "Go there yourself on a working day, no later than Thursday 31 December.",
+     "Ask the INEC staff for your Permanent Voter Card.",
+     "Before you leave, check that the card is yours and shows your correct details and polling unit."
+    ],
+    "help": "If you moved your registration and your card isn’t ready, INEC offers a downloadable PVC through [its website](https://www.inecnigeria.org/). For other problems, ask at the INEC office or call 0700-CALL-INEC (0700-2255-4632)."
+   },
+   "sources": [
+    {
+     "name": "News Agency of Nigeria",
+     "url": "https://nannews.ng/pvcs-2/"
+    },
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/07/inec-to-suspend-pvc-collection/"
+    },
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/07/inec-sets-december-31-deadline-for-pvc-collection-ahead-of-2027-elections/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1748266-inec-approves-downloadable-pvcs-voters-awaiting-cards-2027-elections/"
+    },
+    {
+     "name": "INEC, state offices",
+     "url": "https://www.inecnigeria.org/about/state-offices"
+    }
+   ]
+  },
   {
    "slug": "ekwunife-wins-new-apc-primary-for-anambra-central-senate-seat",
    "at": "2026-12-29T06:47:46.154Z",
