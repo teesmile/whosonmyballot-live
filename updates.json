@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:30:50.637Z",
+ "updated": "2026-12-29T21:52:02.991Z",
  "list": [
   {
    "slug": "appeal-court-affirms-erondu-as-apc-candidate-for-abia-south-senate-seat",
@@ -185,17 +185,27 @@
   {
    "slug": "inec-swears-in-two-new-resident-electoral-commissioners-from-ekiti-and",
    "at": "2026-12-29T17:36:14.834Z",
+   "changed": "2026-12-29T21:52:02.991Z",
    "topic": "Voting",
-   "title": "INEC swears in two new resident electoral commissioners, from Ekiti and Jigawa",
+   "title": "INEC posts two new resident commissioners and moves four others after swearing-in",
    "text": [
-    "The Independent National Electoral Commission (INEC) swore in two new Resident Electoral Commissioners in Abuja on Tuesday 29 December, 18 days before the elections of 16 January. Dr Samuel Akinjude Akinleye is from Ekiti, while the other appointee, Zahradeen Bahiru Sanusi, comes from Jigawa.",
-    "INEC chairman Joash Amupitan told them there was no time to settle in, and asked them to work on moving election materials to where they’re needed, protecting the system for managing results, security and public trust. He said the commission would work with security agencies to keep voters and staff safe, and wouldn’t accept misconduct by its officials."
+    "The Independent National Electoral Commission (INEC) on Tuesday 29 December posted its two new Resident Electoral Commissioners and moved four others, 18 days before the elections of 16 January. INEC chairman Joash Amupitan announced the changes in Abuja after swearing in Dr Samuel Akinjude Akinleye from Ekiti and Zahradeen Bahiru Sanusi from Jigawa.",
+    "Sanusi goes to the Federal Capital Territory. The Eagle Online reported that Akinleye goes to Osun, while Vanguard, quoting the News Agency of Nigeria, gave his posting as Ekiti. Dr Adeniran Tella moves from Oyo to Ekiti, and Dr Bunmi Omoseyindemi from Ekiti to Oyo. Abdul Zango was reassigned from Kano to Kebbi, while Abubakar Dambo moves from Kebbi to Kano.",
+    "Amupitan told the new commissioners there was no time to settle in, and warned that INEC wouldn’t accept misconduct by its officials."
    ],
    "means": "A Resident Electoral Commissioner heads INEC’s work in a state.",
    "sources": [
     {
      "name": "Vanguard",
-     "url": "https://www.vanguardngr.com/2026/12/2027-no-excuses-no-time-for-honeymoon-amupitan-tells-new-inec-recs/"
+     "url": "https://www.vanguardngr.com/2026/12/inec-chairman-swears-in-2-recs-redeploys-4-others/"
+    },
+    {
+     "name": "The Eagle Online",
+     "url": "https://theeagleonline.com.ng/2027-inec-posts-new-recs-to-osun-fct/"
+    },
+    {
+     "name": "Beloud",
+     "url": "https://www.beloud.com/news/154698444"
     },
     {
      "name": "TVC News",
