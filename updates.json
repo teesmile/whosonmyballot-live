@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:37:41.621Z",
+ "updated": "2026-12-29T06:46:18.564Z",
  "list": [
   {
    "slug": "data-group-says-inecs-voter-register-still-has-shared-voter-id-numbers",
@@ -2149,17 +2149,30 @@
   {
    "slug": "how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one",
    "at": "2026-12-26T16:10:00.000Z",
+   "changed": "2026-12-29T06:46:18.564Z",
    "topic": "Voting",
    "title": "How to download your voter’s card from INEC’s website",
    "text": [
-    "You can download and print your voter’s card if you applied on INEC’s portal to transfer to another polling unit, replace a lost or damaged card or correct your details. If you registered for the first time, you’ll have to collect the card in person.",
-    "Go to cvr.inecnigeria.org, choose Get Downloadable PVC and sign in with the email address you applied with, then pick your application, save the slip and print it. If somebody else applied for you, the nearest INEC office can print it."
+    "You can download and print your voter’s card if you applied on INEC’s portal to transfer to another polling unit, replace a lost or damaged card or correct your details.",
+    "If you registered for the first time, you’ll have to collect the card in person, and INEC stops giving cards out on Thursday 31 December."
    ],
    "means": "INEC says you can vote with the printed slip.",
+   "guide": {
+    "who": "This option covers eligible requests to transfer your registration, update your voter details or replace a PVC. If you’re a first-time registrant, [contact your local INEC office](https://www.inecnigeria.org/about/state-offices) about collecting your card.",
+    "title": "How to get your printed PVC slip",
+    "steps": [
+     "Start with [INEC’s download instructions](https://www.inecnigeria.org/press/get-your-downloadable-pvc), then open the [voter registration portal](https://cvr.inecnigeria.org/) and choose **Get Downloadable PVC**. If you land on the general homepage, [find your nearest INEC office](https://www.inecnigeria.org/about/state-offices) for help.",
+     "Sign in with the email address you used for the original application.",
+     "Select the eligible request. If the slip is still being prepared, wait a few minutes.",
+     "Choose **Download** and save the slip. You can scan its QR code to check that it’s genuine.",
+     "Print the slip and take it to your registered polling unit. See [what to bring on election day](/election-day/#expect)."
+    ],
+    "help": "If someone else submitted your application, INEC says its nearest office can print the slip for you. If the portal redirects or your request doesn’t appear, use [INEC’s state and local office directory](https://www.inecnigeria.org/about/state-offices) to ask for help."
+   },
    "sources": [
     {
      "name": "INEC",
-     "url": "https://inecnigeria.org/"
+     "url": "https://www.inecnigeria.org/press/get-your-downloadable-pvc"
     },
     {
      "name": "Vanguard",
@@ -2172,8 +2185,8 @@
    ],
    "links": [
     {
-     "text": "Voting: dates, times and what to bring",
-     "href": "/election-day/"
+     "text": "What to bring on election day",
+     "href": "/election-day/#expect"
     }
    ],
    "picture": "voter-at-the-ballot-boxes",
