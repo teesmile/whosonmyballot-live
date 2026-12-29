@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-29T17:36:14.834Z",
+ "updated": "2026-12-29T18:38:49.317Z",
  "list": [
+  {
+   "slug": "inecs-website-names-the-commissioner-heading-its-office-in-each-state",
+   "at": "2026-12-29T18:38:49.317Z",
+   "topic": "Voting",
+   "title": "INEC’s website names the commissioner heading its office in each state and Abuja",
+   "text": [
+    "The Independent National Electoral Commission (INEC) has a list on its website of the 37 Resident Electoral Commissioners (RECs) who head its work in the 36 states and the Federal Capital Territory, Blueprint and Pulse reported on Tuesday 29 December.",
+    "RECs supervise INEC’s electoral officers, election preparations and logistics in the states. The president appoints them and INEC decides where each one serves, so a commissioner may have been moved since appointment.",
+    "Blueprint noted that the website presents the list as a directory of serving commissioners and state offices, and doesn’t describe it as a fresh appointment of all 37."
+   ],
+   "guide": {
+    "who": "Anyone can use INEC’s directory, and you don’t need to sign in or give your details.",
+    "title": "How to find INEC’s commissioner and office for your state",
+    "steps": [
+     "Open [INEC’s state offices directory](https://www.inecnigeria.org/about/state-offices).",
+     "Under **Filter Zone**, choose your part of the country, such as **North West** or **South South**, or leave it on **All**.",
+     "Find your state and note the name of the Resident Electoral Commissioner and the address of INEC’s state headquarters. Once you have both, you’re done."
+    ],
+    "help": "If the page doesn’t load or your state’s details don’t show, ask at the INEC office in your Local Government Area."
+   },
+   "sources": [
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/inec-publishes-list-of-37-recs-ahead-of-2027-general-elections/"
+    },
+    {
+     "name": "Pulse",
+     "url": "https://www.pulse.ng/story/full-list-inec-resident-electoral-commissioners-2027-2026122915020721615"
+    },
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/about/state-offices"
+    }
+   ]
+  },
   {
    "slug": "inec-swears-in-two-new-resident-electoral-commissioners-from-ekiti-and",
    "at": "2026-12-29T17:36:14.834Z",
