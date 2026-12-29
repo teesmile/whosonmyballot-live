@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-29T23:18:10.441Z",
+ "updated": "2026-12-29T23:20:27.907Z",
  "list": [
+  {
+   "slug": "what-the-apc-ndc-and-adc-manifestos-promise-on-education",
+   "at": "2026-12-29T23:20:27.907Z",
+   "topic": "Campaign",
+   "title": "What the APC, NDC and ADC manifestos promise on education",
+   "text": [
+    "The All Progressives Congress (APC), the Nigeria Democratic Congress (NDC) and the African Democratic Congress (ADC) have made different promises on education for the 2027 elections. President Bola Tinubu’s APC wants 20,000 more teachers and, by 2031, only half as many children out of school, according to Politics Digest and First Weekly.",
+    "Peter Obi’s NDC proposes to cut that number by half sooner, by 2029, and to get almost every child into school two years later. The Whistler and Channels TV reported that it would also give education no less than 12 per cent of federal spending by 2031. According to The Whistler, candidates in public schools would pay nothing to register for WAEC, NECO and JAMB examinations.",
+    "The ADC, whose candidate is Atiku Abubakar, says it would declare an emergency in education. Its National Secretary, Rauf Aregbesola, said on Tuesday 8 December that public money would follow each pupil, with the same minimum for every student in all states."
+   ],
+   "means": "INEC’s list has 18 candidates for President, among them Tinubu, Atiku and Obi.",
+   "sources": [
+    {
+     "name": "Politics Digest",
+     "url": "https://politicsdigest.ng/apc-unveils-manifesto/"
+    },
+    {
+     "name": "First Weekly",
+     "url": "https://www.firstweeklymagazine.com/tinubu-targets-50-reduction-in-out-of-school-children-pledges-20000-new-teachers-by-2031/"
+    },
+    {
+     "name": "The Whistler",
+     "url": "https://thewhistler.ng/obi-kwankwaso-unveil-manifesto-promise-state-police-15-health-12-education-funding/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/08/2027-obi-kwankwaso-promise-one-term-presidency-set-2031-targets/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-adc-vows-education-emergency-bans-kickbacks-vote-buying/"
+    },
+    {
+     "name": "OsunDefender",
+     "url": "https://osundefender.com/full-speech-adc-will-declare-emergency-in-education-make-living-affordable-for-nigerians-aregbesola/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "picture": "primary-school",
+   "video": {
+    "id": "u2Z8iwQfTL8",
+    "title": "APC,NDC, ADC UNVEIL COMPETING EDUCATION PLANS",
+    "by": "Arise News"
+   }
+  },
   {
    "slug": "appeal-court-affirms-udende-as-apc-candidate-for-benue-north-east",
    "at": "2026-12-29T23:18:10.441Z",
