@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:47:46.154Z",
+ "updated": "2026-12-29T06:55:17.652Z",
  "list": [
   {
    "slug": "ekwunife-wins-new-apc-primary-for-anambra-central-senate-seat",
@@ -2102,15 +2102,24 @@
   {
    "slug": "inec-stops-giving-out-voters-cards-on-thursday-31-december",
    "at": "2026-12-26T16:12:00.000Z",
-   "changed": "2026-12-27T01:11:37.642Z",
+   "changed": "2026-12-29T06:55:17.652Z",
    "topic": "Voting",
    "title": "PVC collection ends on Thursday 31 December",
    "text": [
     "Thursday 31 December is the last day to collect a Permanent Voter Card (PVC), INEC says. The cards are at its local government offices in every state, and at the Area Council offices in the FCT.",
-    "The offices won’t give out cards on public holidays, and Monday 28 December is one, so the days left are Tuesday 29, Wednesday 30 and Thursday 31 December. You can go for a new card, a transfer or a replacement, or an older card you never picked up.",
-    "You have to go yourself, because INEC doesn’t let anybody collect a card for another person."
+    "The offices won’t give out cards on public holidays, and Monday 28 December is one, so the days left are Tuesday 29, Wednesday 30 and Thursday 31 December. You can go for a new card, a transfer or a replacement, or an older card you never picked up."
    ],
    "means": "INEC hasn’t announced any collection after that date.",
+   "guide": {
+    "title": "How to collect your card",
+    "steps": [
+     "Find the INEC office of the local government where you registered on [INEC’s list of state and local offices](https://www.inecnigeria.org/about/state-offices).",
+     "Go yourself, because INEC doesn’t let anybody collect a card for another person.",
+     "Go in the morning. Some offices, such as Ondo’s, attend to voters only from 9am to 3pm.",
+     "Keep the card for election day, and see [what else to expect at your polling unit](/election-day/#expect)."
+    ],
+    "help": "If you asked INEC for a transfer, a correction or a replacement, you can also [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/)."
+   },
    "sources": [
     {
      "name": "INEC",
@@ -2119,6 +2128,10 @@
     {
      "name": "Channels TV",
      "url": "https://www.channelstv.com/2026/12/04/inec-moves-pvc-collection-to-wards-nationwide-for-one-week/"
+    },
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/news-2/article/2027-inec-ondo-confirms-arrival-of-pvcs-for-transfer-voters/"
     },
     {
      "name": "Legit.ng",
