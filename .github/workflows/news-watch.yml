@@ -1,0 +1,82 @@
+name: News watch
+# About 60 times a day (owner, 26 Dec 2026): look at what the newsrooms have put out about the elections, and put up an update
+# when there is news. GitHub starts only a few of the timed runs below, hours apart, so every look starts the next one itself,
+# which then waits 20 minutes: that is the wait timer of the environment "news-pause", and it takes no runner. A look by hand
+# ("now") doesn't wait. The site's code and the desk are private repositories, each opened with a key that can only read it: the
+# desk says what is looked for and how it's written, and what goes up has to pass the code's scripts/updates.mjs like every
+# other update. It stops after the governorship elections: see the last date below.
+on:
+  schedule:
+    - cron: "*/10 5-21 * * *"
+  workflow_dispatch:
+    inputs:
+      now:
+        description: Look at once, without the 20 minutes first
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: news-watch
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: ${{ inputs.now && 'news-now' || 'news-pause' }}
+      deployment: false
+    steps:
+      - name: Is it still election time?
+        id: time
+        run: if [ "$(date -u +%F)" \< "2027-02-21" ]; then echo "yes=1" >> "$GITHUB_OUTPUT"; fi
+      - name: The code and the desk
+        id: desk
+        if: steps.time.outputs.yes
+        env:
+          SITE_KEY: ${{ secrets.SITE_KEY }}
+          DESK_KEY: ${{ secrets.DESK_KEY }}
+          GIT_LFS_SKIP_SMUDGE: 1
+        run: |
+          install -m 700 -d ~/.ssh
+          (umask 077; printf '%s\n' "$SITE_KEY" > ~/.ssh/site; printf '%s\n' "$DESK_KEY" > ~/.ssh/desk)
+          with() { echo "ssh -i ~/.ssh/$1 -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o LogLevel=ERROR"; }
+          git clone --quiet --depth 1 --filter=blob:none --sparse -c core.sshCommand="$(with site)" git@github.com:teesmile/whos-on-my-ballot.git site
+          git -C site sparse-checkout set scripts src/lib data/generated/races data/generated/geo
+          git clone --quiet --depth 1 -c core.sshCommand="$(with desk)" git@github.com:teesmile/ballot-desk.git site/desk
+          echo "yes=1" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.desk.outputs.yes
+        with:
+          node-version: 22
+      - uses: actions/cache/restore@v4
+        if: steps.desk.outputs.yes
+        with:
+          path: site/seen.json
+          key: news-desk-${{ github.run_id }}
+          restore-keys: news-desk-
+      - name: Look
+        id: look
+        if: steps.desk.outputs.yes
+        working-directory: site
+        env:
+          LIVE_REPO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          NEWS_KEY: ${{ secrets.NEWS_KEY }}
+          AT_ONCE: ${{ inputs.now }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON desk/look.mjs
+      - uses: actions/cache/save@v4
+        if: always() && steps.look.outcome != 'skipped'
+        with:
+          path: site/seen.json
+          key: news-desk-${{ github.run_id }}
+      - name: The next look, in 20 minutes
+        if: always() && steps.look.outcome != 'skipped' && steps.look.outputs.next != 'no'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run news-watch.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
