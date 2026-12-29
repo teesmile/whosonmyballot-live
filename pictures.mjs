@@ -2,7 +2,7 @@
 // use them as long as the author and the licence are named, so this keeps both, and refuses a file without a free licence.
 import fs from 'node:fs'
 
-const HEADERS = { 'User-Agent': 'whosonmyballot.ng (https://whosonmyballot.ng; corrections@anthonyugwuja.dev)' }
+const HEADERS = { 'User-Agent': 'whosonmyballot.ng (https://whosonmyballot.ng; corrections@whosonmyballot.ng)' }
 const FREE = /^(?:CC0|CC BY(?:-SA)? \d|Public domain)/i
 const wait = s => new Promise(done => setTimeout(done, s * 1000))
 const words = html => (html ?? '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#0?39;|&quot;/g, '\'').replace(/\s+/g, ' ').trim()
@@ -17,9 +17,13 @@ async function get(url) {
 }
 
 const list = JSON.parse(fs.readFileSync('pictures.json', 'utf8'))
+// The run may take 15 minutes. What there is no time for stays in the list, and the next run fetches it.
+const until = Date.now() + 9 * 60_000
 let failed = 0
+let left = 0
 for (const [name, p] of Object.entries(list)) {
   if (p.file || !p.commons) continue
+  if (Date.now() > until) { left++; continue }
   try {
     const ask = new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', titles: p.commons, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280', iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist' })
     const page = (await (await get(`https://commons.wikimedia.org/w/api.php?${ask}`)).json()).query.pages[0]
@@ -44,4 +48,5 @@ for (const [name, p] of Object.entries(list)) {
   }
 }
 fs.writeFileSync('pictures.json', `${JSON.stringify(list, null, 1)}\n`)
+if (left) console.log(`${left} are still to be fetched, by the next run`)
 process.exitCode = failed ? 1 : 0
