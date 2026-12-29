@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-29T14:23:48.014Z",
+ "updated": "2026-12-29T15:47:49.931Z",
  "list": [
+  {
+   "slug": "adc-tells-inec-of-supreme-court-appeals-and-asks-it-not-to-alter",
+   "at": "2026-12-29T15:47:49.931Z",
+   "topic": "Courts",
+   "title": "ADC tells INEC of Supreme Court appeals and asks it not to alter candidates’ list",
+   "text": [
+    "The African Democratic Congress (ADC) says it has formally told the Independent National Electoral Commission (INEC) that it is appealing to the Supreme Court, and wants its candidates left on the list while the case continues. A statement on Tuesday 29 December, signed by Phrank Shaibu of the ADC Presidential Campaign Council, said the party’s lawyers had written to the commission and that an application to stay the Court of Appeal judgments is pending.",
+    "According to the party, its candidates weren’t specifically disqualified by the Federal High Court or on appeal, and Atiku Abubakar is still running for president on its ticket. Its lawyers’ letter told the commission: “INEC must not manufacture a judicial consequence that the courts themselves did not pronounce.”",
+    "On 23 December the Court of Appeal in Abuja upheld the nullification of the ADC leadership headed by David Mark. Channels TV reported that it also affirmed an order stopping INEC from recognising candidates nominated by that leadership."
+   ],
+   "means": "INEC’s list, as shown on this site, still has Atiku Abubakar as the ADC candidate for President.",
+   "sources": [
+    {
+     "name": "Peoples Gazette",
+     "url": "https://gazettengr.com/appeal-court-rulings-adc-heads-to-supreme-court-warns-inec-against-tampering-with-candidates-list/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/adc-notifies-inec-of-supreme-court-appeals-warns-against-altering-candidates-list/"
+    },
+    {
+     "name": "Daily Nigerian",
+     "url": "https://dailynigerian.com/adc-notifies-inec-supreme/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/23/appeal-court-upholds-judgement-sacking-mark-led-adc-exco-voiding-atikus-candidacy/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Atiku Abubakar, ADC candidate for President",
+     "href": "/c/jan-2027-president-adc/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "efcc-warns-against-money-laundering-and-naira-abuse-ahead-of-the-2027",
    "at": "2026-12-29T14:23:48.014Z",
