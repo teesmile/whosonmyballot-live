@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:42:11.284Z",
+ "updated": "2026-12-29T07:42:13.920Z",
  "list": [
   {
    "slug": "ekwunife-wins-new-apc-primary-for-anambra-central-senate-seat",
@@ -450,12 +450,13 @@
   {
    "slug": "zamfara-government-warns-youths-against-taking-weapons-to-rallies",
    "at": "2026-12-28T12:32:19.710Z",
+   "changed": "2026-12-29T07:42:13.920Z",
    "topic": "Security",
    "title": "Zamfara government warns youths against taking weapons to rallies",
    "text": [
     "The Zamfara State Government has warned young people not to carry guns or other dangerous weapons to political rallies, meetings and processions. AIT and TVC News reported the statement ahead of the All Progressives Congress (APC) presidential campaign rally set for Gusau on Monday 28 December.",
     "Nuhu Salihu Anka, the Director-General of Media and Communication at Government House, signed the statement. He said the warning covers everybody, whichever party or group they belong to, and that nobody would be allowed to use politics as cover for threatening public peace.",
-    "The government asked politicians, community leaders and youth groups to pass the message on to their supporters. It also wants residents to report anything suspicious to the security agencies. The reports don’t mention any particular incident or arrest behind the warning."
+    "The government asked politicians, community leaders and youth groups to pass the message on to their supporters. Daily Trust reported that the warning followed incidents of violence at earlier APC campaign rallies in the Birnin Magaji and Maradun local government areas."
    ],
    "sources": [
     {
@@ -465,6 +466,10 @@
     {
      "name": "TVC News",
      "url": "https://www.tvcnews.tv/zamfara-govt-warns-youths-against-attending-public-gatherings-with-weapons/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/zamfara-govt-warns-youths-against-carrying-weapons-to-political-rallies/"
     }
    ],
    "links": [
