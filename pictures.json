@@ -344,21 +344,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:2023_Elections_in_Nigeria_20.jpg"
  },
- "inec-office-kafanchan": {
-  "commons": "File:INEC office, Kafanchan.jpg",
-  "shows": "An INEC office in Kafanchan, Kaduna State",
-  "focus": [
-   58,
-   50
-  ],
-  "file": "inec-office-kafanchan.jpg",
-  "width": 1280,
-  "height": 853,
-  "by": "Kambai Akau",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:INEC_office,_Kafanchan.jpg"
- },
  "inec-office-ikeja": {
   "commons": "File:INEC office GRA Ikeja.jpg",
   "shows": "The gate of an INEC office in Ikeja, Lagos",
@@ -541,7 +526,7 @@
  },
  "aso-rock-road": {
   "commons": "File:Aso Rock view.jpg",
-  "shows": "Aso Rock in Abuja, which the State House is named after",
+  "shows": "A road below Aso Rock in Abuja",
   "focus": [
    48,
    45
@@ -1021,7 +1006,7 @@
  },
  "labour-march": {
   "commons": "File:Nigerian Labour Congress (NLC) Protesters.jpg",
-  "shows": "A march by the Nigeria Labour Congress in Anambra State",
+  "shows": "A march by the Nigeria Labour Congress in Anambra State in 2024",
   "focus": [
    50,
    50
@@ -1500,25 +1485,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Tranquility_at_Gubi_Dam_Firo_Bauchi_State.jpg"
  },
- "azare-town-gate": {
-  "commons": "File:Azare Town Gate.jpg",
-  "shows": "The town gate of Azare, Bauchi State",
-  "focus": [
-   50,
-   50
-  ],
-  "for": [
-   "Bauchi",
-   "Azare"
-  ],
-  "file": "azare-town-gate.jpg",
-  "width": 1280,
-  "height": 743,
-  "by": "Musaddam Idriss",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Azare_Town_Gate.jpg"
- },
  "yenagoa-content-tower": {
   "commons": "File:Nigerian Content Tower, Yenagoa Bayelsa 2.jpg",
   "shows": "The Nigerian Content Tower in Yenagoa, Bayelsa State",
@@ -1729,25 +1695,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Asaba_2.jpg"
  },
- "asaba-road": {
-  "commons": "File:Nnebisi road Asaba 2.jpg",
-  "shows": "Nnebisi Road in Asaba, Delta State",
-  "focus": [
-   45,
-   50
-  ],
-  "for": [
-   "Delta",
-   "Asaba"
-  ],
-  "file": "asaba-road.jpg",
-  "width": 1280,
-  "height": 960,
-  "by": "Idoghor Melody",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nnebisi_road_Asaba_2.jpg"
- },
  "abakaliki-signpost": {
   "commons": "File:Welcome to Abakaliki Signpost, Abakaliki, Ebonyi State.jpg",
   "shows": "A signpost at the edge of Abakaliki, Ebonyi State",
@@ -1860,24 +1807,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:The_Highway_of_the_City_of_Ado-Ekiti_in_Ekiti_State,_Nigeria.jpg"
  },
- "ekiti-university-roundabout": {
-  "commons": "File:Ekiti State University, Round-about.jpg",
-  "shows": "Ekiti State University in Ado-Ekiti",
-  "focus": [
-   55,
-   45
-  ],
-  "for": [
-   "Ekiti"
-  ],
-  "file": "ekiti-university-roundabout.jpg",
-  "width": 1280,
-  "height": 960,
-  "by": "Barolove",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ekiti_State_University,_Round-about.jpg"
- },
  "enugu-from-the-hills": {
   "commons": "File:Enugu Nigeria.jpg",
   "shows": "Enugu from the hills",
@@ -1932,24 +1861,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Enugu_Electricity_Building.jpg"
  },
- "gombe-roundabout": {
-  "commons": "File:Gombe 2.jpg",
-  "shows": "A roundabout in Gombe",
-  "focus": [
-   48,
-   40
-  ],
-  "for": [
-   "Gombe"
-  ],
-  "file": "gombe-roundabout.jpg",
-  "width": 1280,
-  "height": 1110,
-  "by": "Gwanki",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gombe_2.jpg"
- },
  "imo-secretariat": {
   "commons": "File:Imo state Secretariat 4.jpg",
   "shows": "The Imo State secretariat in Owerri",
@@ -1987,44 +1898,6 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Imo_state_Secretariat_2.jpg"
- },
- "owerri-roundabout": {
-  "commons": "File:Roundabout Owerri.jpg",
-  "shows": "A monument at a roundabout in Owerri, Imo State",
-  "focus": [
-   48,
-   50
-  ],
-  "for": [
-   "Imo",
-   "Owerri"
-  ],
-  "file": "owerri-roundabout.jpg",
-  "width": 1280,
-  "height": 960,
-  "by": "FaridhaSL",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Roundabout_Owerri.jpg"
- },
- "dutse-road": {
-  "commons": "File:Dutse Road.jpg",
-  "shows": "A road in Dutse, Jigawa State",
-  "focus": [
-   50,
-   45
-  ],
-  "for": [
-   "Jigawa",
-   "Dutse"
-  ],
-  "file": "dutse-road.jpg",
-  "width": 1280,
-  "height": 960,
-  "by": "Ogalihillary",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dutse_Road.jpg"
  },
  "dutse-palace": {
   "commons": "File:Dutse Emirates Place 04.jpg",
@@ -2117,25 +1990,6 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Federal_Secretariat_Kaduna_01.jpg"
  },
- "zaria-gate": {
-  "commons": "File:Gate of Zaria 02.jpg",
-  "shows": "A gate of the old city of Zaria, Kaduna State",
-  "focus": [
-   50,
-   60
-  ],
-  "for": [
-   "Kaduna",
-   "Zaria"
-  ],
-  "file": "zaria-gate.jpg",
-  "width": 1280,
-  "height": 562,
-  "by": "Anasskoko",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Zaria_02.jpg"
- },
  "kano-city-gate": {
   "commons": "File:Kofar Wambai - Kano City Gate.jpg",
   "shows": "Kofar Wambai, a gate of the old city of Kano",
@@ -2149,7 +2003,7 @@
   "file": "kano-city-gate.jpg",
   "width": 1280,
   "height": 960,
-  "by": "Suleiman Umar, Aminu Abdullahi, Abubakar Yusuf, www.kanostreetsonosm.org.ng",
+  "by": "Suleiman Umar, Aminu Abdullahi and Abubakar Yusuf",
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Kofar_Wambai_-_Kano_City_Gate.jpg"
@@ -2167,7 +2021,7 @@
   "file": "kano-gate-road.jpg",
   "width": 1280,
   "height": 960,
-  "by": "Suleiman Umar, Aminu Abdullahi, Abubakar Yusuf, www.kanostreetsonosm.org.ng",
+  "by": "Suleiman Umar, Aminu Abdullahi and Abubakar Yusuf",
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Kofar_Ruwa_-_Kano_City_Gate.jpg"
@@ -2788,7 +2642,7 @@
   "file": "sokoto-market.jpg",
   "width": 1280,
   "height": 960,
-  "by": "No machine-readable author provided. Jensbn~commonswiki assumed (based on copyright claims).",
+  "by": "Jens Buurgaard Nielsen",
   "licence": "CC BY-SA 3.0",
   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Sokoto_market_2006.jpg"
@@ -2868,25 +2722,6 @@
   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Round_about_jpg_damaturu.jpg"
  },
- "damaturu-street": {
-  "commons": "File:Round about jpg.jpg",
-  "shows": "A monument at a roundabout in Damaturu, Yobe State",
-  "focus": [
-   65,
-   45
-  ],
-  "for": [
-   "Yobe",
-   "Damaturu"
-  ],
-  "file": "damaturu-street.jpg",
-  "width": 1280,
-  "height": 963,
-  "by": "Murja Khalid",
-  "licence": "CC0",
-  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "page": "https://commons.wikimedia.org/wiki/File:Round_about_jpg.jpg"
- },
  "potiskum-secretariat": {
   "commons": "File:Potiskum Local Government Secretariat.jpg",
   "shows": "The local government secretariat in Potiskum, Yobe State",
@@ -2925,23 +2760,69 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Gusau_Central_Market_0016.jpg"
  },
- "gusau-market-road": {
-  "commons": "File:Gusau Central Market 0014.jpg",
-  "shows": "The road by the central market in Gusau, Zamfara State",
+ "inec-signpost-ondo": {
+  "commons": "File:INEC office Ondo east Local government.jpg",
+  "shows": "A signpost to an INEC office in Ondo East, Ondo State",
+  "focus": [
+   33,
+   45
+  ]
+ },
+ "kwatarkwashi-rock": {
+  "commons": "File:Zamfara 14.jpg",
+  "shows": "Kwatarkwashi Rock in Zamfara State",
   "focus": [
    50,
-   50
+   62
   ],
   "for": [
    "Zamfara",
    "Gusau"
+  ]
+ },
+ "dutse-broadcasting-house": {
+  "commons": "File:Jigawa Broadcasting House.jpg",
+  "shows": "Jigawa Broadcasting House in Dutse, Jigawa State",
+  "focus": [
+   50,
+   60
   ],
-  "file": "gusau-market-road.jpg",
-  "width": 1280,
-  "height": 960,
-  "by": "Abubakar Yusuf Gusau",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gusau_Central_Market_0014.jpg"
+  "for": [
+   "Jigawa",
+   "Dutse"
+  ]
+ },
+ "gombe-university-gate": {
+  "commons": "File:GOMBE STATE UNIVERSITY ENTRANCE.jpg",
+  "shows": "The gate of Gombe State University",
+  "focus": [
+   38,
+   45
+  ],
+  "for": [
+   "Gombe"
+  ]
+ },
+ "bauchi-stadium": {
+  "commons": "File:Abubakar Tafawa Balewa Stadium Bauchi Gate.jpg",
+  "shows": "The gate of the Abubakar Tafawa Balewa Stadium in Bauchi",
+  "focus": [
+   50,
+   58
+  ],
+  "for": [
+   "Bauchi"
+  ]
+ },
+ "bauchi-university-gate": {
+  "commons": "File:Abubakar Tafawa Balewa University Gate (3).jpg",
+  "shows": "Abubakar Tafawa Balewa University in Bauchi",
+  "focus": [
+   50,
+   45
+  ],
+  "for": [
+   "Bauchi"
+  ]
  }
 }
