@@ -34,6 +34,17 @@ jobs:
       - name: Is it still election time?
         id: time
         run: if [ "$(date -u +%F)" \< "2027-02-21" ]; then echo "yes=1" >> "$GITHUB_OUTPUT"; fi
+      # GitHub may leave out the timed starts of the results check, so every look here sees that it is on while votes are counted
+      - name: While votes are counted, see that Results watch is on
+        if: steps.time.outputs.yes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(date -u +%FT%H:%M)
+          if [[ $now > 2027-01-16T13:29 && $now < 2027-01-22 || $now > 2027-02-06T13:29 && $now < 2027-02-12 ]]; then
+            on=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow results-watch.yml --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length')
+            if [ "$on" = 0 ]; then gh workflow run results-watch.yml --repo "$GITHUB_REPOSITORY" --ref main; fi
+          fi
       - name: The code and the desk
         id: desk
         if: steps.time.outputs.yes
