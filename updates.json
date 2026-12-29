@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29T08:26:44.656Z",
+ "updated": "2026-12-29T08:47:33.847Z",
  "list": [
+  {
+   "slug": "inec-chairman-says-hell-be-held-responsible-for-any-result-upload",
+   "at": "2026-12-29T08:47:33.847Z",
+   "topic": "Voting",
+   "title": "INEC chairman says he’ll be held responsible for any result upload glitch in 2027",
+   "text": [
+    "The chairman of the Independent National Electoral Commission (INEC), Joash Amupitan, has said he’ll be held responsible if a technical glitch disrupts the sending of results in the 2027 elections. He told Channels Television on Monday 28 December that the commission is doing everything possible to prevent one.",
+    "Amupitan said a glitch could happen if the Bimodal Voter Accreditation System (BVAS), the machine used to check voters at polling units, is badly stored, has weak batteries or otherwise fails. INEC is working to prevent those problems, he said.",
+    "In 2023, the INEC Result Viewing portal (IReV) failed to take presidential election results as expected. TheCable reported that INEC’s review later blamed a configuration bug."
+   ],
+   "means": "The IReV portal lets the public see result sheets, but the law still has results collated by hand from the polling units upwards.",
+   "sources": [
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/politics/article/hold-me-responsible-for-any-glitch-in-2027-inec-chairman-tells-nigerians/"
+    },
+    {
+     "name": "TheCable",
+     "url": "https://www.thecable.ng/i-know-how-dangerous-it-will-be-amupitan-vows-to-prevent-glitches-in-2027-elections/"
+    },
+    {
+     "name": "TheNigeriaLawyer",
+     "url": "https://thenigerialawyer.com/ui-have-a-name-to-protect-amupitan-vows-to-prevent-repeat-of-2023-glitch-says-only-ict-director-has-inec-back-end-access/"
+    }
+   ],
+   "picture": "inec-officials"
+  },
   {
    "slug": "adeola-promises-a-bridge-from-ipokia-to-badagry-if-elected-ogun",
    "at": "2026-12-29T08:26:44.656Z",
