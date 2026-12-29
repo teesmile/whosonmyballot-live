@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-29T16:09:32.386Z",
+ "updated": "2026-12-29T16:30:24.372Z",
  "list": [
+  {
+   "slug": "lagos-police-say-their-commissioner-didnt-ban-video-recording-at",
+   "at": "2026-12-29T16:30:24.372Z",
+   "topic": "Voting",
+   "title": "Lagos police say their commissioner didn’t ban video recording at polling units",
+   "text": [
+    "The Lagos State Police Command says Commissioner of Police Tijani Fatai hasn’t banned video recording or photography at polling units, and didn’t warn people against it. In a statement on Monday 28 December, police spokesperson Abimbola Adebisi said reports to that effect were based on a video of the commissioner which had been taken out of context.",
+    "According to the police, the video was recorded on 10 September at a security meeting at the Area E Command in Festac. Adebisi said Fatai was urging residents of Amuwo-Odofin to watch over their communities and report suspicious activity, and made no reference to recording at polling units."
+   ],
+   "means": "Under INEC’s rules you can take your phone to the polling unit, but not into the voting cubicle.",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/top-news/935274-no-ban-on-video-recording-at-polling-units-in-lagos-police.html"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/lagos-cp-never-banned-video-recording-at-polling-units-say-police/"
+    }
+   ],
+   "place": "24",
+   "picture": "voters-in-a-queue"
+  },
   {
    "slug": "inecs-irev-portal-not-set-to-show-ward-local-government-or-state",
    "at": "2026-12-29T16:09:32.386Z",
