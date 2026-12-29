@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T05:30:56.005Z",
+ "updated": "2026-12-29T05:31:27.648Z",
  "list": [
+  {
+   "slug": "one-reported-dead-in-violence-during-adc-campaign-in-koton-karfe-kogi",
+   "at": "2026-12-29T05:31:27.648Z",
+   "topic": "Security",
+   "title": "One reported dead in violence during ADC campaign in Koton Karfe, Kogi",
+   "text": [
+    "One person has been reported killed and several others injured in violence during an African Democratic Congress (ADC) campaign in Koton Karfe, Kogi State, on Monday 28 December. The ADC says its team was attacked by thugs it links to the All Progressives Congress (APC).",
+    "Gowon Yakubu, a media officer of the ADC in the state, said some of the attackers opened fire as the team neared its destination. The party’s House of Representatives candidate, Adamu Bakaso, accused a state commissioner of leading them and asked the police to investigate.",
+    "The commissioner’s media team denied this. It said people loyal to the ADC candidate stoned APC supporters, then opened fire and killed one of their own side. Neither account has been independently confirmed, and there was no police statement in the reports seen."
+   ],
+   "sources": [
+    {
+     "name": "TVC News",
+     "url": "https://www.tvcnews.tv/one-killed-several-injured-in-alleged-attack-on-adc-campaign-team-in-kogi/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/adc-candidate-alleges-attack-by-apc-supporters-in-kogi-says-one-dead/"
+    },
+    {
+     "name": "AIT",
+     "url": "https://ait.live/one-person-feared-dead-in-attack-on-adc-campaign-team-in-kogi-state/"
+    },
+    {
+     "name": "Kogi Reports",
+     "url": "https://kogireports.com/engr-bashir-gegus-media-team-denies-violence-allegation-blames-adc-thugs-for-koton-karfe-clash/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Find your polling unit in Kogi",
+     "href": "/state/22/"
+    }
+   ],
+   "place": "22"
+  },
   {
    "slug": "keyamo-asks-inec-to-say-whether-atiku-or-chris-uba-is-the-adc-candidate",
    "at": "2026-12-29T05:30:56.005Z",
