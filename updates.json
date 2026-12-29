@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T05:30:18.534Z",
+ "updated": "2026-12-29T05:30:56.005Z",
  "list": [
+  {
+   "slug": "keyamo-asks-inec-to-say-whether-atiku-or-chris-uba-is-the-adc-candidate",
+   "at": "2026-12-29T05:30:56.005Z",
+   "topic": "Candidates",
+   "title": "Keyamo asks INEC to say whether Atiku or Chris Uba is the ADC candidate",
+   "text": [
+    "The Minister of Aviation and Aerospace Development, Festus Keyamo, has asked the Independent National Electoral Commission (INEC) to state before voting day whether Atiku Abubakar or Chris Uba is the African Democratic Congress (ADC) candidate for President.",
+    "Keyamo, who belongs to the All Progressives Congress (APC), said in a post on X on Monday 28 December that the court judgment on the ADC’s leadership neither upheld nor cancelled either man’s candidacy, since they weren’t parties to the case. Atiku was produced by the faction led by David Mark, and Uba by the one led by Nafiu Bala Gombe.",
+    "Atiku’s media adviser, Paul Ibe, had answered an earlier post by the minister on Friday 25 December. He said the Court of Appeal treated the leadership dispute and the nomination of candidates as separate questions, and that Keyamo is neither INEC nor the court."
+   ],
+   "means": "For the 16 January election, the ADC candidate named on INEC’s list is Atiku.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/adc-crisis-keyamo-asks-inec-to-clarify-atiku-chris-ubas-candidacies/"
+    },
+    {
+     "name": "The Whistler",
+     "url": "https://thewhistler.ng/adc-crises-keyamo-seeks-inec-clarification-on-atiku-uba/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/adc-crisis-mind-your-business-atikus-camp-slams-keyamo/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Atiku Abubakar, ADC candidate for President",
+     "href": "/c/jan-2027-president-adc/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "inec-chairman-seeks-task-force-to-prosecute-election-violence",
    "at": "2026-12-29T05:30:18.534Z",
