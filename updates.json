@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-29T18:38:49.317Z",
+ "updated": "2026-12-29T19:01:06.286Z",
  "list": [
+  {
+   "slug": "shettima-asks-sokoto-voters-to-back-tinubu-for-a-second-term-at-apc",
+   "at": "2026-12-29T19:01:06.286Z",
+   "topic": "Campaign",
+   "title": "Shettima asks Sokoto voters to back Tinubu for a second term at APC rally",
+   "text": [
+    "Vice President Kashim Shettima asked the people of Sokoto on Tuesday 29 December to vote for President Bola Tinubu on 16 January 2027, at the All Progressives Congress (APC) presidential campaign rally at Giginya Memorial Stadium, where he represented Tinubu.",
+    "Shettima said the government was working on the Sokoto-Badagry Superhighway, which would link the state to Lagos, and on the Sokoto-Gusau-Funtua road. He also said Tinubu’s economic reforms had raised the money Sokoto receives from the Federation Account. Governor Ahmed Aliyu said the state owed the President a debt of gratitude, and cited fertiliser for farmers and federal road projects."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/2027-shettima-cites-n235-8bn-allocation-projects-in-tinubus-re-election-appeal/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/tinubu-fulfilling-shagaris-dream-building-road-from-lagos-to-sokoto-shettima/"
+    },
+    {
+     "name": "Tribune",
+     "url": "https://tribuneonlineng.com/2027-tinubu-seeks-sokotos-backing-for-re-election-promises-more-development/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Bola Tinubu, APC candidate for President",
+     "href": "/c/jan-2027-president-apc/"
+    }
+   ],
+   "place": "33",
+   "people": [
+    {
+     "name": "TINUBU BOLA AHMED",
+     "party": "APC",
+     "href": "/c/jan-2027-president-apc/",
+     "photo": "photos/jan-2027-president-apc.webp"
+    }
+   ]
+  },
   {
    "slug": "inecs-website-names-the-commissioner-heading-its-office-in-each-state",
    "at": "2026-12-29T18:38:49.317Z",
