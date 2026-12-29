@@ -1,0 +1,78 @@
+name: Results watch
+# While the votes are counted (owner, 29 Dec 2026): looks every 10 minutes for the states whose results have been announced, and
+# puts each on the results pages once two newsrooms, or INEC's own page, have the same figures. One run looks for about five
+# hours and then starts the next. The hours below are only there to start it, or to start it again if one was lost: when a run
+# is on already, the next waits for it. Before voting ends, and once every result is up, there is nothing to do and it stops.
+on:
+  schedule:
+    - cron: "7,37 13-23 16 1 *"
+    - cron: "7,37 * 17-21 1 *"
+    - cron: "7,37 13-23 6 2 *"
+    - cron: "7,37 * 7-11 2 *"
+  workflow_dispatch:
+    inputs:
+      practice:
+        description: Only read reports of the 2023 election and compare them with the final figures. Nothing goes on the site
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: results-watch${{ inputs.practice && '-practice' || '' }}
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: The code and the desk
+        env:
+          SITE_KEY: ${{ secrets.SITE_KEY }}
+          DESK_KEY: ${{ secrets.DESK_KEY }}
+          GIT_LFS_SKIP_SMUDGE: 1
+        run: |
+          install -m 700 -d ~/.ssh
+          (umask 077; printf '%s\n' "$SITE_KEY" > ~/.ssh/site; printf '%s\n' "$DESK_KEY" > ~/.ssh/desk)
+          with() { echo "ssh -i ~/.ssh/$1 -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o LogLevel=ERROR"; }
+          git clone --quiet --depth 1 --filter=blob:none --sparse -c core.sshCommand="$(with site)" git@github.com:teesmile/whos-on-my-ballot.git site
+          git -C site sparse-checkout set scripts src/lib data/generated/races data/generated/geo
+          git clone --quiet --depth 1 -c core.sshCommand="$(with desk)" git@github.com:teesmile/ballot-desk.git site/desk
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Practice
+        if: inputs.practice
+        working-directory: site
+        env:
+          NEWS_KEY: ${{ secrets.NEWS_KEY }}
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON desk/try-2023.mjs
+      - uses: actions/cache/restore@v4
+        if: ${{ !inputs.practice }}
+        with:
+          path: site/counted.json
+          key: results-watch-${{ github.run_id }}
+          restore-keys: results-watch-
+      - name: Look, every 10 minutes
+        id: look
+        if: ${{ !inputs.practice }}
+        working-directory: site
+        env:
+          LIVE_REPO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          NEWS_KEY: ${{ secrets.NEWS_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON desk/results.mjs
+      - uses: actions/cache/save@v4
+        if: ${{ always() && !inputs.practice && steps.look.outcome != 'skipped' }}
+        with:
+          path: site/counted.json
+          key: results-watch-${{ github.run_id }}
+      - name: The next run
+        if: ${{ always() && !inputs.practice && steps.look.outputs.next == 'yes' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run results-watch.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
