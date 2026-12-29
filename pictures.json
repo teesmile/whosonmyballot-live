@@ -2766,7 +2766,14 @@
   "focus": [
    33,
    45
-  ]
+  ],
+  "file": "inec-signpost-ondo.jpg",
+  "width": 1280,
+  "height": 853,
+  "by": "Yemi festus",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:INEC_office_Ondo_east_Local_government.jpg"
  },
  "kwatarkwashi-rock": {
   "commons": "File:Zamfara 14.jpg",
@@ -2778,7 +2785,14 @@
   "for": [
    "Zamfara",
    "Gusau"
-  ]
+  ],
+  "file": "kwatarkwashi-rock.jpg",
+  "width": 1280,
+  "height": 797,
+  "by": "Gwanki",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Zamfara_14.jpg"
  },
  "dutse-broadcasting-house": {
   "commons": "File:Jigawa Broadcasting House.jpg",
@@ -2790,7 +2804,14 @@
   "for": [
    "Jigawa",
    "Dutse"
-  ]
+  ],
+  "file": "dutse-broadcasting-house.jpg",
+  "width": 1280,
+  "height": 658,
+  "by": "Mr. Snatch",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Jigawa_Broadcasting_House.jpg"
  },
  "gombe-university-gate": {
   "commons": "File:GOMBE STATE UNIVERSITY ENTRANCE.jpg",
@@ -2801,7 +2822,14 @@
   ],
   "for": [
    "Gombe"
-  ]
+  ],
+  "file": "gombe-university-gate.jpg",
+  "width": 1280,
+  "height": 591,
+  "by": "Abike25",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GOMBE_STATE_UNIVERSITY_ENTRANCE.jpg"
  },
  "bauchi-stadium": {
   "commons": "File:Abubakar Tafawa Balewa Stadium Bauchi Gate.jpg",
@@ -2812,7 +2840,14 @@
   ],
   "for": [
    "Bauchi"
-  ]
+  ],
+  "file": "bauchi-stadium.jpg",
+  "width": 1280,
+  "height": 859,
+  "by": "Musaddam Idriss",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abubakar_Tafawa_Balewa_Stadium_Bauchi_Gate.jpg"
  },
  "bauchi-university-gate": {
   "commons": "File:Abubakar Tafawa Balewa University Gate (3).jpg",
@@ -2823,6 +2858,13 @@
   ],
   "for": [
    "Bauchi"
-  ]
+  ],
+  "file": "bauchi-university-gate.jpg",
+  "width": 1280,
+  "height": 859,
+  "by": "Musaddam Idriss",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abubakar_Tafawa_Balewa_University_Gate_(3).jpg"
  }
 }
