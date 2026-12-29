@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:52:02.991Z",
+ "updated": "2026-12-29T22:29:23.528Z",
  "list": [
   {
    "slug": "appeal-court-affirms-erondu-as-apc-candidate-for-abia-south-senate-seat",
@@ -69,7 +69,8 @@
      "href": "/race/feb-2027-governor-ogun/"
     }
    ],
-   "place": "27"
+   "place": "27",
+   "picture": "abeokuta-from-olumo"
   },
   {
    "slug": "inec-publishes-notice-of-poll-for-the-16-january-2027-presidential",
@@ -180,7 +181,8 @@
      "name": "INEC",
      "url": "https://www.inecnigeria.org/about/state-offices"
     }
-   ]
+   ],
+   "picture": "inec-office-ikeja"
   },
   {
    "slug": "inec-swears-in-two-new-resident-electoral-commissioners-from-ekiti-and",
@@ -211,7 +213,8 @@
      "name": "TVC News",
      "url": "https://www.tvcnews.tv/inec-chairman-warns-recs-against-compromise-ahead-of-2027-elections/"
     }
-   ]
+   ],
+   "picture": "inec-signpost-ondo"
   },
   {
    "slug": "lagos-police-say-their-commissioner-didnt-ban-video-recording-at",
@@ -327,6 +330,7 @@
      "url": "https://leadership.ng/efcc-warns-nigerians-against-naira-abuse-money-laundering-ahead-of-2027-elections/"
     }
    ],
+   "picture": "naira-notes",
    "video": {
     "id": "cxwzDwcuHto",
     "title": "EFCC Renews Naira Abuse Warning Ahead of 2027 Elections",
@@ -390,7 +394,8 @@
      "href": "/race/feb-2027-governor-bauchi/"
     }
    ],
-   "place": "05"
+   "place": "05",
+   "picture": "bauchi-stadium"
   },
   {
    "slug": "tinubu-swears-in-four-inec-national-commissioners-ahead-of-the-2027",
@@ -416,7 +421,8 @@
      "name": "Daily Trust",
      "url": "https://dailytrust.com/senate-confirms-mustafa-aliu-bashir-muhammad-omar-4-others-as-inec-commissioners/"
     }
-   ]
+   ],
+   "picture": "aso-rock-road"
   },
   {
    "slug": "apc-governors-to-meet-in-owerri-on-29-december-with-2027-elections-on",
@@ -565,7 +571,8 @@
      "name": "INEC, state offices",
      "url": "https://www.inecnigeria.org/about/state-offices"
     }
-   ]
+   ],
+   "picture": "voters-checked-in"
   },
   {
    "slug": "ekwunife-wins-new-apc-primary-for-anambra-central-senate-seat",
@@ -678,7 +685,8 @@
      "href": "/race/feb-2027-governor-zamfara/"
     }
    ],
-   "place": "36"
+   "place": "36",
+   "picture": "gusau-market-gate"
   },
   {
    "slug": "atiku-promises-to-restore-fuel-and-electricity-subsidies-at-kaduna",
@@ -755,7 +763,8 @@
      "href": "/race/feb-2027-governor-ebonyi/"
     }
    ],
-   "place": "11"
+   "place": "11",
+   "picture": "abakaliki-signpost"
   },
   {
    "slug": "one-reported-dead-in-violence-during-adc-campaign-in-koton-karfe-kogi",
@@ -796,7 +805,8 @@
      "href": "/state/22/"
     }
    ],
-   "place": "22"
+   "place": "22",
+   "picture": "lokoja-from-the-hill"
   },
   {
    "slug": "keyamo-asks-inec-to-say-whether-atiku-or-chris-uba-is-the-adc-candidate",
@@ -883,7 +893,8 @@
      "name": "The Guardian",
      "url": "https://guardian.ng/politics/inec-under-pressure-to-postpone-2027-presidential-election-amupitan/"
     }
-   ]
+   ],
+   "picture": "camp-maiduguri"
   },
   {
    "slug": "inec-chairman-says-the-2027-elections-wont-be-postponed",
@@ -946,6 +957,7 @@
      "url": "https://chronicle.ng/inec-suspends-54-off-irregularities/"
     }
    ],
+   "picture": "abuja-business-district",
    "video": {
     "id": "bGapwCea3Xs",
     "title": "19 INEC Staff Involved In Election Irregularities Suspended, Won’t Be Part Of 2027 Elections - Joash",
@@ -980,7 +992,8 @@
      "name": "Channels TV, on INEC's explanation",
      "url": "https://www.channelstv.com/2026/12/18/2027-elections-inec-explains-e-ec8a-use-says-it-is-verification-mechanism/"
     }
-   ]
+   ],
+   "picture": "law-books"
   },
   {
    "slug": "adc-asks-jigawa-government-for-dutse-stadium-for-atiku-rally-on-30",
@@ -1062,7 +1075,8 @@
      "href": "/state/36/"
     }
    ],
-   "place": "36"
+   "place": "36",
+   "picture": "kwatarkwashi-rock"
   },
   {
    "slug": "okorocha-asks-supreme-court-to-restore-him-as-apc-candidate-for-imo",
@@ -1096,6 +1110,7 @@
     }
    ],
    "place": "16",
+   "picture": "imo-secretariat-block",
    "video": {
     "id": "0SZE9UunrWQ",
     "title": "Imo West: Okorocha Asks Supreme Court To Reverse Verdict Recognising Uzodinma As APC Candidate",
@@ -1183,6 +1198,7 @@
     }
    ],
    "place": "24",
+   "picture": "lagos-traffic",
    "video": {
     "id": "E6bQrRuEJHE",
     "title": "Abimbola Salu-Hundeyin Emerges APC Lagos West Senatorial Candidate",
@@ -1229,7 +1245,8 @@
      "href": "/race/jan-2027-house-benue-buruku/"
     }
    ],
-   "place": "07"
+   "place": "07",
+   "picture": "makurdi-river-benue"
   },
   {
    "slug": "police-must-be-told-before-rallies-and-large-giveaways-igp-says",
@@ -1263,6 +1280,7 @@
      "url": "https://tribuneonlineng.com/stampede-in-ebonyi-12-dead-20-hospitalised/"
     }
    ],
+   "picture": "police-post",
    "video": {
     "id": "mLAhQgEeY8M",
     "title": "IGP Warns Against Unregulated Giveaways After Deadly Stampedes In Three States",
@@ -1348,7 +1366,8 @@
      "href": "/race/jan-2027-senate-imo-imo-north/"
     }
    ],
-   "place": "16"
+   "place": "16",
+   "picture": "imo-secretariat"
   },
   {
    "slug": "twenty-parties-in-yobe-sign-charter-against-drugs-and-election-violence",
@@ -1377,6 +1396,7 @@
     }
    ],
    "place": "35",
+   "picture": "damaturu-roundabout",
    "video": {
     "id": "ZIe72kiXhiE",
     "title": "Yobe Parties Pledge Drug-Free Campaigns Ahead Of Polls",
@@ -1505,6 +1525,7 @@
      "href": "/race/jan-2027-president/"
     }
    ],
+   "picture": "university-class",
    "video": {
     "id": "ivuTzxg0L6c",
     "title": "2027 MANIFESTOS: EDUCATION PLANS UNVEILED",
@@ -1550,7 +1571,8 @@
      "href": "/race/feb-2027-governor-benue/"
     }
    ],
-   "place": "07"
+   "place": "07",
+   "picture": "makurdi-old-bridge"
   },
   {
    "slug": "ten-candidates-for-yobe-east-senate-seat-withdraw-and-back-governor",
@@ -1588,6 +1610,14 @@
     }
    ],
    "place": "35",
+   "people": [
+    {
+     "name": "BUNI MAI MALA",
+     "party": "APC",
+     "href": "/c/jan-2027-senate-yobe-yobe-east-apc/",
+     "photo": "photos/jan-2027-senate-yobe-yobe-east-apc.webp"
+    }
+   ],
    "video": {
     "id": "kYXp81jWgWE",
     "title": "2027 Election: 10 Yobe East Senatorial Candidates Withdraw For Gov. Buni",
@@ -1715,7 +1745,8 @@
      "href": "/race/feb-2027-governor-enugu/"
     }
    ],
-   "place": "14"
+   "place": "14",
+   "picture": "enugu-independence-layout"
   },
   {
    "slug": "kebbi-government-asks-for-impartial-investigation-into-gulma-killing",
@@ -1769,6 +1800,7 @@
     }
    ],
    "place": "21",
+   "picture": "birnin-kebbi-road",
    "video": {
     "id": "6vQcZMaQPSs",
     "title": "Kebbi Government Condemns Killing of APC Supporter in Gulma, Argungu LGA",
@@ -1872,7 +1904,8 @@
      "href": "/race/feb-2027-governor-kaduna/"
     }
    ],
-   "place": "18"
+   "place": "18",
+   "picture": "kaduna-traffic-lights"
   },
   {
    "slug": "serap-asks-presidential-candidates-to-reject-election-violence-publicly",
@@ -1909,6 +1942,7 @@
      "href": "/race/jan-2027-president/"
     }
    ],
+   "picture": "nigerian-flags",
    "video": {
     "id": "Z79dqiaKk0k",
     "title": "SERAP Urges 2027 Presidential Candidates To Reject Violence",
@@ -2016,7 +2050,8 @@
      "href": "/race/feb-2027-sha-cross-river-obubra-ii/"
     }
    ],
-   "place": "09"
+   "place": "09",
+   "picture": "calabar-waterfront"
   },
   {
    "slug": "court-names-kohol-iornem-as-apc-candidate-for-kwande-ushongo-in-benue",
@@ -2045,7 +2080,8 @@
      "href": "/race/jan-2027-house-benue-kwande-ushongo/"
     }
    ],
-   "place": "07"
+   "place": "07",
+   "picture": "federal-high-court-headquarters"
   },
   {
    "slug": "inec-chairman-says-fear-of-bias-claims-is-holding-back-sanctions-on",
@@ -2070,7 +2106,8 @@
      "name": "Channels TV, on the town hall",
      "url": "https://www.channelstv.com/2026/12/06/i-havent-done-2027-elections-but-they-have-concluded-i-have-rigged-it-amupitan/"
     }
-   ]
+   ],
+   "picture": "abuja-city-gate"
   },
   {
    "slug": "lagos-ndc-says-members-may-defend-themselves-at-campaigns-apc-objects",
@@ -2118,7 +2155,8 @@
      "href": "/race/feb-2027-governor-lagos/"
     }
    ],
-   "place": "24"
+   "place": "24",
+   "picture": "lagos-island"
   },
   {
    "slug": "court-names-mohammed-kabir-bello-as-apc-candidate-for-taraba-north",
@@ -2191,6 +2229,7 @@
      "url": "https://www.inecnigeria.org/"
     }
    ],
+   "picture": "voters-queue-kubwa",
    "video": {
     "id": "oTlNWY0cGDQ",
     "title": "NOA Intensifies Sensitisation Against Voter Apathy, Vote Buying",
@@ -2281,7 +2320,8 @@
      "href": "/race/jan-2027-house-benue-konshisha-vandeikya/"
     }
    ],
-   "place": "07"
+   "place": "07",
+   "picture": "court-practice-books"
   },
   {
    "slug": "abuja-court-dismisses-case-against-adcs-ashiru-in-kaduna-earlier-ruling",
@@ -2388,6 +2428,7 @@
     }
    ],
    "place": "05",
+   "picture": "gubi-dam-bauchi",
    "video": {
     "id": "lDlBIaYZC5E",
     "title": "Bauchi Stampede: At Least 20 Dead, Governor Mohammed Declares Three Days of Mourning",
@@ -2425,7 +2466,8 @@
      "href": "/state/28/"
     }
    ],
-   "place": "28"
+   "place": "28",
+   "picture": "akure-from-above"
   },
   {
    "slug": "court-dismisses-adc-suit-against-seven-apc-governors-seeking-re",
@@ -2481,7 +2523,8 @@
      "text": "Governor of Zamfara",
      "href": "/race/feb-2027-governor-zamfara/"
     }
-   ]
+   ],
+   "picture": "case-files"
   },
   {
    "slug": "kaduna-police-open-investigations-into-destroyed-campaign-posters",
@@ -2518,7 +2561,8 @@
      "href": "/race/feb-2027-governor-kaduna/"
     }
    ],
-   "place": "18"
+   "place": "18",
+   "picture": "police-station-zaria"
   },
   {
    "slug": "police-question-cross-river-senator-over-christmas-day-stampede-in",
@@ -2556,6 +2600,7 @@
     }
    ],
    "place": "09",
+   "picture": "calabar-roundabout",
    "video": {
     "id": "1L4wxtYU8KY",
     "title": "Calabar Stampede: Police Question, Release Senator Asuquo Ekpenyong",
@@ -2589,6 +2634,7 @@
     }
    ],
    "place": "02",
+   "picture": "adamawa-farmland",
    "video": {
     "id": "SxXnvuIVEtY",
     "title": "Adamawa: Court Upholds Removal Of Haske’s Name As APM Candidate",
@@ -2660,7 +2706,8 @@
      "url": "https://dailytrust.com/court-restrains-rivers-council-chair-police-from-stopping-ndc-rally"
     }
    ],
-   "place": "32"
+   "place": "32",
+   "picture": "port-harcourt-bank-road"
   },
   {
    "slug": "bauchi-governorship-candidates-sign-peace-accord",
@@ -2692,6 +2739,7 @@
     }
    ],
    "place": "05",
+   "picture": "bauchi-palace",
    "video": {
     "id": "4RUEJRvNUTE",
     "title": "2027 Elections: Political parties, Candidates Sign Peace Accord In Bauchi",
@@ -2797,7 +2845,8 @@
      "href": "/race/jan-2027-senate-kebbi-kebbi-north/"
     }
    ],
-   "place": "21"
+   "place": "21",
+   "picture": "kebbi-river"
   },
   {
    "slug": "how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one",
@@ -2978,6 +3027,7 @@
     }
    ],
    "place": "32",
+   "picture": "rivers-secretariat",
    "video": {
     "id": "s_UVdQzrHsI",
     "title": "IGP Orders Force CID To Investigate Attack On Amaechi, Obstruction Of Campaign Convoy",
@@ -3015,6 +3065,7 @@
     }
    ],
    "place": "19",
+   "picture": "kano-city-gate",
    "video": {
     "id": "0FkCfxMvqiI",
     "title": "Federal High Court Disqualifies NDC From Fielding Governorship Candidate In Kano State",
@@ -3235,7 +3286,8 @@
      "text": "How photos are chosen",
      "href": "/about/#photos"
     }
-   ]
+   ],
+   "picture": "phone-sellers"
   },
   {
    "slug": "candidate-photos-1199",
@@ -3260,7 +3312,8 @@
      "text": "Photo credits",
      "href": "/about/photo-credits/"
     }
-   ]
+   ],
+   "picture": "camera-crews"
   },
   {
    "slug": "site-live-2027",
@@ -3286,7 +3339,8 @@
      "text": "Every candidate for President",
      "href": "/race/jan-2027-president/"
     }
-   ]
+   ],
+   "picture": "ballot-boxes-outside"
   }
  ]
 }
