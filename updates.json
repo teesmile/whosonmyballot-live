@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-29T19:01:06.286Z",
+ "updated": "2026-12-29T19:43:52.801Z",
  "list": [
+  {
+   "slug": "inec-publishes-notice-of-poll-for-the-16-january-2027-presidential",
+   "at": "2026-12-29T19:43:52.801Z",
+   "topic": "Voting",
+   "title": "INEC publishes notice of poll for the 16 January 2027 presidential election",
+   "text": [
+    "The Independent National Electoral Commission (INEC) published the notice of poll for the presidential election on Tuesday 29 December, confirming that Nigerians will vote on Saturday 16 January 2027 from 8:30 AM, The Guardian and P.M. News reported. National Assembly elections hold the same day.",
+    "According to the notice, you can only vote at the polling unit where you registered, and your name must be on the voters’ register. You also need a valid voter’s card.",
+    "The last day of campaigning for the President, Senate and House of Representatives is set for 14 January, going by the timetable INEC revised earlier. Voters will return on 6 February to elect governors and State Houses of Assembly."
+   ],
+   "means": "Voting ends at 2:30 PM, and anyone already in the queue by then can still vote.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/inec-publishes-notice-of-poll-ahead-of-january-16-presidential-election/"
+    },
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/29/inec-publishes-notice-of-poll-for-presidential-election-on-16-january-2027/"
+    },
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/voters/education"
+    }
+   ],
+   "links": [
+    {
+     "text": "Election day: dates, times and what to bring",
+     "href": "/election-day/"
+    },
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "picture": "voters-look-for-their-names"
+  },
   {
    "slug": "shettima-asks-sokoto-voters-to-back-tinubu-for-a-second-term-at-apc",
    "at": "2026-12-29T19:01:06.286Z",
