@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T07:43:19.999Z",
+ "updated": "2026-12-29T08:26:44.656Z",
  "list": [
+  {
+   "slug": "adeola-promises-a-bridge-from-ipokia-to-badagry-if-elected-ogun",
+   "at": "2026-12-29T08:26:44.656Z",
+   "topic": "Campaign",
+   "title": "Adeola promises a bridge from Ipokia to Badagry if elected Ogun governor",
+   "text": [
+    "Senator Solomon Olamilekan Adeola, the All Progressives Congress (APC) candidate for Governor of Ogun State, has promised to build a bridge linking Ipokia with Badagry in Lagos State if he’s elected. He spoke to supporters in Ipokia town on Sunday 27 December during a campaign tour of the local government area, Nigerian Tribune and The Sun reported.",
+    "Adeola also said his government would revive the abandoned polytechnic in Ipokia, begin oil exploration on Tongeji Island and set up a gas plant and a Free Trade Zone in the area. According to Tribune, he said the bridge would cut travel between Ipokia and Badagry to about 15 minutes."
+   ],
+   "means": "Ogun votes for governor on 6 February 2027.",
+   "sources": [
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/2027-apcs-adeola-promises-to-construct-ipokia-badagry-bridge-to-link-lagos-if-elected/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/ogun-2027-adeola-promises-to-revive-ipokia-polytechnic-commence-oil-drilling-on-tongeji-island/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Ogun",
+     "href": "/race/feb-2027-governor-ogun/"
+    }
+   ],
+   "place": "27",
+   "people": [
+    {
+     "name": "ADEOLA SOLOMON OLAMILEKAN",
+     "party": "APC",
+     "href": "/c/feb-2027-governor-ogun-apc/",
+     "photo": "photos/feb-2027-governor-ogun-apc.webp"
+    }
+   ]
+  },
   {
    "slug": "inec-voter-card-collection-closes-on-thursday-31-december",
    "at": "2026-12-29T07:43:19.999Z",
