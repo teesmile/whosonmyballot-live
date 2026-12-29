@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-29T05:33:12.521Z",
+ "updated": "2026-12-29T06:37:41.621Z",
  "list": [
+  {
+   "slug": "data-group-says-inecs-voter-register-still-has-shared-voter-id-numbers",
+   "at": "2026-12-29T06:37:41.621Z",
+   "topic": "Voting",
+   "title": "Data group says INEC’s voter register still has shared voter ID numbers",
+   "text": [
+    "Nigeria’s voter register still has 157,509 Voter Identification Numbers (VINs) that are each linked to more than one person, according to MundX Analytics, an election data group. Its founder, Martin Uwakwe, said on News Central on Monday 28 December that about 355,700 records are affected. A VIN is meant to belong to one voter.",
+    "The group also reported 31,384 cases in which the same name, birth year and VIN appear in two states. Uwakwe said most of the shared numbers date from before 2019, and asked the Independent National Electoral Commission (INEC) to explain under oath how they escaped its checks.",
+    "INEC had not publicly responded to the findings when the technology news site Technext reported them. The commission said on 15 December that it had removed 4,026,443 invalid entries, leaving 100,679,324 voters on the final register."
+   ],
+   "sources": [
+    {
+     "name": "The Nigeria Lawyer",
+     "url": "https://thenigerialawyer.com/one-voter-id-shared-by-six-persons-across-different-states-mundx-flags-irregularities-affecting-355700-voter-records-ahead-of-2027-polls/"
+    },
+    {
+     "name": "Technext",
+     "url": "https://technext24.com/news/inec-register-still-has-31000-cloned-voters/"
+    },
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/voter-register-has-inec-finally-fixed-its-mess-ahead-2027-elections/"
+    }
+   ],
+   "picture": "voters-check-the-register",
+   "video": {
+    "id": "VWYSg3rKjvc",
+    "title": "Nigeria 2027: MUNDX Questions INEC Over Alleged 157,509 Duplicated VINs",
+    "by": "News Central"
+   }
+  },
   {
    "slug": "shettima-promises-to-restore-security-in-zamfara-at-apc-presidential",
    "at": "2026-12-29T05:33:12.521Z",
