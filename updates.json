@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:23:43.889Z",
+ "updated": "2026-12-30T14:34:33.291Z",
  "list": [
   {
    "slug": "appeal-court-reserves-judgment-on-adebayos-removal-as-sdp-presidential",
@@ -3314,14 +3314,14 @@
   {
    "slug": "inec-stops-giving-out-voters-cards-on-thursday-31-december",
    "at": "2026-12-26T16:12:00.000Z",
-   "changed": "2026-12-29T06:55:17.652Z",
+   "changed": "2026-12-30T14:34:33.291Z",
    "topic": "Voting",
-   "title": "PVC collection ends on Thursday 31 December",
+   "title": "PVC collection now ends on Thursday 7 January, not 31 December",
    "text": [
-    "Thursday 31 December is the last day to collect a Permanent Voter Card (PVC), INEC says. The cards are at its local government offices in every state, and at the Area Council offices in the FCT.",
-    "The offices won’t give out cards on public holidays, and Monday 28 December is one, so the days left are Tuesday 29, Wednesday 30 and Thursday 31 December. You can go for a new card, a transfer or a replacement, or an older card you never picked up."
+    "Thursday 7 January 2027 is now the last day to collect a Permanent Voter Card (PVC). The Independent National Electoral Commission (INEC) moved it from Thursday 31 December in a statement on Wednesday 30 December.",
+    "The cards are at INEC’s local government offices in every state, and at the Area Council offices in the FCT. They don’t give out cards on public holidays. You can go for a new card, a transfer or a replacement, or an older card you never picked up."
    ],
-   "means": "INEC hasn’t announced any collection after that date.",
+   "means": "If you registered for the first time, you need the card itself: the printed slip isn’t for new voters.",
    "guide": {
     "title": "How to collect your card",
     "steps": [
@@ -3334,20 +3334,16 @@
    },
    "sources": [
     {
-     "name": "INEC",
-     "url": "https://x.com/inecnigeria/status/2128904703673335944"
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/breaking-inec-extends-pvc-collection-deadline-to-january-7/"
     },
     {
-     "name": "Channels TV",
-     "url": "https://www.channelstv.com/2026/12/04/inec-moves-pvc-collection-to-wards-nationwide-for-one-week/"
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/inec-extends-pvc-collection-to-january-7/"
     },
     {
      "name": "BusinessDay",
      "url": "https://businessday.ng/news-2/article/2027-inec-ondo-confirms-arrival-of-pvcs-for-transfer-voters/"
-    },
-    {
-     "name": "Legit.ng",
-     "url": "https://www.legit.ng/nigeria/1747787-breaking-fg-announces-public-holiday-christmas-boxing-day-celebrations-nigeria/"
     }
    ],
    "links": [
