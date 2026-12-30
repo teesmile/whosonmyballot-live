@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-30T17:17:11.618Z",
+ "updated": "2026-12-30T17:41:24.336Z",
  "list": [
+  {
+   "slug": "protesters-in-abeokuta-back-adebutu-after-appeal-court-ruling-on-pdp",
+   "at": "2026-12-30T17:41:24.336Z",
+   "topic": "Courts",
+   "title": "Protesters in Abeokuta back Adebutu after Appeal Court ruling on PDP candidacy",
+   "text": [
+    "Protesters marched through major roads in Abeokuta, Ogun State, on the night of Tuesday 29 December against the Court of Appeal ruling on Ladi Adebutu, the Peoples Democratic Party (PDP) candidate for governor, Vanguard and New Telegraph reported. The court had that day set aside an order for the Independent National Electoral Commission (INEC) to put his name on its list.",
+    "The PDP’s deputy governorship candidate, Yemi Sowunmi-Kolapo, met the protesters and asked them to remain peaceful and obey the law. They later dispersed peacefully, New Telegraph reported.",
+    "Adebutu has said the party will go to the Supreme Court in the next few days. “We will run this election,” he told supporters on Tuesday."
+   ],
+   "means": "INEC’s list of 31 October has no PDP candidate for Governor of Ogun.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/ogun-protesters-reject-appeal-court-ruling-back-adebutu/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/acourt-ruling-ogun-pdp-deputy-gov-candidate-calms-protesters/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/ogun-2027-adebutu-insists-pdp-will-contest-heads-to-supreme-court/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Ogun",
+     "href": "/race/feb-2027-governor-ogun/"
+    }
+   ],
+   "place": "27",
+   "picture": "abeokuta-roofs"
+  },
   {
    "slug": "noa-asks-voters-to-check-their-registration-collect-pvcs-and-know-their",
    "at": "2026-12-30T17:17:11.618Z",
