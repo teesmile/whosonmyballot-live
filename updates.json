@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-30T16:12:47.749Z",
+ "updated": "2026-12-30T17:17:11.618Z",
  "list": [
+  {
+   "slug": "noa-asks-voters-to-check-their-registration-collect-pvcs-and-know-their",
+   "at": "2026-12-30T17:17:11.618Z",
+   "topic": "Voting",
+   "title": "NOA asks voters to check their registration, collect PVCs and know their polling units",
+   "text": [
+    "The National Orientation Agency (NOA) has asked eligible voters to confirm their registration, collect their Permanent Voter Cards (PVCs) and find their polling units before the 2027 elections. Its director-general, Lanre Issa-Onilu, spoke in Bauchi on Wednesday 30 December at a meeting with stakeholders from Bauchi, Adamawa, Borno, Gombe, Taraba and Yobe.",
+    "He also asked Nigerians to reject vote buying and violence, and said the agency wasn’t telling anybody which party or candidate to support. “Your vote is not for sale,” he said.",
+    "The Independent National Electoral Commission (INEC) has set Thursday 7 January 2027 as the last day to collect PVCs. Its offices in the local government areas, and the area council offices in the Federal Capital Territory (FCT), won’t issue cards on public holidays."
+   ],
+   "guide": {
+    "who": "For registered voters who don’t yet have the card for their current polling unit. Anybody who already has it has nothing to collect.",
+    "title": "How to collect your PVC before 7 January",
+    "steps": [
+     "Pick a working day no later than Thursday 7 January 2027.",
+     "Go in person to INEC’s office in your local government area, or the area council office if you’re in the FCT. [INEC’s state offices](https://www.inecnigeria.org/about/state-offices) can help if you don’t know where to go.",
+     "Ask for your PVC. Nobody else can collect it for you.",
+     "Before you leave, check that the card is yours and note the polling unit printed on it."
+    ],
+    "help": "Voters who applied to transfer, or to replace a lost or damaged card, and haven’t received it can print a downloadable PVC from INEC’s voter registration portal until 15 January. New voters can’t use that option. INEC’s helpline is 0700-CALL-INEC (0700-2255-4632)."
+   },
+   "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/noa-dg-urges-voters-to-verify-registration-status-obtain-pvcs-know-polling-units/"
+    },
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/noa-sensitises-north-east-residents-on-electoral-process/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/30/2027-inec-extends-pvc-collection-by-one-week/"
+    },
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/elections/calendar"
+    }
+   ],
+   "links": [
+    {
+     "text": "What to bring on election day",
+     "href": "/election-day/#expect"
+    }
+   ],
+   "place": "05",
+   "picture": "voters-check-the-register"
+  },
   {
    "slug": "eight-states-wont-vote-for-a-governor-in-the-6-february-2027-elections",
    "at": "2026-12-30T16:12:47.749Z",
