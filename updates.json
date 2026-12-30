@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:49:08.979Z",
+ "updated": "2026-12-30T02:49:37.699Z",
  "list": [
   {
    "slug": "thugs-attack-tinubu-must-go-members-waiting-for-atiku-in-kano",
@@ -211,15 +211,24 @@
   {
    "slug": "appeal-court-sets-aside-order-for-inec-to-list-adebutu-as-pdp-candidate",
    "at": "2026-12-29T19:44:24.112Z",
+   "changed": "2026-12-30T02:49:37.699Z",
    "topic": "Courts",
    "title": "Appeal Court sets aside order for INEC to list Adebutu as PDP candidate in Ogun",
    "text": [
     "The Court of Appeal in Abuja on Tuesday 29 December set aside a judgment that ordered the Independent National Electoral Commission (INEC) to publish Ladi Adebutu as the Peoples Democratic Party (PDP) candidate for Governor of Ogun. A three-member panel unanimously allowed INEC’s appeal against the Federal High Court’s decision of 13 November.",
-    "INEC had argued that Adebutu’s name wasn’t in the membership register the PDP submitted before its primary. The PDP and Adebutu maintain that it was. The News Agency of Nigeria (NAN) reported that they had vowed to appeal to the Supreme Court.",
+    "The panel agreed with INEC that Adebutu wasn’t validly nominated. ThisDay reported that it held his name wasn’t in the membership register the PDP had to submit 21 days before its primary. The PDP and Adebutu had argued that his name was in it, and the News Agency of Nigeria (NAN) reported that they had vowed to appeal to the Supreme Court.",
     "In a separate decision, the court allowed the Action Alliance (AA) and its governorship candidate, Awofala Awoniyi, to challenge the same High Court judgment, although they weren’t parties to the original suit."
    ],
    "means": "INEC’s list of 31 October, which this site shows, has no PDP candidate for Governor of Ogun.",
    "sources": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/30/2027-appeal-court-dashes-adebutu-pdps-hope-reverses-order-directing-recognition/"
+    },
+    {
+     "name": "Naija News",
+     "url": "https://www.naijanews.com/2026/12/29/2027-court-of-appeal-sacks-adebutu-ogun-pdp/"
+    },
     {
      "name": "Solacebase",
      "url": "https://solacebase.com/appeal-court-nullifies-judgment-compelling-inec-to-reinstate-adebutu-as-pdp-candidate/"
