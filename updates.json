@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-30T15:07:58.035Z",
+ "updated": "2026-12-30T16:12:47.749Z",
  "list": [
+  {
+   "slug": "eight-states-wont-vote-for-a-governor-in-the-6-february-2027-elections",
+   "at": "2026-12-30T16:12:47.749Z",
+   "topic": "Voting",
+   "title": "Eight states won’t vote for a governor in the 6 February 2027 elections",
+   "text": [
+    "Voters in Anambra, Bayelsa, Edo, Ekiti, Imo, Kogi, Ondo and Osun won’t elect a governor on Saturday 6 February 2027, because their governorship elections are held on separate dates. The other 28 states will choose governors that day.",
+    "People in the eight states will still vote for their State House of Assembly on 6 February, and for President, Senate and House of Representatives on Saturday 16 January. The Independent National Electoral Commission (INEC) announced both dates in a revised timetable on Thursday 26 February 2026. INEC’s election calendar page says accreditation and voting run from 8:30am to 2:30pm, and voters must present their Permanent Voter Card (PVC).",
+    "Court rulings that voided results or changed winners moved the eight states out of the general election cycle, since a governor’s four-year term runs from the day of swearing-in."
+   ],
+   "means": "The Federal Capital Territory has no election for governor or a House of Assembly.",
+   "sources": [
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/elections/calendar"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/02/26/inec-releases-revised-election-timetable-presidential-poll-to-hold-jan-16/"
+    },
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/governorship-election-2027-states-voting/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1749378-2027-general-elections-list-states-governorship-polls-hold-why/"
+    }
+   ],
+   "links": [
+    {
+     "text": "What to bring on election day",
+     "href": "/election-day/#expect"
+    }
+   ],
+   "picture": "voters-outside-a-polling-unit"
+  },
   {
    "slug": "some-2027-candidate-nomination-cases-could-still-be-in-court-after",
    "at": "2026-12-30T15:07:58.035Z",
