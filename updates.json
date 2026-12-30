@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-30T09:48:15.989Z",
+ "updated": "2026-12-30T11:32:25.619Z",
  "list": [
+  {
+   "slug": "inec-puts-up-2027-notice-of-poll-at-its-offices-across-akwa-ibom",
+   "at": "2026-12-30T11:32:25.619Z",
+   "topic": "Voting",
+   "title": "INEC puts up 2027 notice of poll at its offices across Akwa Ibom",
+   "text": [
+    "The Independent National Electoral Commission (INEC) has put up the notice of poll for the 2027 general elections at its Akwa Ibom State office and in all 31 local government area offices, Channels TV and New Telegraph reported on Wednesday 30 December.",
+    "The notice gives the voting dates and hours, says who can vote and lists where the polling units are across the state. INEC asked voters and others with a part in the elections to take note of it. The display is required under Section 44 of the Electoral Act, 2026."
+   ],
+   "guide": {
+    "who": "This is for people registered to vote in Akwa Ibom. You can read the notice in person at an INEC office.",
+    "title": "How to check your polling unit in Akwa Ibom",
+    "steps": [
+     "Go to the INEC office in your local government area, or the [state headquarters](https://www.inecnigeria.org/about/state-offices) on Udo Udoma Avenue, Uyo.",
+     "Ask to see the notice of poll.",
+     "Find your polling unit on the list, using our [Akwa Ibom polling unit page](/state/03/) if you need help with its name.",
+     "Check that the name and location match your unit, then visit the place before election day to be sure you know it."
+    ],
+    "help": "If you can’t find your polling unit, ask at the INEC office in your local government area."
+   },
+   "sources": [
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/30/2027-inec-displays-poll-notice-across-akwa-iboms-31-lgas/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/2027-inec-displays-notice-of-poll-across-aibom/"
+    },
+    {
+     "name": "INEC state offices",
+     "url": "https://www.inecnigeria.org/about/state-offices"
+    }
+   ],
+   "links": [
+    {
+     "text": "Find your polling unit in Akwa Ibom",
+     "href": "/state/03/"
+    },
+    {
+     "text": "Every candidate for Governor of Akwa Ibom",
+     "href": "/race/feb-2027-governor-akwa-ibom/"
+    }
+   ],
+   "place": "03",
+   "picture": "uyo-roundabout"
+  },
   {
    "slug": "dickson-campaigns-for-ndc-in-ekeremor-and-says-no-one-can-stop-citizens",
    "at": "2026-12-30T09:27:03.928Z",
