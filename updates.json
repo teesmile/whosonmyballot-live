@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-30T17:41:24.336Z",
+ "updated": "2026-12-30T17:42:07.352Z",
  "list": [
+  {
+   "slug": "ndc-asks-inec-to-publish-directive-on-reported-bvas-reconfiguration-in",
+   "at": "2026-12-30T17:42:07.352Z",
+   "topic": "Voting",
+   "title": "NDC asks INEC to publish directive on reported BVAS reconfiguration in 11 states",
+   "text": [
+    "The Nigeria Democratic Congress (NDC) wants the Independent National Electoral Commission (INEC) to make public any order to set up Bimodal Voter Accreditation System (BVAS) machines afresh in 11 states. Its National Publicity Secretary, Osa Director, made the demand in a statement in Abuja on Wednesday 30 December, Leadership and Nigerian Tribune reported.",
+    "The party said it had learnt of the exercise from media reports and that INEC hadn’t officially announced it. It gave the commission 24 hours to release the directive, name the states, explain why the work is needed and give assurances that voter data and result uploads haven’t been compromised. It also wants party agents and observers to monitor the process. Neither report carried a response from INEC.",
+    "On 17 December, INEC’s Resident Electoral Commissioner in Ondo State, Mutiu Agboke, said BVAS configuration was under way there. He described it as setting up each machine for a particular polling unit."
+   ],
+   "means": "BVAS is the machine used at polling units to confirm a voter’s identity before they vote.",
+   "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/ndc-demands-inec-disclosure-over-bvas-reconfiguration-in-11-states/"
+    },
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/ndc-wants-inec-to-publish-bvas-reconfiguration-directive/"
+    },
+    {
+     "name": "PM News",
+     "url": "https://pmnewsnigeria.com/2026/12/17/2027-inec-commences-bvas-configuration-in-ondo/"
+    }
+   ],
+   "picture": "voter-check-by-machine"
+  },
   {
    "slug": "protesters-in-abeokuta-back-adebutu-after-appeal-court-ruling-on-pdp",
    "at": "2026-12-30T17:41:24.336Z",
