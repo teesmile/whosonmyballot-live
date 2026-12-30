@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-30T11:32:25.619Z",
+ "updated": "2026-12-30T12:14:26.158Z",
  "list": [
+  {
+   "slug": "atiku-and-adc-governorship-candidates-unveil-blueprint-for-the-north",
+   "at": "2026-12-30T12:14:26.158Z",
+   "topic": "Campaign",
+   "title": "Atiku and ADC governorship candidates unveil blueprint for the North-West in Kaduna",
+   "text": [
+    "Atiku Abubakar, the African Democratic Congress (ADC) presidential candidate, has promised that if his party wins, his government will join hands with the seven North-West governors against insecurity and to create jobs, improve schools and health care and bring back farming and industry. He spoke in Kaduna on Tuesday 29 December at the unveiling of a regional plan prepared by the ADC’s governorship candidates in the zone.",
+    "The blueprint covers 2027 to 2031. It proposes that security agencies share intelligence and coordinate across state lines, along with more irrigation, the recovery of abandoned farmland and steps to get out-of-school children into classrooms. Its presenter, Professor Abubakar Mohammed, said it estimates that 3.49 million children in the region are out of school.",
+    "Atiku said President Bola Tinubu’s government had failed the region on insecurity and economic hardship, and urged the ADC candidates to turn the plan into action."
+   ],
+   "means": "The North-West states are Jigawa, Kaduna, Kano, Katsina, Kebbi, Sokoto and Zamfara, and all seven elect governors on 6 February.",
+   "sources": [
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/atiku-accuses-tinubu-govt-of-failing-north-west-unveils-adc-blueprint/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/atiku-accuses-tinubu-of-failing-north-west-on-security-economy/"
+    },
+    {
+     "name": "Freedom Online",
+     "url": "https://freedomonline.com.ng/adc-unveils-north-west-blueprint-to-tackle-insecurity-3-49-million-out-of-school-children/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "place": "18",
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "inec-puts-up-2027-notice-of-poll-at-its-offices-across-akwa-ibom",
    "at": "2026-12-30T11:32:25.619Z",
