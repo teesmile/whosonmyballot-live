@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-30T19:52:54.966Z",
+ "updated": "2026-12-30T20:15:05.430Z",
  "list": [
+  {
+   "slug": "reps-minority-caucus-rejects-inecs-electronic-result-form-for-the-2027",
+   "at": "2026-12-30T20:15:05.430Z",
+   "topic": "Voting",
+   "title": "Reps minority caucus rejects INEC’s electronic result form for the 2027 elections",
+   "text": [
+    "The Minority Caucus of the House of Representatives on Wednesday 30 December rejected the Independent National Electoral Commission’s (INEC) plan to use an electronic result sheet, Form e-EC8A, in the 2027 elections. It wants the commission to drop it and record polling unit results only on the paper Form EC8A.",
+    "In a statement signed by its leader, Fredrick Agbedi, and deputy leader, Abdussamad Dasuki, the caucus said section 60 of the Electoral Act 2026 recognises only the paper form. It warned that differences between the two could lead to long court cases and give compromised officials room to manipulate results. It also criticised the timing of new INEC appointments and called for opposition parties to meet over the possible use of artificial intelligence to rig the elections.",
+    "INEC’s chairman, Professor Joash Amupitan, said on Friday 18 December that the electronic form will not replace the paper one. He said it is meant to help parties and observers compare the two and spot discrepancies."
+   ],
+   "means": "Amupitan has said the result will still be pasted at each polling unit on a paper notice, Form EC60E.",
+   "sources": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/30/house-minority-caucus-rejects-inecs-e-ec8a-warns-against-threat-to-2027-elections/"
+    },
+    {
+     "name": "Blueprint",
+     "url": "https://blueprint.ng/reps-minority-caucus-rejects-inec-s-form-e-ec8a-warns-against-threat-to-2027-elections/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/electronic-result-sheet-for-verification-not-replacement-amupitan/"
+    }
+   ],
+   "picture": "national-assembly"
+  },
   {
    "slug": "inec-tells-ecowas-observers-it-is-ready-for-the-2027-elections",
    "at": "2026-12-30T19:52:54.966Z",
