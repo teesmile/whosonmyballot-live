@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T17:42:41.422Z",
+ "updated": "2026-12-30T18:26:07.941Z",
  "list": [
+  {
+   "slug": "police-team-arrives-in-rivers-to-investigate-alleged-attacks-on-atiku",
+   "at": "2026-12-30T18:26:07.941Z",
+   "topic": "Security",
+   "title": "Police team arrives in Rivers to investigate alleged attacks on Atiku and Amaechi",
+   "text": [
+    "A police team sent by the Inspector-General of Police, Olatunji Disu, has arrived in Port Harcourt to investigate alleged assassination attempts on the African Democratic Congress (ADC) presidential candidate, Atiku Abubakar, and his running mate, Chibuike Amaechi, in Rivers State.",
+    "Commissioner of Police Victor Erivwode, who leads the team, told journalists on Wednesday 30 December that it would be fair and asked anyone with information to come forward. Vanguard reported that the inquiry covers the 12 December incident on the day of the ADC presidential rally, the alleged 23 December attack at Isiokpo in Ikwerre Local Government Area, reported deaths and the alleged conduct of some police officers.",
+    "The Rivers police command had earlier said it had no report or credible information that Atiku was attacked. The Ikwerre council chairman has given a different account of the Isiokpo incident, saying he went there after reports of gunshots and disturbances, according to Channels TV."
+   ],
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/igps-team-arrives-rivers-to-probe-alleged-assassination-attempt-on-atiku-amaechi/"
+    },
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/30/adc-campaign-police-begin-probe-into-alleged-amaechi-assassination-attempt/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/24/igp-directs-force-cid-to-probe-rivers-political-violence-warns-politicians-ahead-of-2027/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "place": "32",
+   "picture": "port-harcourt-bank-road"
+  },
   {
    "slug": "no-woman-is-among-senate-candidates-in-jigawa-nasarawa-niger-and-yobe",
    "at": "2026-12-30T17:42:41.422Z",
