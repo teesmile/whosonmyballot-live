@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:15:05.430Z",
+ "updated": "2026-12-30T21:18:45.521Z",
  "list": [
   {
    "slug": "reps-minority-caucus-rejects-inecs-electronic-result-form-for-the-2027",
@@ -31,17 +31,22 @@
   {
    "slug": "inec-tells-ecowas-observers-it-is-ready-for-the-2027-elections",
    "at": "2026-12-30T19:52:54.966Z",
+   "changed": "2026-12-30T21:18:45.521Z",
    "topic": "Voting",
-   "title": "INEC tells ECOWAS observers it is ready for the 2027 elections",
+   "title": "INEC says 99% of non-sensitive election materials for 2027 are in the states",
    "text": [
-    "The Independent National Electoral Commission (INEC) told observers from the Economic Community of West African States (ECOWAS) on Wednesday 30 December that it is ready for the 2027 elections. Its chairman, Professor Joash Amupitan, said 12 of the 14 main activities in the election timetable had been largely carried out. He was receiving a 20-member long-term observation mission at INEC’s headquarters in Abuja.",
-    "Amupitan said each Bimodal Voter Accreditation System (BVAS) device, which checks voters at polling units, will now serve up to 850 people instead of 1,250. Polling units with more voters than that will get additional machines. Vanguard reported that INEC has also begun distributing sensitive election materials through the Central Bank of Nigeria, and that Amupitan raised concern about attacks on campaign convoys and about deepfakes.",
-    "ECOWAS is also sending 130 short-term observers, in a mission headed by former Ghanaian President Nana Akufo-Addo."
+    "The Independent National Electoral Commission (INEC) said on Wednesday 30 December that 99 per cent of non-sensitive materials for the 2027 elections have been delivered to the states. Distribution of the sensitive materials has begun through the Central Bank of Nigeria.",
+    "INEC’s chairman, Professor Joash Amupitan, told a 20-member long-term observation mission from the Economic Community of West African States (ECOWAS) in Abuja that the commission is ready. He said 12 of the 14 main activities in the election timetable had been largely carried out.",
+    "Amupitan said each Bimodal Voter Accreditation System (BVAS) device, which checks voters at polling units, will now serve up to 850 people instead of 1,250. Polling units with more voters than that will get additional machines. He also raised concern about attacks on campaign convoys and about deepfakes. ECOWAS is also sending 130 short-term observers, in a mission headed by former Ghanaian President Nana Akufo-Addo."
    ],
    "sources": [
     {
      "name": "Vanguard",
      "url": "https://www.vanguardngr.com/2026/12/2027-99-per-cent-of-non-sensitive-materials-now-in-states-inec/"
+    },
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/30/2027-inecs-non-sensitive-election-materials-reach-states/"
     },
     {
      "name": "TVC News",
