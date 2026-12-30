@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-30T14:35:45.147Z",
+ "updated": "2026-12-30T15:07:58.035Z",
  "list": [
+  {
+   "slug": "some-2027-candidate-nomination-cases-could-still-be-in-court-after",
+   "at": "2026-12-30T15:07:58.035Z",
+   "topic": "Courts",
+   "title": "Some 2027 candidate nomination cases could still be in court after Nigerians vote",
+   "text": [
+    "Some disputes over who parties nominated for the 2027 elections could remain in court after polling day, according to an analysis of the law published by Premium Times on Wednesday 30 December.",
+    "The Constitution gives a trial court 180 days from the filing of a pre-election case to give judgment, and an appeal court 60 days from the filing of an appeal. Premium Times calculated that the 60 days can run past the election for appeals filed after 17 November in federal races, or after 8 December in governorship and state assembly races. The Electoral Act 2026 lets parties submit candidates up to 120 days before an election, down from 180 days.",
+    "A late ruling can change a result. In May 2019, after that year’s elections, the Supreme Court held that the All Progressives Congress (APC) had held no valid primaries in Zamfara and that votes for its candidates were wasted. The Independent National Electoral Commission (INEC) then declared Bello Matawalle of the Peoples Democratic Party (PDP) governor."
+   ],
+   "means": "INEC’s calendar still has the elections on 16 January and 6 February 2027.",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/headlines/935719-2027-nigerians-may-vote-before-courts-resolve-disputed-nominations.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/features/law/judiciary-in-2026-how-2027-election-battle-shifted-to-courts/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2019/05/25/breaking-inec-declares-pdps-mattawalle-winner-of-zamfara-gov-election/"
+    }
+   ],
+   "picture": "law-books"
+  },
   {
    "slug": "appeal-court-reserves-judgment-on-adebayos-removal-as-sdp-presidential",
    "at": "2026-12-30T14:23:43.889Z",
