@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:27:03.928Z",
+ "updated": "2026-12-30T09:48:15.989Z",
  "list": [
   {
    "slug": "dickson-campaigns-for-ndc-in-ekeremor-and-says-no-one-can-stop-citizens",
@@ -1528,31 +1528,23 @@
   {
    "slug": "apc-panel-in-makurdi-hands-out-materials-for-new-buruku-primary",
    "at": "2026-12-28T11:24:24.242Z",
-   "changed": "2026-12-29T09:51:40.687Z",
+   "changed": "2026-12-30T09:48:15.989Z",
    "topic": "Parties",
-   "title": "APC begins new primary for Buruku House of Representatives seat",
+   "title": "APC declares Addingi winner of new primary for Buruku House of Representatives seat",
    "text": [
-    "The All Progressives Congress (APC) began a new primary on Monday 28 December for Buruku, a House of Representatives seat in Benue State, Daily Trust reported. The party’s committee handed out materials in Makurdi that morning, and its chairman, Tijjani Abdullahi, promised a free and fair exercise.",
-    "The primary covers 13 wards, and 10 aspirants were expected to take part. Abdullahi said only those cleared for the first primary could contest. The Benue APC chairman, Benjamin Omale, asked the panel to treat all the aspirants equally.",
-    "Justice Inyang Ekwo of the Federal High Court in Abuja set aside the primary of 16 May in a ruling on Friday 18 December. He gave the party 10 days to repeat it and told the Independent National Electoral Commission (INEC) to monitor it."
+    "The All Progressives Congress (APC) has declared Alex Addingi the winner of its new primary for Buruku, a House of Representatives seat in Benue State. The primary was held on Monday 28 December across 13 wards, AIT and Blueprint reported. Tijjani Abdullahi, chairman of the party’s primary committee, announced the result in Makurdi.",
+    "The Benue APC chairman, Benjamin Omale, congratulated Addingi, a former adviser to the state governor on international relations, and urged the other aspirants to accept the outcome. AIT reported that a party appeal committee was due to begin receiving petitions from aggrieved aspirants on Tuesday 29 December.",
+    "Justice Inyang Ekwo of the Federal High Court in Abuja set aside the party’s primary of 16 May in a ruling on Friday 18 December. He gave the APC 10 days to repeat it and told the Independent National Electoral Commission (INEC) to monitor it."
    ],
    "means": "INEC’s list still has Sekav Dzua Iyortyom as the APC candidate for Buruku.",
    "sources": [
     {
-     "name": "Daily Trust",
-     "url": "https://dailytrust.com/apc-holds-fresh-primary-for-benue-federal-constituency/"
+     "name": "AIT",
+     "url": "https://ait.live/benue-apc-primary-addingi-emerges-candidate-for-buruku-federal-constituency/"
     },
     {
      "name": "Blueprint",
-     "url": "https://blueprint.ng/benue-apc-holds-fresh-primary-in-buruku-assures-aspirants-of-fairness/"
-    },
-    {
-     "name": "Peoples Gazette",
-     "url": "https://gazettengr.com/benue-apc-panel-pledges-credible-primary-election-re-run/?utm_source=rss&utm_medium=rss&utm_campaign=benue-apc-panel-pledges-credible-primary-election-re-run"
-    },
-    {
-     "name": "P.M. News",
-     "url": "https://pmnewsnigeria.com/2026/12/28/apc-panel-promises-hitch-free-rerun-primary-in-benue/"
+     "url": "https://blueprint.ng/2027-elections-winner-emerges-as-apc-holds-fresh-primary-in-buruku-federal-constituency/"
     },
     {
      "name": "Premium Times, on the ruling",
@@ -1561,7 +1553,7 @@
    ],
    "links": [
     {
-     "text": "Every candidate for Buruku",
+     "text": "Every candidate for the Buruku House of Representatives seat",
      "href": "/race/jan-2027-house-benue-buruku/"
     }
    ],
