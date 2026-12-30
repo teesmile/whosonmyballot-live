@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-30T19:10:01.701Z",
+ "updated": "2026-12-30T19:52:54.966Z",
  "list": [
+  {
+   "slug": "inec-tells-ecowas-observers-it-is-ready-for-the-2027-elections",
+   "at": "2026-12-30T19:52:54.966Z",
+   "topic": "Voting",
+   "title": "INEC tells ECOWAS observers it is ready for the 2027 elections",
+   "text": [
+    "The Independent National Electoral Commission (INEC) told observers from the Economic Community of West African States (ECOWAS) on Wednesday 30 December that it is ready for the 2027 elections. Its chairman, Professor Joash Amupitan, said 12 of the 14 main activities in the election timetable had been largely carried out. He was receiving a 20-member long-term observation mission at INEC’s headquarters in Abuja.",
+    "Amupitan said each Bimodal Voter Accreditation System (BVAS) device, which checks voters at polling units, will now serve up to 850 people instead of 1,250. Polling units with more voters than that will get additional machines. Vanguard reported that INEC has also begun distributing sensitive election materials through the Central Bank of Nigeria, and that Amupitan raised concern about attacks on campaign convoys and about deepfakes.",
+    "ECOWAS is also sending 130 short-term observers, in a mission headed by former Ghanaian President Nana Akufo-Addo."
+   ],
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-99-per-cent-of-non-sensitive-materials-now-in-states-inec/"
+    },
+    {
+     "name": "TVC News",
+     "url": "https://www.tvcnews.tv/inec-assures-ecowas-of-readiness-for-2027-elections/"
+    },
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/e-ec8a-will-prevent-result-manipulation-during-2027-general-elections-amupitan"
+    },
+    {
+     "name": "National Accord",
+     "url": "https://nationalaccordnewspaper.com/ecowas-deploys-long-term-observation-mission-for-nigerias-jan-16-presidential-and-parliamentary-elections/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "picture": "inec-officials"
+  },
   {
    "slug": "aregbesola-goes-to-the-supreme-court-over-judgment-on-adc-leadership",
    "at": "2026-12-30T19:10:01.701Z",
