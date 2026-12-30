@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:34:33.291Z",
+ "updated": "2026-12-30T14:34:37.700Z",
  "list": [
   {
    "slug": "appeal-court-reserves-judgment-on-adebayos-removal-as-sdp-presidential",
@@ -3003,14 +3003,15 @@
   {
    "slug": "voters-cards-for-people-who-transferred-have-reached-ondo-inec-says",
    "at": "2026-12-27T06:00:20.270Z",
+   "changed": "2026-12-30T14:34:37.700Z",
    "topic": "Voting",
    "title": "Voter’s cards for people who transferred have reached Ondo, INEC says",
    "text": [
     "Voters in Ondo State who asked to move to another polling unit between January and August 2026 can now pick up their Permanent Voter Cards (PVCs). The state office of the Independent National Electoral Commission (INEC) announced it in a statement in Akure on Saturday 26 December.",
-    "The cards are at INEC’s offices in the 18 local government areas, which attend to voters from 9am to 3pm. Collection ends on Thursday 31 December, and INEC’s national notice says the offices don’t give out cards on public holidays.",
+    "The cards are at INEC’s offices in the 18 local government areas, which attend to voters from 9am to 3pm. Collection ends on Thursday 7 January 2027, which INEC moved from Thursday 31 December, and the offices don’t give out cards on public holidays.",
     "Olayinka Ogunseye, who heads voter education at the Ondo office, said owners must come in person. Relatives, community leaders and party agents won’t be given anybody else’s card."
    ],
-   "means": "INEC’s website also has a downloadable card for voters who transferred and haven’t collected theirs.",
+   "means": "INEC’s website also has a downloadable card for voters who transferred and haven’t collected theirs, until Friday 15 January.",
    "sources": [
     {
      "name": "INEC on X",
@@ -3023,6 +3024,10 @@
     {
      "name": "Platform Times",
      "url": "https://platformtimes.com.ng/ondo-inec-receives-pvcs-for-2026-transfer-applicants-urges-immediate-collection/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/breaking-inec-extends-pvc-collection-deadline-to-january-7/"
     }
    ],
    "links": [
