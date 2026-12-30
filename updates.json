@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:34:37.700Z",
+ "updated": "2026-12-30T14:35:45.147Z",
  "list": [
   {
    "slug": "appeal-court-reserves-judgment-on-adebayos-removal-as-sdp-presidential",
@@ -3417,12 +3417,12 @@
   {
    "slug": "how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one",
    "at": "2026-12-26T16:10:00.000Z",
-   "changed": "2026-12-29T06:46:18.564Z",
+   "changed": "2026-12-30T14:35:45.147Z",
    "topic": "Voting",
    "title": "How to download your voter’s card from INEC’s website",
    "text": [
-    "You can download and print your voter’s card if you applied on INEC’s portal to transfer to another polling unit, replace a lost or damaged card or correct your details.",
-    "If you registered for the first time, you’ll have to collect the card in person, and INEC stops giving cards out on Thursday 31 December."
+    "You can download and print your voter’s card if you applied on INEC’s portal to transfer to another polling unit, replace a lost or damaged card or correct your details. INEC is keeping that open until Friday 15 January 2027.",
+    "If you registered for the first time, you’ll have to collect the card in person. INEC has moved the last day for that from Thursday 31 December to Thursday 7 January 2027."
    ],
    "means": "INEC says you can vote with the printed slip.",
    "guide": {
@@ -3449,6 +3449,10 @@
     {
      "name": "Dubawa",
      "url": "https://dubawa.org/2027-election-all-you-need-to-know-about-downloadable-pvcs/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/breaking-inec-extends-pvc-collection-deadline-to-january-7/"
     }
    ],
    "links": [
