@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:56:56.272Z",
+ "updated": "2026-12-31T06:40:54.061Z",
  "list": [
   {
    "slug": "obi-asks-edo-voters-to-stay-and-follow-their-votes-to-the-collation",
@@ -559,26 +559,39 @@
   {
    "slug": "kaduna-police-arrest-55-over-destroyed-campaign-billboards-on-day-of",
    "at": "2026-12-30T12:56:15.688Z",
+   "changed": "2026-12-31T06:40:54.061Z",
    "topic": "Security",
-   "title": "Kaduna police arrest 55 over destroyed campaign billboards on day of ADC presidential rally",
+   "title": "Kaduna police arrest 55 men over destroyed campaign billboards linked to ADC rally",
    "text": [
-    "The Kaduna State Police Command says it has arrested 55 men over the destruction of campaign billboards, banners and posters during the African Democratic Congress (ADC) presidential rally in Zaria and Kaduna city on Tuesday 29 December.",
-    "The command’s spokesman, DSP Mansir Hassan, said in a statement on Wednesday 30 December that the damaged materials belonged to rival parties, mostly the All Progressives Congress (APC). He said the suspects were arrested in the act at about 1:30 p.m. and that dangerous weapons were recovered from them.",
-    "Police are still looking for others who fled and are studying video of the incident. Hassan said the Commissioner of Police had ordered an investigation so that the suspects, their sponsors and collaborators can be prosecuted."
+    "The Kaduna State Police Command says it has arrested 55 men over the destruction of campaign billboards, banners and posters in Zaria and Kaduna city during the African Democratic Congress (ADC) presidential campaign rally.",
+    "The command’s spokesman, DSP Mansir Hassan, said in a statement on Wednesday 30 December that the suspects were caught at about 1:30 p.m. on Tuesday 29 December and that dangerous weapons were recovered from them. Daily Trust reported that the ADC’s rally in Kaduna city was held a day earlier, on Monday 28 December. Hassan said the damaged materials belonged to rival parties, mostly the All Progressives Congress (APC), and that police would investigate the suspects and their sponsors.",
+    "The APC’s campaign council had on Tuesday accused suspected ADC supporters of destroying its billboards. Abdulwaheed Olayinka Adubi, chief press secretary to the ADC governorship candidate, rejected any link to the party and asked the APC to prove its claim."
    ],
    "means": "The allegations against those arrested haven’t been tested in court.",
    "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://guardian.ng/politics/atiku-rally-55-persons-arrested-for-alleged-political-violence-in-kaduna/"
-    },
     {
      "name": "Daily Trust",
      "url": "https://dailytrust.com/55-arrested-over-destruction-of-campaign-billboards-in-kaduna/"
     },
     {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/30/police-%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0arrest-55-suspects-ove/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/atiku-rally-55-persons-arrested-for-alleged-political-violence-in-kaduna/"
+    },
+    {
      "name": "Leadership",
      "url": "https://leadership.ng/police-arrest-55-over-campaign-billboard-destruction-in-kaduna/"
+    },
+    {
+     "name": "Daily Trust, on the rally",
+     "url": "https://dailytrust.com/atiku-holds-kaduna-rally-vows-revenge-over-el-rufai/"
+    },
+    {
+     "name": "Daily Trust, on the two parties",
+     "url": "https://dailytrust.com/adc-apc-trade-words-over-alleged-destruction-of-131-billboards-in-kaduna/"
     }
    ],
    "links": [
