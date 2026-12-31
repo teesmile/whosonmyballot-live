@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-31T07:03:06.454Z",
+ "updated": "2026-12-31T07:47:07.419Z",
  "list": [
+  {
+   "slug": "what-the-apc-ndc-and-adc-manifestos-promise-on-technology",
+   "at": "2026-12-31T07:47:07.419Z",
+   "topic": "Campaign",
+   "title": "What the APC, NDC and ADC manifestos promise on technology",
+   "text": [
+    "The presidential manifestos of the All Progressives Congress (APC), Nigeria Democratic Congress (NDC) and African Democratic Congress (ADC) set out different plans for technology and digital businesses ahead of the election on 16 January 2027.",
+    "President Bola Tinubu of the APC proposes to create one million export-linked jobs for young Nigerians by 2030, Vanguard reported. Technext24 reported that his plans include digital services and more than 90,000 kilometres of fibre-optic cable under Project BRIDGE.",
+    "Peter Obi of the NDC wants at least two in three Nigerians using the internet by 2031 and promises no new taxes on calls, text messages or data, according to Techpoint Africa. The ADC’s manifesto, unveiled by Atiku Abubakar on Tuesday 8 December, proposes to digitise public services, TheCable and Channels TV reported. The News Agency of Nigeria said it also proposes technology investments, skills development and support for entrepreneurs."
+   ],
+   "means": "INEC’s list has 18 candidates for President, and this report covers the plans of three of them.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-presidential-election-four-manifestos-four-visions-one-battle-to-rescue-nigeria/"
+    },
+    {
+     "name": "TheCable",
+     "url": "https://www.thecable.ng/atiku-unveils-adc-manifesto-promises-fuel-subsidies-tax-relief-state-police/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/08/atiku-unveils-adc-manifesto-proposes-fuel-subsidies-state-police-tax-cuts/"
+    },
+    {
+     "name": "Technext24",
+     "url": "https://technext24.com/reviews/nigerias-tech-tinubu-obi-atiku-manifesto/"
+    },
+    {
+     "name": "Techpoint Africa",
+     "url": "https://techpoint.africa/news/peter-obi-digital-manifesto/"
+    },
+    {
+     "name": "News Agency of Nigeria",
+     "url": "https://nannews.ng/manifesto-3/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "picture": "phone-mast"
+  },
   {
    "slug": "ogun-police-set-up-committee-to-protect-accredited-election-observers",
    "at": "2026-12-31T07:03:06.454Z",
