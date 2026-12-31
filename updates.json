@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-31T18:44:55.831Z",
+ "updated": "2026-12-31T19:06:14.107Z",
  "list": [
+  {
+   "slug": "inec-says-removing-4-million-multiple-registrations-did-not",
+   "at": "2026-12-31T19:06:14.107Z",
+   "topic": "Voting",
+   "title": "INEC says removing 4 million multiple registrations did not disenfranchise voters",
+   "text": [
+    "The Independent National Electoral Commission (INEC) said on Thursday 31 December that its removal of about four million entries from the voters’ register did not take away any genuine voter’s right to vote.",
+    "Victoria Etta-Messi, INEC’s Director of Voter Education and Publicity, told a briefing in Abuja organised by the Centre for Crisis Communication that they were multiple registrations, and that one valid entry was kept for each person affected, ThisDay and Leadership reported.",
+    "INEC Chairman Joash Amupitan, presenting the register of 100,679,324 voters to parties on 15 December, said the clean-up also dealt with complaints about suspicious photographs, distorted names and location mismatches, according to The Sun."
+   ],
+   "means": "Amupitan said on 15 December that the removed records, listed by polling unit, were on INEC’s website.",
+   "sources": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/31/inec-weve-not-endorsed-nafiu-bala-as-adc-chair/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/inec-we-did-not-recognise-nafiu-bala-as-adc-national-chairman/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/inec-removes-4m-names-fixes-2027-electorate-at-100-67m/"
+    }
+   ],
+   "picture": "voters-check-the-register"
+  },
   {
    "slug": "military-says-it-will-stay-neutral-and-wont-lead-security-for-the-2027",
    "at": "2026-12-31T18:44:55.831Z",
