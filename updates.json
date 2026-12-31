@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-31T03:32:16.898Z",
+ "updated": "2026-12-31T05:56:56.272Z",
  "list": [
+  {
+   "slug": "obi-asks-edo-voters-to-stay-and-follow-their-votes-to-the-collation",
+   "at": "2026-12-31T05:56:56.272Z",
+   "topic": "Campaign",
+   "title": "Obi asks Edo voters to stay and follow their votes to the collation centre",
+   "text": [
+    "Peter Obi, the presidential candidate of the Nigeria Democratic Congress (NDC), asked voters in Auchi, Edo State, on Wednesday 30 December to stay at their polling units after voting and see that the votes are counted. He also asked them to follow the results to the collation centre, where figures from polling units are added up.",
+    "“When you vote, stay there and protect the votes,” he told supporters in the town, the headquarters of Etsako West Local Government Area.",
+    "Obi said he had chosen to campaign beyond state capitals, and that he would go on to Uromi in Edo and then to Kwale, Agbor and Asaba in Delta State. Other NDC candidates in Edo joined him on a road show through Auchi."
+   ],
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-obi-urges-supporters-to-protect-votes-until-collation/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/2027-obi-woos-edo-voters-calls-for-purposeful-leadership-good-governance/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/obi-mobilises-edo-voters-warns-against-vote-manipulation/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Peter Obi, NDC candidate for President",
+     "href": "/c/jan-2027-president-ndc/"
+    },
+    {
+     "text": "What to expect on election day",
+     "href": "/election-day/#expect"
+    }
+   ],
+   "place": "12",
+   "people": [
+    {
+     "name": "OBI PETER GREGORY",
+     "party": "NDC",
+     "href": "/c/jan-2027-president-ndc/",
+     "photo": "photos/jan-2027-president-ndc.webp"
+    }
+   ]
+  },
   {
    "slug": "reps-minority-caucus-rejects-inecs-electronic-result-form-for-the-2027",
    "at": "2026-12-30T20:15:05.430Z",
