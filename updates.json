@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-31T19:06:14.107Z",
+ "updated": "2026-12-31T20:09:25.633Z",
  "list": [
+  {
+   "slug": "haske-questions-apcs-interest-in-court-case-over-his-adamawa",
+   "at": "2026-12-31T20:09:25.633Z",
+   "topic": "Courts",
+   "title": "Haske questions APC’s interest in court case over his Adamawa governorship bid",
+   "text": [
+    "Abdulrahman Haske, who is seeking to run for Governor of Adamawa State for the Allied Peoples Movement (APM), has questioned why the All Progressives Congress (APC), his former party, took an interest in the court case over his candidacy. The Guardian and Leadership reported his interview in Yola on Thursday 31 December.",
+    "The Federal High Court in Abuja ruled against Haske and the APM on 24 December, upholding the removal of his name from the list of the Independent National Electoral Commission (INEC). Justice Salim Ibrahim held that they had not proved their case. He also dismissed the APC’s application to join the suit, Daily Times reported. The APM said after the ruling that it was consulting its lawyers on an appeal.",
+    "Haske said his party went to court to find out why his name had been removed. He also denied that he is running to take revenge on the APC."
+   ],
+   "means": "INEC’s list has no APM candidate for Governor of Adamawa. The election is on 6 February.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/haske-questions-apcs-interest-in-inec-court-case-seeks-judicial-clarification/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/adamawa-governorship-haske-challenges-apcs-role-in-candidacy-dispute/"
+    },
+    {
+     "name": "Daily Times",
+     "url": "https://dailytimesng.com/court-affirms-inecs-decision-to-remove-apms-haske-from-adamawa-governorship-list/"
+    },
+    {
+     "name": "Daily Nigerian",
+     "url": "https://dailynigerian.com/court-upholds-inec-removal/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/haskes-apm-assures-adamawa-youths-supporters-of-ballot-representation/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Adamawa",
+     "href": "/race/feb-2027-governor-adamawa/"
+    }
+   ],
+   "place": "02",
+   "picture": "federal-high-court-abuja"
+  },
   {
    "slug": "inec-says-removing-4-million-multiple-registrations-did-not",
    "at": "2026-12-31T19:06:14.107Z",
