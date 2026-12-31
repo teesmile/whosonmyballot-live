@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:56:38.497Z",
+ "updated": "2026-12-31T11:39:25.376Z",
  "list": [
   {
    "slug": "inec-says-parties-in-akwa-ibom-havent-given-it-their-campaign-schedules",
@@ -1230,14 +1230,24 @@
   {
    "slug": "ndc-officials-in-enugu-west-join-apc-and-back-mbah-for-a-second-term",
    "at": "2026-12-29T22:57:00.350Z",
+   "changed": "2026-12-31T11:39:25.376Z",
    "topic": "Parties",
-   "title": "NDC officials in Enugu West join APC and back Mbah for a second term",
+   "title": "NDC’s Eneh denies party structure in Enugu West has collapsed into APC",
    "text": [
-    "Officials and members of the Nigeria Democratic Congress (NDC) in Enugu West Senatorial District joined the All Progressives Congress (APC) on Tuesday 29 December and endorsed Governor Peter Mbah for a second term, Vanguard and Nigerian Tribune reported. Both newspapers said the district’s NDC structure had collapsed into the APC at an event at Okpara Square in Enugu.",
-    "Those who spoke included the NDC chairmen for Ezeagu, Aninri and Oji River local government areas and a former vice chairman of the party in Awgu. They cited the Mbah administration’s projects, and the reports said disagreements within the NDC also played a part. The APC state chairman, Martins Chukwunweike, welcomed them into the party."
+    "Uche Kingsley Eneh, the Nigeria Democratic Congress (NDC) Senate candidate for Enugu West on INEC’s list, has denied that the party’s structure there collapsed into the All Progressives Congress (APC). In a statement reported on Thursday 31 December, he said the NDC’s recognised leaders in the district hadn’t decided to defect or to endorse Governor Peter Mbah. He disputed the party posts given for some of those said to have left, and asked for proof that more than 2,000 members in Aninri had moved.",
+    "Vanguard and Nigerian Tribune had reported that officials and members joined the APC on Tuesday 29 December at Okpara Square in Enugu and backed Mbah for a second term. Speakers there included people described as NDC chairmen for Ezeagu, Aninri and Oji River local government areas and a former vice chairman in Awgu. The APC state chairman, Martins Chukwunweike, welcomed them.",
+    "Separately, the Court of Appeal in Enugu ruled on Friday 18 December that Eneh’s nomination was invalid because he didn’t come through a valid party primary. The Sun reported that the court told INEC not to recognise him as the NDC candidate."
    ],
-   "means": "INEC’s list, which this site shows, has Chinyeaka Ohaa as the NDC candidate for Governor of Enugu and Mbah as the APC candidate.",
+   "means": "INEC’s list, last updated on 31 October, still has Eneh as the NDC candidate for this Senate seat.",
    "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/ndc-dismisses-mass-defection-claims-insists-enugu-west-structure-intact/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/ndc-enugu-west-dismisses-defection-claims-says-party-structure-remains-intact/"
+    },
     {
      "name": "Vanguard",
      "url": "https://www.vanguardngr.com/2026/12/2027-ndc-collapses-structure-in-enugu-west-endorses-mbah/"
@@ -1245,12 +1255,16 @@
     {
      "name": "Nigerian Tribune",
      "url": "https://tribuneonlineng.com/ndc-collapses-structure-in-enugu-west-endorses-mbah-for-second-term/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/appeal-court-upholds-enehs-sack-as-ndc-enugu-west-candidate/"
     }
    ],
    "links": [
     {
-     "text": "Every candidate for Governor of Enugu",
-     "href": "/race/feb-2027-governor-enugu/"
+     "text": "Every candidate for Senate in Enugu West",
+     "href": "/race/jan-2027-senate-enugu-enugu-west/"
     }
    ],
    "place": "14",
