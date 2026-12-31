@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T16:14:54.769Z",
+ "updated": "2026-12-31T17:40:37.890Z",
  "list": [
+  {
+   "slug": "debate-group-cancels-its-presidential-and-vice-presidential-debates-of",
+   "at": "2026-12-31T17:40:37.890Z",
+   "topic": "Campaign",
+   "title": "Debate group cancels its presidential and vice-presidential debates of 5 and 9 January",
+   "text": [
+    "The Nigerian Elections Debate Group (NEDG) has cancelled the presidential and vice-presidential debates it planned to hold in Abuja on 5 and 9 January 2027. The group said the main candidates for both offices had withdrawn or weren’t taking part, according to Daily Trust, which reported the decision on Thursday 31 December.",
+    "A communique issued after an emergency meeting of the group’s Board of Trustees on Friday 18 December said the money set aside for the debates would go into reorganising NEDG. The group plans to publish a yearly scorecard on who takes part in debates and to ask parties and candidates to sign a pledge before the next general election. Its board said “this is not a retreat from debates”.",
+    "A separate debate announced by the Political Intelligence Group was set for 10 January in Abuja. That group said in November it had invited six presidential candidates."
+   ],
+   "sources": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/nedg-cancels-presidential-vice-presidential-debates/"
+    },
+    {
+     "name": "Solacebase",
+     "url": "https://solacebase.com/2027-elections-nedg-cancels-presidential-vice-presidential-debates/"
+    },
+    {
+     "name": "Daily Trust, on the 10 January debate",
+     "url": "https://dailytrust.com/tinubu-atiku-obi-others-invited-as-2027-presidential-debate-holds-january-10/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/will-2027-presidential-aspirants-honour-national-debate/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "picture": "camera-crews"
+  },
   {
    "slug": "bauchi-police-and-civil-defence-pledge-closer-work-on-2027-election",
    "at": "2026-12-31T16:14:54.769Z",
