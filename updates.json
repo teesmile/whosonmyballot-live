@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-31T20:09:25.633Z",
+ "updated": "2026-12-31T20:31:41.777Z",
  "list": [
+  {
+   "slug": "obio-akpor-residents-complain-pvcs-arent-ready-with-collection-open",
+   "at": "2026-12-31T20:31:41.777Z",
+   "topic": "Voting",
+   "title": "Obio/Akpor residents complain PVCs aren’t ready, with collection open till 7 January",
+   "text": [
+    "Voters in Obio/Akpor, Rivers State, have complained that their Permanent Voter Cards (PVCs) weren’t ready when they went to collect them from the Independent National Electoral Commission (INEC), News Central and Naija News reported on Thursday 31 December.",
+    "The residents said they had waited for hours and were repeatedly told to expect no card yet. The reports carried no response from INEC.",
+    "INEC announced on Wednesday 30 December that collection, due to end on 31 December, will continue until Thursday 7 January at its local government offices and the Area Council offices in Abuja, except on public holidays. Mohammed Haruna, who chairs its information and voter education committee, signed the statement, according to Channels TV and Daily Trust."
+   ],
+   "guide": {
+    "who": "For registered voters who haven’t collected their cards, including new registrants, people who transferred and those who applied for a replacement. You must go in person, as nobody can collect for you.",
+    "title": "How to collect your PVC by 7 January",
+    "steps": [
+     "Find your INEC local government office, or your Area Council office in Abuja, using [INEC’s office directory](https://www.inecnigeria.org/about/state-offices).",
+     "Go there yourself by Thursday 7 January. Don’t go on Friday 1 January, which is a public holiday.",
+     "If you transferred your registration or applied to replace a lost or damaged card and haven’t received it, you can instead go to cvr.inecnigeria.org and choose **Get Downloadable PVC** by Friday 15 January. New registrants can’t use this.",
+     "Make sure you leave with your PVC in hand, or with your printed copy if you used the download."
+    ],
+    "help": "If your card isn’t ready, ask the officials at your INEC local government office when to return, and go back before 7 January. You can also contact [INEC’s state offices](https://www.inecnigeria.org/about/state-offices)."
+   },
+   "sources": [
+    {
+     "name": "News Central",
+     "url": "https://www.youtube.com/shorts/f_IaoxNzzk0"
+    },
+    {
+     "name": "Naija News",
+     "url": "https://www.naijanews.com/2026/12/31/is-until-we-set-this-place-on-fire-rivers-residents-protest-inability-to-collect-pvcs/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/30/2027-inec-extends-pvc-collection-by-one-week/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/breaking-inec-extends-pvc-collection-deadline-to-january-7/"
+    },
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/about/state-offices"
+    }
+   ],
+   "links": [
+    {
+     "text": "Find your polling unit in Rivers",
+     "href": "/state/32/"
+    }
+   ],
+   "place": "32",
+   "picture": "port-harcourt-bank-road",
+   "video": {
+    "id": "f_IaoxNzzk0",
+    "title": "Rivers Residents Express Frustration at INEC Office Over PVC Collection Delay",
+    "by": "News Central"
+   }
+  },
   {
    "slug": "haske-questions-apcs-interest-in-court-case-over-his-adamawa",
    "at": "2026-12-31T20:09:25.633Z",
