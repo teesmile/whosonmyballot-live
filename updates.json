@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:08:50.771Z",
+ "updated": "2026-12-31T15:53:41.715Z",
  "list": [
   {
    "slug": "inec-changes-its-electoral-commissioners-in-oyo-ekiti-kano-kebbi-osun",
@@ -311,22 +311,27 @@
   {
    "slug": "aregbesola-asks-inec-not-to-recognise-gombe-as-adc-acting-chairman",
    "at": "2026-12-31T07:02:15.304Z",
+   "changed": "2026-12-31T15:53:41.715Z",
    "topic": "Parties",
-   "title": "Aregbesola asks INEC not to recognise Gombe as ADC acting chairman",
+   "title": "INEC says it hasn’t recognised Nafiu Bala Gombe as ADC acting chairman",
    "text": [
-    "Rauf Aregbesola, National Secretary of the African Democratic Congress (ADC) faction led by David Mark, has asked the Independent National Electoral Commission (INEC) not to recognise Nafiu Bala Gombe as the party’s acting National Chairman.",
-    "In a letter dated Monday 28 December, his lawyer, Mohammed Sheriff, a Senior Advocate of Nigeria, said Gombe’s four-year tenure expired on 11 October and that the Court of Appeal judgments of 23 December did not give him a new one. He asked INEC not to act on a factional Board of Trustees’ extension of that tenure until its legality is established, the News Agency of Nigeria reported.",
-    "The factional board announced on Thursday 24 December that Gombe’s tenure would run for another 12 months, to 23 December 2027. It said the appeal judgment made this necessary to restore lawful administration in the party, and asked INEC to recognise him."
+    "The Independent National Electoral Commission (INEC) says it hasn’t recognised Nafiu Bala Gombe as acting National Chairman of the African Democratic Congress (ADC). Victoria Etta-Messi, its Director of Voter Education and Publicity, said at a briefing in Abuja on Thursday 31 December that the faction backing him had sent a letter, but “that does not validate it”.",
+    "Rauf Aregbesola, National Secretary of the ADC faction led by David Mark, had asked INEC not to recognise Gombe. His lawyer’s letter, dated Monday 28 December, said Gombe’s four-year tenure expired on 11 October and that the Court of Appeal judgments of 23 December did not give him a new one, the News Agency of Nigeria reported.",
+    "A factional Board of Trustees announced on Thursday 24 December that Gombe’s tenure would run for another 12 months, to 23 December 2027. It said the appeal judgment made this necessary to restore lawful administration in the party, and asked INEC to recognise him."
    ],
    "means": "INEC’s list still has Atiku Abubakar as the ADC’s candidate for President.",
    "sources": [
     {
      "name": "Leadership",
-     "url": "https://leadership.ng/adc-crisis-dont-recognise-gombe-as-acting-chairman-aregbesola-tells-inec/"
+     "url": "https://leadership.ng/inec-we-did-not-recognise-nafiu-bala-as-adc-national-chairman/"
     },
     {
      "name": "Prime Times",
-     "url": "https://primetimes.com.ng/2026/12/aregbesola-cautions-inec-against-recognising-gombe-as-adc-acting-national-chairman/"
+     "url": "https://primetimes.com.ng/2026/12/breaking-inec-speaks-on-recognising-nafiu-bala-as-adc-national-chairman/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/adc-crisis-dont-recognise-gombe-as-acting-chairman-aregbesola-tells-inec/"
     },
     {
      "name": "The Guardian",
