@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01T03:46:56.197Z",
+ "updated": "2027-01-01T05:50:53.671Z",
  "list": [
+  {
+   "slug": "ndc-says-inec-hasnt-uploaded-14-of-its-kaduna-assembly-candidates",
+   "at": "2027-01-01T05:50:53.671Z",
+   "topic": "Candidates",
+   "title": "NDC says INEC hasn’t uploaded 14 of its Kaduna Assembly candidates",
+   "text": [
+    "The Nigeria Democratic Congress (NDC) says the Independent National Electoral Commission (INEC) has yet to upload the names of 14 of its candidates for the Kaduna State House of Assembly election on 6 February.",
+    "The party’s state chairman, Mordecai Ibrahim, said on Wednesday 30 December that the 14 emerged from substitution primaries held on 19 September. He spoke in Kaduna while presenting certificates to the party’s candidates, Punch and Daily Trust reported.",
+    "According to Daily Trust, Ibrahim said the party had gone to court for an order compelling INEC to upload the names, and warned that the candidates’ participation in the election could be at risk without it. Neither newspaper reported a response from INEC."
+   ],
+   "means": "INEC’s list has an NDC name in each of Kaduna’s 34 state constituencies.",
+   "sources": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/14-ndc-kaduna-assembly-candidates-await-court-order-for-inec-listing/"
+    },
+    {
+     "name": "Punch",
+     "url": "https://punchng.com/2027-ndc-clears-20-kaduna-assembly-candidates-14-pending/"
+    }
+   ],
+   "place": "18",
+   "picture": "lugard-hall-kaduna"
+  },
   {
    "slug": "tinubu-asks-voters-not-to-sell-their-votes-in-the-2027-elections",
    "at": "2027-01-01T03:46:56.197Z",
