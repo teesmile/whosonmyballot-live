@@ -1,6 +1,38 @@
 {
- "updated": "2027-01-01T08:39:29.301Z",
+ "updated": "2027-01-01T12:27:23.127Z",
  "list": [
+  {
+   "slug": "ndc-plans-abuja-protest-on-7-january-over-alleged-attacks-on-its",
+   "at": "2027-01-01T12:27:23.127Z",
+   "topic": "Campaign",
+   "title": "NDC plans Abuja protest on 7 January over alleged attacks on its members",
+   "text": [
+    "The Nigeria Democratic Congress (NDC) has told the police and the Independent National Electoral Commission (INEC) that it plans a peaceful protest in Abuja over what it calls politically motivated attacks on its candidates, members and supporters.",
+    "The march is set for 10am on Thursday 7 January, according to the Nigerian Tribune and P.M. News, which reported the party’s letters of 31 December to the Inspector-General of Police and the INEC chairman. It is due to go to the police and INEC headquarters.",
+    "The party says armed thugs have attacked its rallies and town hall meetings, causing deaths and injuries. Its National Leader, Henry Seriake Dickson, is expected to lead the protest with its presidential candidate, Peter Obi, and Obi’s running mate, Rabiu Kwankwaso."
+   ],
+   "sources": [
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2027/01/01/obi-kwankwaso-dickson-to-lead-ndc-protest-over-alleged-attacks-to-inec/"
+    },
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/ndc-writes-igp-announces-protest-over-alleged-attacks-on-obi-kwankwaso-supporters/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/breakingnews/ndc-notifies-police-inec-of-planned-protest-over-attacks-on-members/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Peter Obi, NDC candidate for President",
+     "href": "/c/jan-2027-president-ndc/"
+    }
+   ],
+   "picture": "abuja-city-gate"
+  },
   {
    "slug": "shettima-says-work-on-mambilla-power-project-will-start-in-2027",
    "at": "2027-01-01T08:39:29.301Z",
