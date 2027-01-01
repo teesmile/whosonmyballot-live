@@ -1,6 +1,40 @@
 {
- "updated": "2027-01-01T05:50:53.671Z",
+ "updated": "2027-01-01T05:51:26.185Z",
  "list": [
+  {
+   "slug": "adc-secretary-in-sokoto-and-other-party-officials-move-to-apc",
+   "at": "2027-01-01T05:51:26.185Z",
+   "topic": "Parties",
+   "title": "ADC secretary in Sokoto and other party officials move to APC",
+   "text": [
+    "The secretary of the African Democratic Congress (ADC) in Sokoto State, Kabiru Sarkin Fulani, has moved to the All Progressives Congress (APC) with other supporters of Senator Ibrahim Lamido, Daily Trust and Legit.ng reported.",
+    "Daily Trust said the party’s state publicity secretary, Lamir Aminu, and its chairmen in the eight local governments of Sokoto East also left. They announced the move at a rally in Gwadabawa, which Daily Trust dated to Wednesday 30 December and Legit.ng to Thursday 31 December. Daily Trust could not get a response from the ADC state chairman.",
+    "Lamido, who represents Sokoto East, had earlier left the APC for the ADC. According to Legit.ng, Sarkin Fulani said the senator had directed the move. Daily Trust reported that the group appealed to Lamido to return to the APC."
+   ],
+   "means": "INEC’s list has Hassan Muhammad A.S. as the ADC candidate for the Sokoto East Senate seat on 16 January.",
+   "sources": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/sokoto-adc-scribe-publicity-secretary-8-lga-chairmen-defect-to-apc/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/politics/1749622-breaking-senator-directs-supporters-dump-adc-apc-2027-election/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Senate in Sokoto East",
+     "href": "/race/jan-2027-senate-sokoto-sokoto-east/"
+    },
+    {
+     "text": "Every candidate for Governor of Sokoto",
+     "href": "/race/feb-2027-governor-sokoto/"
+    }
+   ],
+   "place": "33",
+   "picture": "sokoto-market"
+  },
   {
    "slug": "ndc-says-inec-hasnt-uploaded-14-of-its-kaduna-assembly-candidates",
    "at": "2027-01-01T05:50:53.671Z",
