@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-01T12:48:22.399Z",
+ "updated": "2027-01-01T14:53:24.054Z",
  "list": [
+  {
+   "slug": "inec-extends-pvc-collection-to-thursday-7-january-2027",
+   "at": "2027-01-01T14:53:24.054Z",
+   "topic": "Voting",
+   "title": "INEC extends PVC collection to Thursday 7 January 2027",
+   "text": [
+    "The Independent National Electoral Commission (INEC) has given voters until Thursday 7 January to collect their Permanent Voter Cards (PVCs), a week after the earlier closing date of 31 December.",
+    "INEC announced the extension on Wednesday 30 December in a statement by Mohammed Haruna, who chairs its information and voter education committee, Channels TV reported. The commission said stakeholders had asked for more time.",
+    "Cards can be collected at INEC’s local government offices, and at Area Council offices in the Federal Capital Territory, but not on public holidays. Each voter must go in person. Printing of the downloadable PVC stays open until Friday 15 January for eligible voters who applied for a transfer or replacement."
+   ],
+   "means": "Newly registered voters can’t use the downloadable card and must collect the physical one by 7 January.",
+   "guide": {
+    "who": "Registered voters who don’t have their card yet. New registrants must collect it in person; the download is only for eligible voters who applied for a transfer or a replacement.",
+    "title": "How to get your PVC before the 16 January election",
+    "steps": [
+     "To collect your card, find the INEC office for your area through [INEC’s state offices](https://www.inecnigeria.org/about/state-offices).",
+     "Go there yourself on or before Thursday 7 January, but not on a public holiday, because nobody can collect for you.",
+     "To print a card for a transfer or replacement instead, go to INEC’s Continuous Voter Registration portal on or before Friday 15 January.",
+     "On the portal, select **Get Downloadable PVC** and follow what the page asks.",
+     "You’re done when you have your PVC from the office, or your downloaded card printed."
+    ],
+    "help": "If your card isn’t ready, or the portal doesn’t open or the download fails, ask at your INEC local government or Area Council office, and don’t leave it until 7 January."
+   },
+   "sources": [
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/"
+    },
+    {
+     "name": "Channels TV",
+     "url": "https://www.channelstv.com/2026/12/30/2027-inec-extends-pvc-collection-by-one-week/"
+    }
+   ],
+   "picture": "inec-office-ikeja",
+   "video": {
+    "id": "o204UyHNbsg",
+    "title": "INEC Extends Deadline Of PVC Collection By One Week",
+    "by": "TVC News"
+   }
+  },
   {
    "slug": "new-kano-police-commissioner-warns-politicians-and-thugs-against",
    "at": "2027-01-01T12:48:22.399Z",
