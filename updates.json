@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-01T17:35:31.859Z",
+ "updated": "2027-01-01T18:38:59.188Z",
  "list": [
+  {
+   "slug": "adc-says-atikus-candidacy-is-not-part-of-supreme-court-case-on-party",
+   "at": "2027-01-01T18:38:59.188Z",
+   "topic": "Courts",
+   "title": "ADC says Atiku’s candidacy is not part of Supreme Court case on party leadership",
+   "text": [
+    "The Presidential Campaign Council of the African Democratic Congress (ADC) said on Friday 1 January that neither Atiku Abubakar’s candidacy nor the nomination of its other candidates is at issue in the party’s leadership case at the Supreme Court. Its Director of Media and Publicity, Kola Ologbondiyan, signed the statement.",
+    "The council was replying to Kwara State Governor AbdulRahman AbdulRazaq of the All Progressives Congress (APC). In remarks reported on Thursday 31 December, the governor dismissed talk that he was backing Atiku and said the ADC was “not legally on the ballot”.",
+    "The Court of Appeal ruled against the David Mark-led leadership of the ADC on Wednesday 23 December. Arise News, which obtained a certified copy, reported that the court said the validity of the candidates’ nominations had not been decided in the case. Its final orders neither cancel the nominations nor expressly declare them valid."
+   ],
+   "means": "Atiku is still on INEC’s list as the ADC’s candidate for President.",
+   "sources": [
+    {
+     "name": "Tribune",
+     "url": "https://tribuneonlineng.com/adc-to-abdulrazaq-court-of-appeal-did-not-rule-on-atikus-candidacy/"
+    },
+    {
+     "name": "The Whistler",
+     "url": "https://thewhistler.ng/adc-tackles-kwara-governor-over-comments-on-partys-legal-status/"
+    },
+    {
+     "name": "Primetimes",
+     "url": "https://primetimes.com.ng/2027/01/adc-accuses-gov-abdulrazaq-of-misreading-court-ruling-on-atiku/"
+    },
+    {
+     "name": "Arise News",
+     "url": "https://www.arise.tv/appeal-court-ctc-adc-leadership-sacked-but-atikus-candidacy-not-nullified/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "kaduna-police-say-they-arrested-55-over-damaged-campaign-billboards-at",
    "at": "2027-01-01T17:35:31.859Z",
