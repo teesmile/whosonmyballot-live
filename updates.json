@@ -1,6 +1,55 @@
 {
- "updated": "2027-01-01T05:51:26.185Z",
+ "updated": "2027-01-01T06:34:28.355Z",
  "list": [
+  {
+   "slug": "atiku-and-makinde-campaigns-set-out-their-promises-in-new-year-messages",
+   "at": "2027-01-01T06:34:28.355Z",
+   "topic": "Campaign",
+   "title": "Atiku and Makinde campaigns set out their promises in New Year messages",
+   "text": [
+    "The presidential campaigns of Atiku Abubakar of the African Democratic Congress (ADC) and Seyi Makinde of the Allied Peoples Movement (APM) have asked Nigerians to back their candidates on 16 January, in New Year messages issued on Thursday 31 December.",
+    "Kola Ologbondiyan, the ADC campaign council’s media director, said an Atiku government would make food, transport, school fees, healthcare and housing affordable.",
+    "Makinde’s campaign, in a statement signed by its Director of Strategic Communications, Richard Ihediwa, said he would set up a framework for state and community policing in his first year. It also repeated his proposal of a N200 credit on each qualifying litre of petrol, within his first 100 days, and at least eight hours of electricity a day in underserved communities."
+   ],
+   "sources": [
+    {
+     "name": "Nigerian Tribune",
+     "url": "https://tribuneonlineng.com/2027-adc-pcc-promises-nigerians-affordable-living-under-atikus-presidency/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/tinubu-adc-apm-others-share-new-year-message/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/2027-makinde-campaign-urges-nigerians-to-back-reset-nigeria-agenda/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Atiku Abubakar, ADC",
+     "href": "/c/jan-2027-president-adc/"
+    },
+    {
+     "text": "Seyi Makinde, APM",
+     "href": "/c/jan-2027-president-apm/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    },
+    {
+     "name": "MAKINDE OLUSEYI ABIODUN",
+     "party": "APM",
+     "href": "/c/jan-2027-president-apm/",
+     "photo": "photos/jan-2027-president-apm.webp"
+    }
+   ]
+  },
   {
    "slug": "adc-secretary-in-sokoto-and-other-party-officials-move-to-apc",
    "at": "2027-01-01T05:51:26.185Z",
