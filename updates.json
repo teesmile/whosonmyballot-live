@@ -1,6 +1,40 @@
 {
- "updated": "2027-01-01T18:38:59.188Z",
+ "updated": "2027-01-01T20:43:52.439Z",
  "list": [
+  {
+   "slug": "atiku-says-there-are-attempts-to-postpone-the-16-january-presidential",
+   "at": "2027-01-01T20:43:52.439Z",
+   "topic": "Campaign",
+   "title": "Atiku says there are attempts to postpone the 16 January presidential election",
+   "text": [
+    "Atiku Abubakar, the presidential candidate of the African Democratic Congress (ADC), said on Friday 1 January that there are attempts to postpone the 16 January election and possibly interfere with the technology of the Independent National Electoral Commission (INEC). In his New Year message, he said the information reaching him came from within the commission.",
+    "Atiku asked for an immediate independent forensic audit, including the Bimodal Voter Accreditation System (BVAS) devices used to check voters, their configuration records and server logs. He also asked INEC to give an assurance that the election will hold as scheduled.",
+    "The INEC chairman, Professor Joash Amupitan, had said in a Channels Television interview on Monday 28 December that the election was “not going to be shifted”, and that the commission would not give in to pressure from any quarter, Leadership reported."
+   ],
+   "means": "INEC has announced no change, so the presidential election is still set for Saturday 16 January.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/atiku-raises-alarm-over-alleged-plot-to-postpone-january-16-election/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/2027-atiku-alleges-attempt-to-postpone-presidential-poll/"
+    },
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/we-wont-shift-2027-elections-inec-insists/"
+    }
+   ],
+   "people": [
+    {
+     "name": "ABUBAKAR ATIKU",
+     "party": "ADC",
+     "href": "/c/jan-2027-president-adc/",
+     "photo": "photos/jan-2027-president-adc.webp"
+    }
+   ]
+  },
   {
    "slug": "adc-says-atikus-candidacy-is-not-part-of-supreme-court-case-on-party",
    "at": "2027-01-01T18:38:59.188Z",
