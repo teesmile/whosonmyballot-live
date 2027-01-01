@@ -1,6 +1,45 @@
 {
- "updated": "2027-01-01T12:27:23.127Z",
+ "updated": "2027-01-01T12:48:22.399Z",
  "list": [
+  {
+   "slug": "new-kano-police-commissioner-warns-politicians-and-thugs-against",
+   "at": "2027-01-01T12:48:22.399Z",
+   "topic": "Security",
+   "title": "New Kano police commissioner warns politicians and thugs against election violence",
+   "text": [
+    "The new Commissioner of Police in Kano State, Umar Ahmad Chuso, has warned politicians and their supporters against violence ahead of the 2027 elections, saying the police will enforce the law against anyone who disturbs the peace.",
+    "Chuso spoke on Thursday 31 December at his first press briefing at the police command in Bompai, Kano. He said officers under him would remain neutral and professional, and warned against hate speech and misinformation, particularly on social media.",
+    "Among the problems he wants dealt with urgently are thugs hired for politics, the misuse of drugs and robberies. The command, he said, would rely more on intelligence gathering and community policing and work with other security agencies. Chuso was previously the deputy commissioner in charge of operations in the state."
+   ],
+   "means": "Kano votes for President on 16 January and for Governor on 6 February.",
+   "sources": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/kano-wont-be-a-theatre-for-violence-new-cp-warns-politicians-thugs/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/news/2027-kano-cp-reads-riots-act-against-political-actors"
+    },
+    {
+     "name": "AIT",
+     "url": "https://ait.live/kano-gets-new-cp-vows-crackdown-on-thuggery-drug-trafficking-election-violence/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Kano",
+     "href": "/race/feb-2027-governor-kano/"
+    }
+   ],
+   "place": "19",
+   "picture": "kano-city-gate",
+   "video": {
+    "id": "Bp4fsJDjuus",
+    "title": "Kano Police warn Against Electoral Violence",
+    "by": "News Central"
+   }
+  },
   {
    "slug": "ndc-plans-abuja-protest-on-7-january-over-alleged-attacks-on-its",
    "at": "2027-01-01T12:27:23.127Z",
