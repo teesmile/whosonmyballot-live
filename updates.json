@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-02T14:44:01.113Z",
+ "updated": "2027-01-02T15:26:00.860Z",
  "list": [
+  {
+   "slug": "ypps-peter-agada-says-he-is-stepping-down-from-the-16-january",
+   "at": "2027-01-02T15:26:00.860Z",
+   "topic": "Candidates",
+   "title": "YPP’s Peter Agada says he is stepping down from the 16 January presidential race",
+   "text": [
+    "Peter Agada, the presidential candidate of the Young Progressives Party (YPP), said on Saturday 2 January that he is stepping down from the 16 January election so that the South can complete eight years in the presidency. He announced it at a press conference in Abuja.",
+    "The Sun reported that Agada is backing President Bola Tinubu and cited the reforms of the All Progressives Congress (APC). Vanguard reported that he asked Nigerians to vote only for a southern candidate. Agada, who is from Benue State, wants Atiku Abubakar of the African Democratic Congress (ADC) and the other northerners in the race to withdraw too.",
+    "The deadline for candidates to withdraw has passed. Section 31 of the Electoral Act 2026 says a party must send a candidate’s withdrawal to the Independent National Electoral Commission (INEC) at least 90 days before the election. In December, INEC national commissioner Mohammed Haruna told Punch that names stay on the ballot after that, Naija News reported."
+   ],
+   "means": "INEC’s list has Agada as the YPP candidate for President, and on what INEC has said his announcement doesn’t take him off the ballot.",
+   "sources": [
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2027/01/agada-ypp-presidential-candidate-steps-down-for-south-to-complete-8-years/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://thesun.ng/agada-steps-down-for-tinubu-apc-reform-programme-to-respect-rotation/"
+    },
+    {
+     "name": "Naija News",
+     "url": "https://www.naijanews.com/2026/12/04/2027-inec-fate-candidates-90-day-deadline/"
+    },
+    {
+     "name": "OGTV",
+     "url": "https://ogtv.com.ng/2026/12/04/inec-says-candidates-who-miss-withdrawal-deadline-may-remain-on-2027-ballot/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for President",
+     "href": "/race/jan-2027-president/"
+    }
+   ],
+   "people": [
+    {
+     "name": "AGADA PETER ADA",
+     "party": "YPP",
+     "href": "/c/jan-2027-president-ypp/",
+     "photo": "photos/jan-2027-president-ypp.webp"
+    }
+   ]
+  },
   {
    "slug": "court-orders-inec-to-drop-bashir-zubairu-from-birnin-gwari-giwa-reps",
    "at": "2027-01-02T14:44:01.113Z",
