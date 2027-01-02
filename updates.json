@@ -1,6 +1,39 @@
 {
- "updated": "2027-01-02T07:46:57.099Z",
+ "updated": "2027-01-02T11:13:18.169Z",
  "list": [
+  {
+   "slug": "court-adjourns-ypp-suit-against-apcs-bauchi-deputy-governorship",
+   "at": "2027-01-02T11:13:18.169Z",
+   "topic": "Courts",
+   "title": "Court adjourns YPP suit against APC’s Bauchi deputy governorship candidate to 4 January",
+   "text": [
+    "The Federal High Court has adjourned to Monday 4 January a suit by the Young Progressives Party (YPP) seeking to disqualify Farouk Mustapha, the All Progressives Congress (APC) candidate for Deputy Governor of Bauchi State. Leadership and New Telegraph reported that Mustapha’s lawyer asked for more time to study court papers served on him on Monday 28 December.",
+    "The YPP says Mustapha was still a member of the Allied Peoples Movement when the APC held its governorship primary in May 2026, and that his name was not in the membership register the APC gave the Independent National Electoral Commission (INEC). It wants the court to order INEC to remove him from its list. The court has not ruled on these claims, and neither report gave a reply to them from Mustapha or the APC."
+   ],
+   "means": "The election for Governor of Bauchi is on 6 February, and no court order in this case has removed Mustapha.",
+   "sources": [
+    {
+     "name": "Leadership",
+     "url": "https://leadership.ng/bauchi-court-adjourns-suit-challenging-farouk-mustaphas-apc-candidacy/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/bauchi-2027-ypps-bid-to-disqualify-apc-running-mate-suffers-fresh-adjournment/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/bauchi-2027-ypp-drags-apc-running-mate-to-court/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Bauchi",
+     "href": "/race/feb-2027-governor-bauchi/"
+    }
+   ],
+   "place": "05",
+   "picture": "court-practice-books"
+  },
   {
    "slug": "nami-says-he-is-still-pdp-candidate-for-niger-governor-despite-court",
    "at": "2027-01-02T07:46:57.099Z",
