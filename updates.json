@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:46:06.475Z",
+ "updated": "2027-01-02T12:46:10.512Z",
  "list": [
   {
    "slug": "enugu-court-orders-police-and-dss-to-protect-women-in-nkpologu-after",
@@ -1634,12 +1634,22 @@
     "who": "For registered voters who don’t yet have the card for their current polling unit. Anybody who already has it has nothing to collect.",
     "title": "How to collect your PVC before 7 January",
     "steps": [
-     "Pick a working day no later than Thursday 7 January 2027.",
+     "Pick a working day no later than [Thursday 7 January 2027](https://www.inecnigeria.org/press/extension-of-the-period-for-the-collection-of-permanent-voters-card-pvc).",
      "Go in person to INEC’s office in your local government area, or the area council office if you’re in the FCT. [INEC’s state offices](https://www.inecnigeria.org/about/state-offices) can help if you don’t know where to go.",
      "Ask for your PVC. Nobody else can collect it for you.",
      "Before you leave, check that the card is yours and note the polling unit printed on it."
     ],
-    "help": "Voters who applied to transfer, or to replace a lost or damaged card, and haven’t received it can print a downloadable PVC from INEC’s voter registration portal until 15 January. New voters can’t use that option. INEC’s helpline is 0700-CALL-INEC (0700-2255-4632)."
+    "help": "Voters who applied to transfer, or to replace a lost or damaged card, and haven’t received it can [download and print one](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/) from [INEC’s registration portal](https://cvr.inecnigeria.org/) until 15 January. New voters can’t use that option. INEC’s helpline is 0700-CALL-INEC (0700-2255-4632).",
+    "ends": [
+     {
+      "date": "2027-01-07",
+      "say": "INEC’s last day for collecting cards was Thursday 7 January. If you asked for a transfer or a replacement, you can still [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/) until Friday 15 January."
+     },
+     {
+      "date": "2027-01-15",
+      "say": "The last day to collect a card was Thursday 7 January, and the last day to download one was Friday 15 January."
+     }
+    ]
    },
    "sources": [
     {
