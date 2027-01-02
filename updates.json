@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:38:56.408Z",
+ "updated": "2027-01-02T12:46:02.485Z",
  "list": [
   {
    "slug": "enugu-court-orders-police-and-dss-to-protect-women-in-nkpologu-after",
@@ -351,7 +351,17 @@
      "On the portal, select **Get Downloadable PVC**. Our guide to [downloading your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/) has every step.",
      "You’re done when you have the card from the office, or your downloaded card printed."
     ],
-    "help": "If your card isn’t ready, or the portal doesn’t open or the download fails, ask at your INEC local government or Area Council office, and don’t leave it until 7 January."
+    "help": "If your card isn’t ready, or the portal doesn’t open or the download fails, ask at your INEC local government or Area Council office, and don’t leave it until 7 January.",
+    "ends": [
+     {
+      "date": "2027-01-07",
+      "say": "INEC’s last day for collecting cards was Thursday 7 January. If you asked for a transfer or a replacement, you can still [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/) until Friday 15 January."
+     },
+     {
+      "date": "2027-01-15",
+      "say": "The last day to collect a card was Thursday 7 January, and the last day to download one was Friday 15 January."
+     }
+    ]
    },
    "sources": [
     {
