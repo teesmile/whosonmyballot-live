@@ -1,6 +1,38 @@
 {
- "updated": "2027-01-02T15:26:39.648Z",
+ "updated": "2027-01-02T15:47:54.414Z",
  "list": [
+  {
+   "slug": "inec-sets-out-how-polling-unit-results-will-be-sent-to-its-irev-portal",
+   "at": "2027-01-02T15:47:54.414Z",
+   "topic": "Results",
+   "title": "INEC sets out how polling unit results will be sent to its IReV portal in 2027",
+   "text": [
+    "A new 14-step guide from the Independent National Electoral Commission (INEC) shows how officials at polling units are to send in results electronically in the 2027 elections, Daily Trust and Naija News reported on Saturday 2 January.",
+    "The presiding officer is to scan the result sheet, known as Form EC8A, with the Bimodal Voter Accreditation System (BVAS) device, enter the figures, sign electronically and submit. The result then appears on the INEC Result Viewing (IReV) portal, where the public can see it.",
+    "If the upload fails, the officer has to tell people at the polling unit and inform INEC officials, then take the device and the original sheet to the ward collation officer with security and party agents. If the problem can’t be resolved there, the signed and stamped Form EC8A will be the main record used to add up the results."
+   ],
+   "sources": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/inec-lists-steps-for-electronic-transmission-of-2027-election-results/"
+    },
+    {
+     "name": "Naija News",
+     "url": "https://www.naijanews.com/2027/01/02/2027-elections-inec-releases-14-step-guide-bvas/"
+    },
+    {
+     "name": "Legit.ng",
+     "url": "https://www.legit.ng/nigeria/1749810-inec-releases-step-by-step-guide-upload-polling-unit-results-irev/"
+    }
+   ],
+   "links": [
+    {
+     "text": "How voting goes on election day",
+     "href": "/election-day/"
+    }
+   ],
+   "picture": "voter-check-by-machine"
+  },
   {
    "slug": "sdp-promises-in-katsina-to-review-nigerias-international-agreements",
    "at": "2027-01-02T15:26:39.648Z",
