@@ -1,6 +1,44 @@
 {
- "updated": "2027-01-02T13:40:56.099Z",
+ "updated": "2027-01-02T14:44:01.113Z",
  "list": [
+  {
+   "slug": "court-orders-inec-to-drop-bashir-zubairu-from-birnin-gwari-giwa-reps",
+   "at": "2027-01-02T14:44:01.113Z",
+   "topic": "Courts",
+   "title": "Court orders INEC to drop Bashir Zubairu from Birnin Gwari/Giwa Reps election",
+   "text": [
+    "The Federal High Court in Kaduna has ordered the Independent National Electoral Commission (INEC) to remove Bashir Zubairu from its list of candidates for the Birnin Gwari/Giwa House of Representatives seat in the 16 January election. Zubairu currently holds the seat.",
+    "Justice Rilwanu Aikawa held that Zubairu’s name wasn’t entered in his party’s membership register in the way section 77 of the Electoral Act 2026 requires. New Telegraph, Tribune and The Guardian reported that the judgment was delivered on Thursday 31 December, in a suit filed by the All Progressives Congress (APC). The judge rejected objections that the APC had no right to bring the case and that it was filed too late.",
+    "The reports differ on Zubairu’s party. Tribune and The Guardian say the ruling concerns his candidacy for the Peoples Democratic Party (PDP), while New Telegraph says it’s for the African Democratic Congress (ADC). They didn’t report any response from Zubairu."
+   ],
+   "means": "INEC’s list of 31 October has Zubairu as the ADC candidate and Muhammed Sani Isyaku as the PDP candidate for this seat.",
+   "sources": [
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/2027-court-sacks-adc-rep-candidate-zubairu-in-kaduna/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/court-declares-pdps-zubairu-unfit-to-contest-jan-16-election-in-kaduna/"
+    },
+    {
+     "name": "Tribune",
+     "url": "https://tribuneonlineng.com/2027-court-disqualifies-pdps-zubairu-as-candidate-for-kaduna-reps-seat/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for the Birnin Gwari/Giwa Reps seat",
+     "href": "/race/jan-2027-house-kaduna-birnin-gwari-giwa/"
+    },
+    {
+     "text": "Bashir Zubairu on INEC’s list",
+     "href": "/c/jan-2027-house-kaduna-birnin-gwari-giwa-adc/"
+    }
+   ],
+   "place": "18",
+   "picture": "federal-high-court-kaduna"
+  },
   {
    "slug": "bauchi-police-chief-warns-officers-on-election-duty-against-extortion",
    "at": "2027-01-02T13:40:56.099Z",
