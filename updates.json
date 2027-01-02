@@ -1,6 +1,44 @@
 {
- "updated": "2027-01-02T06:44:41.735Z",
+ "updated": "2027-01-02T07:46:57.099Z",
  "list": [
+  {
+   "slug": "nami-says-he-is-still-pdp-candidate-for-niger-governor-despite-court",
+   "at": "2027-01-02T07:46:57.099Z",
+   "topic": "Courts",
+   "title": "Nami says he is still PDP candidate for Niger Governor despite court ruling",
+   "text": [
+    "Muhammad Mamman Nami says he is still the Peoples Democratic Party (PDP) candidate for Governor of Niger State in the election on 6 February, despite a Federal High Court judgment against his candidacy.",
+    "Justice Abdullahi Muhammed Dan-Ige of the court in Minna ruled on Monday 21 December that Nami and other opposition candidates were ineligible because their names were not in the membership registers their parties submitted to the Independent National Electoral Commission (INEC). The suit was filed by the All Progressives Congress (APC), and the judge ordered INEC to remove them from its list.",
+    "Nami told journalists in Minna that the same judge had since granted his application for a stay of execution, which puts enforcement of a judgment on hold. Daily Trust and New Telegraph reported his account, but neither gave the date or terms of that order."
+   ],
+   "means": "INEC’s list, as shown on this site, still has Nami as the PDP candidate for Governor of Niger State.",
+   "sources": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/i-remain-pdp-govship-candidate-despite-court-ruling-nami/"
+    },
+    {
+     "name": "New Telegraph",
+     "url": "https://newtelegraphng.com/niger-2027-if-elected-my-administration-will-be-anchored-on-revenue-integrity-nami"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://guardian.ng/politics/niger-court-bars-nami-ndarani-others-from-contesting-2027-elections/"
+    }
+   ],
+   "links": [
+    {
+     "text": "Every candidate for Governor of Niger State",
+     "href": "/race/feb-2027-governor-niger/"
+    },
+    {
+     "text": "Muhammad Mamman Nami, PDP",
+     "href": "/c/feb-2027-governor-niger-pdp/"
+    }
+   ],
+   "place": "26",
+   "picture": "federal-high-court-minna"
+  },
   {
    "slug": "adebutu-and-ogun-pdp-say-they-will-go-to-supreme-court-over",
    "at": "2027-01-02T06:44:41.735Z",
