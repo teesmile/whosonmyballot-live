@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:46:18.587Z",
+ "updated": "2027-01-02T12:46:22.443Z",
  "list": [
   {
    "slug": "enugu-court-orders-police-and-dss-to-protect-women-in-nkpologu-after",
@@ -5232,7 +5232,13 @@
      "Choose **Download** and save the slip. You can scan its QR code to check that it’s genuine.",
      "Print the slip and take it to your registered polling unit. See [what to bring on election day](/election-day/#expect)."
     ],
-    "help": "If someone else submitted your application, INEC says its nearest office can print the slip for you. If the portal redirects or your request doesn’t appear, use [INEC’s state and local office directory](https://www.inecnigeria.org/about/state-offices) to ask for help."
+    "help": "If someone else submitted your application, INEC says its nearest office can print the slip for you. If the portal redirects or your request doesn’t appear, use [INEC’s state and local office directory](https://www.inecnigeria.org/about/state-offices) to ask for help.",
+    "ends": [
+     {
+      "date": "2027-01-15",
+      "say": "INEC’s last day for downloading a card was Friday 15 January. If you printed yours, take it to your polling unit. See [what to bring](/election-day/#expect)."
+     }
+    ]
    },
    "sources": [
     {
