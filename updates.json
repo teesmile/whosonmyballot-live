@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:38:48.913Z",
+ "updated": "2027-01-02T12:38:52.526Z",
  "list": [
   {
    "slug": "enugu-court-orders-police-and-dss-to-protect-women-in-nkpologu-after",
@@ -5074,13 +5074,17 @@
     "title": "How to collect your card",
     "steps": [
      "Find the INEC office of the local government where you registered on [INEC’s list of state and local offices](https://www.inecnigeria.org/about/state-offices).",
-     "Go yourself, because INEC doesn’t let anybody collect a card for another person.",
+     "Go yourself, by [Thursday 7 January 2027](https://www.inecnigeria.org/press/extension-of-the-period-for-the-collection-of-permanent-voters-card-pvc). INEC doesn’t let anybody collect a card for another person.",
      "Go in the morning. Some offices, such as Ondo’s, attend to voters only from 9am to 3pm.",
      "Keep the card for election day, and see [what else to expect at your polling unit](/election-day/#expect)."
     ],
     "help": "If you asked INEC for a transfer, a correction or a replacement, you can also [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/)."
    },
    "sources": [
+    {
+     "name": "INEC",
+     "url": "https://www.inecnigeria.org/press/extension-of-the-period-for-the-collection-of-permanent-voters-card-pvc"
+    },
     {
      "name": "Daily Trust",
      "url": "https://dailytrust.com/breaking-inec-extends-pvc-collection-deadline-to-january-7/"
