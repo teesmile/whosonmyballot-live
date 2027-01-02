@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:56:06.936Z",
+ "updated": "2027-01-02T12:38:44.979Z",
  "list": [
   {
    "slug": "enugu-court-orders-police-and-dss-to-protect-women-in-nkpologu-after",
@@ -342,21 +342,21 @@
    ],
    "means": "Newly registered voters can’t use the downloadable card and must collect the physical one by 7 January.",
    "guide": {
-    "who": "Registered voters who don’t have their card yet. New registrants must collect it in person; the download is only for eligible voters who applied for a transfer or a replacement.",
+    "who": "Registered voters who don’t have their card yet. New registrants collect it in person. The download is for people who applied for a transfer or a replacement. INEC’s download page names corrected details too, and the portal shows only the requests that qualify.",
     "title": "How to get your PVC before the 16 January election",
     "steps": [
-     "To collect your card, find the INEC office for your area through [INEC’s state offices](https://www.inecnigeria.org/about/state-offices).",
-     "Go there yourself on or before Thursday 7 January, but not on a public holiday, because nobody can collect for you.",
-     "To print a card for a transfer or replacement instead, go to INEC’s Continuous Voter Registration portal on or before Friday 15 January.",
-     "On the portal, select **Get Downloadable PVC** and follow what the page asks.",
-     "You’re done when you have your PVC from the office, or your downloaded card printed."
+     "To collect your card, find the INEC office for your area on [INEC’s list of offices](https://www.inecnigeria.org/about/state-offices).",
+     "Go there yourself by [Thursday 7 January 2027](https://www.inecnigeria.org/press/extension-of-the-period-for-the-collection-of-permanent-voters-card-pvc), on a day that isn’t a public holiday. Nobody can collect the card for you.",
+     "To print a card for a transfer or a replacement instead, read [INEC’s instructions](https://www.inecnigeria.org/press/get-your-downloadable-pvc), then open the [registration portal](https://cvr.inecnigeria.org/) by Friday 15 January.",
+     "On the portal, select **Get Downloadable PVC**. Our guide to [downloading your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/) has every step.",
+     "You’re done when you have the card from the office, or your downloaded card printed."
     ],
     "help": "If your card isn’t ready, or the portal doesn’t open or the download fails, ask at your INEC local government or Area Council office, and don’t leave it until 7 January."
    },
    "sources": [
     {
      "name": "INEC",
-     "url": "https://www.inecnigeria.org/"
+     "url": "https://www.inecnigeria.org/press/extension-of-the-period-for-the-collection-of-permanent-voters-card-pvc"
     },
     {
      "name": "Channels TV",
