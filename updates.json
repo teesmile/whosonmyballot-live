@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:46:14.722Z",
+ "updated": "2027-01-02T12:46:18.587Z",
  "list": [
   {
    "slug": "enugu-court-orders-police-and-dss-to-protect-women-in-nkpologu-after",
@@ -5118,7 +5118,17 @@
      "Go in the morning. Some offices, such as Ondo’s, attend to voters only from 9am to 3pm.",
      "Keep the card for election day, and see [what else to expect at your polling unit](/election-day/#expect)."
     ],
-    "help": "If you asked INEC for a transfer, a correction or a replacement, you can also [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/)."
+    "help": "If you asked INEC for a transfer, a correction or a replacement, you can also [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/).",
+    "ends": [
+     {
+      "date": "2027-01-07",
+      "say": "INEC’s last day for collecting cards was Thursday 7 January. If you asked for a transfer or a replacement, you can still [download and print your card](/updates/how-to-download-your-voters-card-if-you-asked-inec-for-a-new-one/) until Friday 15 January."
+     },
+     {
+      "date": "2027-01-15",
+      "say": "The last day to collect a card was Thursday 7 January, and the last day to download one was Friday 15 January."
+     }
+    ]
    },
    "sources": [
     {
